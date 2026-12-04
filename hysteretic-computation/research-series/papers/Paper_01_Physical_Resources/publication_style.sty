@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{publication_style}[2026/12/04 Scientific manuscript style]
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{newtxtext}
+\RequirePackage{amsmath,amssymb,amsthm,mathtools}
+\RequirePackage{newtxmath}
+\RequirePackage[letterpaper,margin=1in]{geometry}
+\RequirePackage{microtype}
+\RequirePackage{graphicx,tikz,booktabs,array,tabularx,longtable,enumitem,float,caption,xcolor}
+\RequirePackage[numbers,sort&compress]{natbib}
+\RequirePackage{xurl}
+\RequirePackage[colorlinks=true,allcolors=black,pdfcreator={LaTeX},pdfproducer={LaTeX}]{hyperref}
+\RequirePackage[capitalize,noabbrev]{cleveref}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing,backgrounds,fit}
+\definecolor{ink}{HTML}{172534}
+\definecolor{azure}{HTML}{245C91}
+\definecolor{jade}{HTML}{087F77}
+\definecolor{grayline}{HTML}{D5DEE8}
+\definecolor{papergray}{HTML}{F4F7FA}
+\captionsetup{font=small,labelfont=bf,justification=justified,skip=6pt}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\Nmin}{N_{\min}}
+\newcommand{\Kmin}{K_{\min}}
+\newcommand{\Lrank}[2]{\mathcal L^{(#1)}_{#2}}
+\newcommand{\poly}{\operatorname{poly}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\argmin}{\operatorname*{arg\,min}}
+\newcommand{\argmax}{\operatorname*{arg\,max}}
+\newcommand{\companion}{\emph{Scientific Companion}}
+\newcommand{\supplement}{\emph{Technical Supplement}}
+\newcommand{\scientifictitle}[1]{%
+\begin{center}{\Large\bfseries #1\par}\vspace{0.7em}
+{\normalsize Rudra Tiwari\par}\vspace{0.25em}
+{\normalsize University of Delhi, New Delhi, India\par}\vspace{0.3em}
+{\small\href{https://orcid.org/0009-0004-8521-7627}{ORCID: 0009-0004-8521-7627}\quad\textbar\quad\href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}\par}\end{center}\vspace{0.4em}}
+\newcommand{\declarations}{%
+\section*{Declarations}
+\paragraph{Funding.} No external funding was received for this research.
+\paragraph{Competing interests.} The author declares no competing interests.
+\paragraph{Data and code availability.} The constructions, proof details, source code, exact certificates, and numerical examples supporting this work are supplied in the accompanying Scientific Companion. The \href{https://github.com/Rtx09x/Open-Research}{Code and Proofs repository} is the distribution location for the research materials.
+\paragraph{Declaration of AI assistance.} Artificial intelligence tools, including OpenAI ChatGPT and Codex, were used to assist with the research presented in this work. Their use included literature discovery, theoretical exploration, development of mathematical proofs, computational analysis, software implementation, manuscript preparation, and proofreading. The author assumes full responsibility for the scientific content and conclusions presented in this work.}
+\endinput

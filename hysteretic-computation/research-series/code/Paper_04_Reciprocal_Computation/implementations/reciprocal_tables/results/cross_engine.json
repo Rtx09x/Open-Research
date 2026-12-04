@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "pulse_cases": 18,
+  "events": 504,
+  "engines": [
+    "new integer incremental",
+    "new Fraction direct",
+    "Nov 29 inherited Fraction"
+  ],
+  "limitations": "Exact event replay with two implementations."
+}

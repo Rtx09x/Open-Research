@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "all_ordered_encoding_trace_cases": 2508,
+  "family_comparisons": 73,
+  "mutated_dual_rejected": true,
+  "seconds": 0.36662408099982713
+}

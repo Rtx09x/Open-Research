@@ -1,0 +1,23 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.02in,top=.92in,bottom=.9in,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,unicode-math,booktabs,longtable,array,calc,graphicx,microtype,xcolor,fancyhdr,enumitem,xurl,adjustbox,tikz}
+\setmainfont{FreeSerif}\setmathfont{latinmodern-math.otf}\setmonofont[Scale=.82]{DejaVu Sans Mono}
+\usepackage{hyperref}\hypersetup{pdfauthor={Rudra Tiwari},pdfcreator={LaTeX},colorlinks=true,linkcolor=black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\providecommand{\Tr}{\operatorname{Tr}}\providecommand{\Sym}{\operatorname{Sym}}\providecommand{\id}{\mathrm{id}}\providecommand{\C}{\mathbb C}\providecommand{\R}{\mathbb R}\providecommand{\Z}{\mathbb Z}\providecommand{\ket}[1]{|#1\rangle}\providecommand{\bra}[1]{\langle#1|}\providecommand{\rank}{\operatorname{rank}}\providecommand{\diag}{\operatorname{diag}}\setlength{\emergencystretch}{3em}\allowdisplaybreaks\raggedbottom\setcounter{secnumdepth}{2}
+\pagestyle{fancy}\fancyhf{}\fancyhead[R]{\small R. Tiwari}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{.25pt}
+\fancyhead[L]{\small\itshape Length bounds}
+\hypersetup{pdftitle={Counterexamples and Length Bounds for Permutation-Invariant Quantum Codes}}
+\begin{document}\thispagestyle{plain}
+\begin{center}{\LARGE\bfseries Counterexamples and Length Bounds for Permutation-Invariant Quantum Codes\par}\vspace{1em}
+{\large Rudra Tiwari}\par University of Delhi, New Delhi, India\par\vspace{.35em}
+{\small\href{https://orcid.org/0009-0004-8521-7627}{ORCID: 0009-0004-8521-7627}\quad$\cdot$\quad\href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}}\par\vspace{.4em}{\small 5 December 2026}\end{center}
+\begin{abstract}We give finite symmetric qubit codes shorter than the length $3t^2+3t+1$ proposed for correction of $t$ arbitrary errors. At eight errors the length is 207 rather than 217. A separate spin-polynomial certificate excludes lengths below an explicit bound with leading coefficient $4{,}000{,}000/1{,}813{,}801$. The finite constructions use a time-reversed logical pair; the impossibility certificate imposes no such restriction.\end{abstract}
+\input{article}
+\section*{Declarations}
+\noindent\textbf{Computational resources.} Computational resources provided through Kaggle and Google Colab, together with four GPU-hours on NVIDIA H100 hardware, were used in conducting this research.\par
+\noindent\textbf{Funding.} This research received no external funding.\par
+\noindent\textbf{Competing interests.} The author declares no competing interests.\par
+\noindent\textbf{Data and code availability.} Supporting mathematical proofs, computational certificates, data and source code accompany this manuscript in the research compendium. Repository: \href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}.\par
+\medskip\noindent\textbf{Declaration of AI-Assisted Research.} Artificial intelligence tools, including OpenAI's ChatGPT and Codex, were used to assist with the research presented in this work. Their use included literature discovery, exploration and development of mathematical proofs, computational analysis, software implementation, manuscript preparation, and proofreading. The author directed the research and assumes full responsibility for the scientific content and conclusions presented in this work.
+\input{bibliography}
+\end{document}

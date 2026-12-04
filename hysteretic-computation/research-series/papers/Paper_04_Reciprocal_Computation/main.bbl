@@ -1,0 +1,71 @@
+\begin{thebibliography}{9}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Liu et~al.(2024)Liu, Teunisse, Korovin, Vermaire, Jin, Bense, and van
+  Hecke]{liu2024}
+Jingran Liu, Margot Teunisse, George Korovin, Ivo~R. Vermaire, Lishuai Jin,
+  Hadrien Bense, and Martin van Hecke.
+\newblock Controlled pathways and sequential information processing in serially
+  coupled mechanical hysterons.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 121\penalty0
+  (22):\penalty0 e2308414121, 2024.
+\newblock \doi{10.1073/pnas.2308414121}.
+
+\bibitem[Teunisse and van Hecke(2025)]{teunisse2025}
+Margot~H. Teunisse and Martin van Hecke.
+\newblock Transition graphs of interacting hysterons: structure, design,
+  organization and statistics.
+\newblock \emph{Royal Society Open Science}, 12\penalty0 (9):\penalty0 250753,
+  2025.
+\newblock \doi{10.1098/rsos.250753}.
+
+\bibitem[Shohat and van Hecke(2025)]{shohat2025}
+Dor Shohat and Martin van Hecke.
+\newblock Geometric control and memory in networks of hysteretic elements.
+\newblock \emph{Physical Review Letters}, 134:\penalty0 188201, 2025.
+\newblock \doi{10.1103/PhysRevLett.134.188201}.
+
+\bibitem[Paulsen(2026)]{paulsen2026}
+Joseph~D. Paulsen.
+\newblock Mechanical hysterons with tunable interactions of general sign.
+\newblock \emph{Nature Communications}, 17:\penalty0 2799, 2026.
+\newblock \doi{10.1038/s41467-026-70913-2}.
+
+\bibitem[Tiwari(2026{\natexlab{a}})]{paper5}
+Rudra Tiwari.
+\newblock Information capacity, precision and robustness in hysteretic
+  computing networks.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{a}}.
+
+\bibitem[Tiwari(2026{\natexlab{b}})]{paper6}
+Rudra Tiwari.
+\newblock The computational complexity of hysteretic state-machine synthesis.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{b}}.
+
+\bibitem[Keim and Paulsen(2021)]{keim2021}
+Nathan~C. Keim and Joseph~D. Paulsen.
+\newblock Multiperiodic orbits from interacting soft spots in cyclically
+  sheared amorphous solids.
+\newblock \emph{Science Advances}, 7\penalty0 (33):\penalty0 eabg7685, 2021.
+\newblock \doi{10.1126/sciadv.abg7685}.
+
+\bibitem[Tiwari(2026{\natexlab{c}})]{paper3}
+Rudra Tiwari.
+\newblock Sparse hysteretic computation: Universality, feedback and
+  architectural resource laws.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{c}}.
+
+\bibitem[Tiwari(2026{\natexlab{d}})]{paper8}
+Rudra Tiwari.
+\newblock A general compiler for interactive and composable hysteretic systems.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{d}}.
+
+\end{thebibliography}

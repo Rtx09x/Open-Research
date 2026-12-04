@@ -1,0 +1,304 @@
+{
+  "reverse": {
+    "devices": 339,
+    "input_commands": 4284,
+    "valid": 1674,
+    "invalid": 2610,
+    "events": 234,
+    "max_gates": 2378,
+    "cross_engine_valid_pulses": 7,
+    "categories": {
+      "exhaustive_two_switch_grid": 240,
+      "random_reciprocal": 90,
+      "one_switch_event_replay": 4,
+      "identity_full_cube": 5
+    },
+    "negative_control": "forced_zero_winner_detected",
+    "seconds": 3.062
+  },
+  "hardness_reduction": {
+    "formulas": 80,
+    "logical_states": 1984,
+    "physical_devices": 15,
+    "physical_pulses": 140,
+    "events": 9464,
+    "satisfiable": 55,
+    "unsatisfiable": 25,
+    "examples": [
+      {
+        "n": 1,
+        "clauses": [],
+        "satisfying_assignments": 2,
+        "compiled_switches": 39,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 1,
+        "clauses": [
+          []
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 43,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 1,
+        "clauses": [
+          [
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 47,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 1,
+        "clauses": [
+          [
+            1
+          ]
+        ],
+        "satisfying_assignments": 1,
+        "compiled_switches": 43,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 1,
+        "clauses": [
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 63,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 2,
+        "clauses": [],
+        "satisfying_assignments": 4,
+        "compiled_switches": 49,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 2,
+        "clauses": [
+          []
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 53,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 2,
+        "clauses": [
+          [
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 57,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 2,
+        "clauses": [
+          [
+            1
+          ]
+        ],
+        "satisfying_assignments": 2,
+        "compiled_switches": 53,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 2,
+        "clauses": [
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            2,
+            -1,
+            -2
+          ]
+        ],
+        "satisfying_assignments": 2,
+        "compiled_switches": 61,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 3,
+        "clauses": [],
+        "satisfying_assignments": 8,
+        "compiled_switches": 59,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 3,
+        "clauses": [
+          []
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 63,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 3,
+        "clauses": [
+          [
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 67,
+        "storage_minimum_attained": true
+      },
+      {
+        "n": 3,
+        "clauses": [
+          [
+            1
+          ]
+        ],
+        "satisfying_assignments": 4,
+        "compiled_switches": 63,
+        "storage_minimum_attained": false
+      },
+      {
+        "n": 3,
+        "clauses": [
+          [
+            -3,
+            3
+          ],
+          [
+            -3
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -3,
+            -2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "satisfying_assignments": 0,
+        "compiled_switches": 83,
+        "storage_minimum_attained": true
+      }
+    ],
+    "seconds": 0.4
+  },
+  "capacity": {
+    "exhaustive_r": 2,
+    "distinct_maps": 65536,
+    "physical_devices": 6,
+    "pulses": 336,
+    "events": 47808,
+    "rows": [
+      {
+        "k": 2,
+        "switches": 53,
+        "independent_description_bits": 2,
+        "pulses": 8,
+        "normalized_common_denominator_bound": "1673967220133967360",
+        "sufficient_error": "1/247747148579827169280"
+      },
+      {
+        "k": 2,
+        "switches": 53,
+        "independent_description_bits": 2,
+        "pulses": 8,
+        "normalized_common_denominator_bound": "1781965105303887360",
+        "sufficient_error": "1/263730835584975329280"
+      },
+      {
+        "k": 4,
+        "switches": 101,
+        "independent_description_bits": 16,
+        "pulses": 32,
+        "normalized_common_denominator_bound": "66860214118073925120",
+        "sufficient_error": "1/17383655670699220531200"
+      },
+      {
+        "k": 4,
+        "switches": 101,
+        "independent_description_bits": 16,
+        "pulses": 32,
+        "normalized_common_denominator_bound": "71964047256857925120",
+        "sufficient_error": "1/18710652286783060531200"
+      },
+      {
+        "k": 6,
+        "switches": 149,
+        "independent_description_bits": 54,
+        "pulses": 128,
+        "normalized_common_denominator_bound": "731961082139433868800",
+        "sufficient_error": "1/272289522555869399193600"
+      },
+      {
+        "k": 6,
+        "switches": 149,
+        "independent_description_bits": 54,
+        "pulses": 128,
+        "normalized_common_denominator_bound": "814009817010519667200",
+        "sufficient_error": "1/302811651927913316198400"
+      }
+    ],
+    "noise_pulses": 40,
+    "seconds": 6.638
+  },
+  "status": "PASS",
+  "seconds": 10.1,
+  "qualification": "Exact finite checks and parameter identities; all-size statements are established by the accompanying proofs."
+}

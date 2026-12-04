@@ -1,0 +1,80 @@
+{
+  "radius": "1/400",
+  "lower_margins": [
+    {
+      "rungs": 2,
+      "twist": 1,
+      "margin_lower_millionths": 118441
+    },
+    {
+      "rungs": 3,
+      "twist": 0,
+      "margin_lower_millionths": 138029
+    },
+    {
+      "rungs": 3,
+      "twist": 1,
+      "margin_lower_millionths": 50505
+    },
+    {
+      "rungs": 4,
+      "twist": 0,
+      "margin_lower_millionths": 20478
+    },
+    {
+      "rungs": 4,
+      "twist": 1,
+      "margin_lower_millionths": 146503
+    },
+    {
+      "rungs": 5,
+      "twist": 0,
+      "margin_lower_millionths": 133767
+    },
+    {
+      "rungs": 5,
+      "twist": 1,
+      "margin_lower_millionths": 8723
+    },
+    {
+      "rungs": 6,
+      "twist": 0,
+      "margin_lower_millionths": 5194
+    },
+    {
+      "rungs": 6,
+      "twist": 1,
+      "margin_lower_millionths": 107946
+    },
+    {
+      "rungs": 7,
+      "twist": 0,
+      "margin_lower_millionths": 92459
+    },
+    {
+      "rungs": 7,
+      "twist": 1,
+      "margin_lower_millionths": 6606
+    },
+    {
+      "rungs": 8,
+      "twist": 0,
+      "margin_lower_millionths": 6606
+    },
+    {
+      "rungs": 8,
+      "twist": 1,
+      "margin_lower_millionths": 80495
+    },
+    {
+      "rungs": 9,
+      "twist": 0,
+      "margin_lower_millionths": 71628
+    },
+    {
+      "rungs": 9,
+      "twist": 1,
+      "margin_lower_millionths": 6606
+    }
+  ]
+}

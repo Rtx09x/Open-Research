@@ -1,0 +1,29 @@
+{
+  "original": {
+    "tables": 842,
+    "pulses": 4915,
+    "events": 196494,
+    "independent_fixtures": 30,
+    "independent_pulses": 172,
+    "seconds": 5.557331229999363,
+    "status": "PASS"
+  },
+  "fixed2": {
+    "tables": 851,
+    "pulses": 5200,
+    "events": 244314,
+    "independent_fixtures": 30,
+    "independent_pulses": 172,
+    "seconds": 10.66316807899966,
+    "status": "PASS"
+  },
+  "fixed3": {
+    "tables": 851,
+    "pulses": 5200,
+    "events": 244314,
+    "independent_fixtures": 30,
+    "independent_pulses": 172,
+    "seconds": 11.454784805999225,
+    "status": "PASS"
+  }
+}

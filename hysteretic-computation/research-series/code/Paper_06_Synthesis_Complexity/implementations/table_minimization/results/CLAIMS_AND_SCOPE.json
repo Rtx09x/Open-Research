@@ -1,0 +1,22 @@
+{
+  "main_result": "conditional no randomized polynomial-time exact minimization for full explicit tables",
+  "assumption": "secure pseudorandom functions; follows from existence of one-way functions",
+  "model": "strict aligned reciprocal common-span positive pulses; free codes and free command heights; all helpers counted",
+  "input": "full explicit two-command table, one command a full cycle",
+  "unrestricted_approximation_exclusion": "m^(1/3-epsilon) for fixed 0<epsilon<1/3",
+  "fixed_menu_approximation_exclusion": "m^(1/2-epsilon) for fixed K>=24 and fixed 0<epsilon<1/2",
+  "fixed_menu_constructive_ratio": "O(sqrt(m/log(m))) using inherited <=18-value compiler",
+  "exact_algorithm_general": "2^O(N^3+Nm) poly(mq)",
+  "exact_algorithm_cycle": "2^O(N^3) poly(mq)",
+  "small_atlases_complete_for": [
+    1,
+    2
+  ],
+  "explicit_decision_in_NP": true,
+  "explicit_NP_hardness_proved": false,
+  "P_vs_NP_solved": false,
+  "unconditional_time_lower_bound": false,
+  "external_peer_review": false,
+  "publication_priority_established": false,
+  "finite_verification_status": "PASS"
+}

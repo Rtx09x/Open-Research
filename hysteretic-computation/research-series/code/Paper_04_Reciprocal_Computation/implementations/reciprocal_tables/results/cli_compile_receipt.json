@@ -1,0 +1,12 @@
+{
+  "witness": "results/cli_normalized_witness.json",
+  "pulses": 9,
+  "events": 252,
+  "minimum_margin": "1/120187790",
+  "proven_margin": "1/120187790",
+  "max_occupancy": 18,
+  "switches": 26,
+  "edges": 130,
+  "max_degree": 16,
+  "integer_scale": 120187790
+}

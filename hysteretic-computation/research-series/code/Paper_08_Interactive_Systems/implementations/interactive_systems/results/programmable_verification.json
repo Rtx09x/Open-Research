@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "logical_symbol_checks": 720,
+  "same_physical_device_programs": 2,
+  "physical_switches": 1781,
+  "external_data_channels": 2,
+  "output_bits": 2,
+  "program_bits": 24,
+  "same_control_pulse_heights": [
+    "529188910076741063/11273625",
+    "529188910121835563/11273625"
+  ],
+  "physical_pulses": 282,
+  "physical_events": 504092,
+  "demo": [
+    {
+      "program": "latched_either_sensor",
+      "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+      "queries": [
+        {
+          "old_state": 0,
+          "input_word": 0,
+          "new_state": 0,
+          "output_word": 0
+        },
+        {
+          "old_state": 0,
+          "input_word": 1,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 0,
+          "input_word": 2,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 0,
+          "input_word": 3,
+          "new_state": 1,
+          "output_word": 3
+        },
+        {
+          "old_state": 1,
+          "input_word": 0,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 1,
+          "input_word": 1,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 1,
+          "input_word": 2,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 1,
+          "input_word": 3,
+          "new_state": 1,
+          "output_word": 3
+        }
+      ],
+      "continuous_trace": [
+        {
+          "input_word": 0,
+          "state": 0,
+          "outputs": 0
+        },
+        {
+          "input_word": 1,
+          "state": 1,
+          "outputs": 1
+        },
+        {
+          "input_word": 0,
+          "state": 1,
+          "outputs": 1
+        },
+        {
+          "input_word": 2,
+          "state": 1,
+          "outputs": 1
+        },
+        {
+          "input_word": 3,
+          "state": 1,
+          "outputs": 3
+        },
+        {
+          "input_word": 0,
+          "state": 1,
+          "outputs": 1
+        }
+      ]
+    },
+    {
+      "program": "coincidence_and_disagreement",
+      "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+      "queries": [
+        {
+          "old_state": 0,
+          "input_word": 0,
+          "new_state": 0,
+          "output_word": 0
+        },
+        {
+          "old_state": 0,
+          "input_word": 1,
+          "new_state": 0,
+          "output_word": 2
+        },
+        {
+          "old_state": 0,
+          "input_word": 2,
+          "new_state": 0,
+          "output_word": 2
+        },
+        {
+          "old_state": 0,
+          "input_word": 3,
+          "new_state": 1,
+          "output_word": 1
+        },
+        {
+          "old_state": 1,
+          "input_word": 0,
+          "new_state": 0,
+          "output_word": 0
+        },
+        {
+          "old_state": 1,
+          "input_word": 1,
+          "new_state": 0,
+          "output_word": 2
+        },
+        {
+          "old_state": 1,
+          "input_word": 2,
+          "new_state": 0,
+          "output_word": 2
+        },
+        {
+          "old_state": 1,
+          "input_word": 3,
+          "new_state": 1,
+          "output_word": 1
+        }
+      ],
+      "continuous_trace": [
+        {
+          "input_word": 0,
+          "state": 0,
+          "outputs": 0
+        },
+        {
+          "input_word": 1,
+          "state": 0,
+          "outputs": 2
+        },
+        {
+          "input_word": 0,
+          "state": 0,
+          "outputs": 0
+        },
+        {
+          "input_word": 2,
+          "state": 0,
+          "outputs": 2
+        },
+        {
+          "input_word": 3,
+          "state": 1,
+          "outputs": 1
+        },
+        {
+          "input_word": 0,
+          "state": 0,
+          "outputs": 0
+        }
+      ]
+    }
+  ],
+  "resource_report": {
+    "switches": 1781,
+    "internal_edges": 8683,
+    "port_edges": 8,
+    "max_internal_degree": 1520,
+    "input_channels": 2,
+    "features": 2,
+    "persistent_logical_bits": 30,
+    "input_shadow_bits_counted": 2,
+    "gates_including_zero": 347,
+    "pulse_heights": 2,
+    "max_flips_per_pulse": 1790,
+    "common_denominator": "50415651000",
+    "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+    "output_contract": "Read at pulse boundaries; transient rails are NOT glitch-free output pins."
+  }
+}

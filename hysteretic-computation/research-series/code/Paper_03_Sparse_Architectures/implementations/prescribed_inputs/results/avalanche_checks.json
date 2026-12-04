@@ -1,0 +1,10 @@
+{
+  "explicit_reversing_example": "PASS",
+  "nonterminating_avalanche_rejection": "PASS",
+  "old_strict_pulses_replayed": 250,
+  "sampled_stable_starts": 769,
+  "settling_pulses": 673,
+  "cycling_pulses_rejected": 96,
+  "sampled_reverse_flips": 252,
+  "status": "PASS"
+}

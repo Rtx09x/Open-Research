@@ -1,0 +1,465 @@
+{
+  "status": "PASS",
+  "encoding_orbits_checked": 114,
+  "three_leg_traces_checked": 950,
+  "artificial_subdivision_crossing": "PASS",
+  "queries": [
+    {
+      "case": "three-state storage",
+      "caps": {},
+      "linear_systems": 0,
+      "dimension_ceiling": 24,
+      "ceiling_sources": {
+        "pareto": 4962,
+        "pairwise_compiler": 32,
+        "unrestricted_compiler": 24
+      },
+      "quotient_vertices": 12,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 0,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 0,
+      "matched_leg_contexts": 0,
+      "status": "feasible",
+      "minimum_switches": 2,
+      "witness": {
+        "n": 2,
+        "encoding": [
+          0,
+          1,
+          2
+        ],
+        "span": "29/7",
+        "biases": [
+          "-3",
+          "-3"
+        ],
+        "terms": [],
+        "resources": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "traces": [
+          [
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            []
+          ],
+          [
+            [],
+            [],
+            []
+          ]
+        ]
+      }
+    },
+    {
+      "case": "signed autonomous SET/RESET",
+      "caps": {
+        "flips": 1,
+        "degree": 0,
+        "terms": 0
+      },
+      "linear_systems": 1,
+      "dimension_ceiling": 1,
+      "ceiling_sources": {
+        "pareto": 4489,
+        "flip_compression": 12,
+        "term_compression": 1,
+        "factor_compression": 1,
+        "autonomous_compression": 1
+      },
+      "quotient_vertices": 14,
+      "exact_eliminations": 1,
+      "trace_order_pruned": 2,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 0,
+      "matched_leg_contexts": 9,
+      "lower_bounds": {
+        "minimum_switches": 1,
+        "minimum_flips": 1,
+        "minimum_terms": 0,
+        "impossible_under_flip_cap": false,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 35,
+        "span_envelope_intervals": 3,
+        "admissible_columns": 342,
+        "coverage_signatures": 160,
+        "cover_subproblems": 48
+      },
+      "status": "feasible",
+      "minimum_switches": 1,
+      "witness": {
+        "n": 1,
+        "encoding": [
+          0,
+          1
+        ],
+        "span": "1/2",
+        "biases": [
+          "-1/4"
+        ],
+        "terms": [],
+        "resources": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "traces": [
+          [
+            [
+              [
+                0,
+                "1/4"
+              ]
+            ],
+            [
+              [
+                0,
+                "-1/4"
+              ]
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              [
+                0,
+                "1/4"
+              ]
+            ],
+            []
+          ],
+          [
+            [],
+            [
+              [
+                0,
+                "-1/4"
+              ]
+            ],
+            []
+          ],
+          [
+            [
+              [
+                0,
+                "-1/4"
+              ]
+            ],
+            [
+              [
+                0,
+                "1/4"
+              ]
+            ],
+            []
+          ]
+        ]
+      }
+    },
+    {
+      "case": "same normalized word with inconsistent outputs",
+      "caps": {},
+      "status": "incompatible waveforms",
+      "reason": "baseline roots 0 and 1 are forced equal"
+    },
+    {
+      "case": "shared-prefix deterministic contradiction",
+      "caps": {},
+      "status": "incompatible waveforms",
+      "reason": "baseline roots 0 and 1 are forced equal"
+    },
+    {
+      "case": "swap incompatible with independent switches",
+      "caps": {
+        "degree": 0
+      },
+      "linear_systems": 0,
+      "dimension_ceiling": 1,
+      "ceiling_sources": {
+        "pareto": 729,
+        "autonomous_compression": 1
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 0,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 0,
+      "matched_leg_contexts": 0,
+      "lower_bounds": {
+        "minimum_switches": 1,
+        "minimum_flips": 1,
+        "minimum_terms": 2,
+        "impossible_under_flip_cap": false,
+        "relaxation": "inclusion ranks",
+        "forced_distinctions": 6,
+        "span_envelope_intervals": 1
+      },
+      "status": "infeasible within requested caps",
+      "searched_through": 1,
+      "reason": "the waveform interaction lower bound exceeds the term cap"
+    },
+    {
+      "case": "swap impossible with one flip per measured leg",
+      "caps": {
+        "flips": 1
+      },
+      "linear_systems": 0,
+      "dimension_ceiling": 4,
+      "ceiling_sources": {
+        "pareto": 729,
+        "flip_compression": 4
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 0,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 0,
+      "matched_leg_contexts": 0,
+      "lower_bounds": {
+        "minimum_switches": 1,
+        "minimum_flips": 1,
+        "minimum_terms": 0,
+        "impossible_under_flip_cap": true,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 6,
+        "admissible_columns": 7,
+        "coverage_signatures": 5,
+        "cover_subproblems": 3
+      },
+      "status": "infeasible within requested caps",
+      "searched_through": 4,
+      "reason": "the waveform inclusion relaxation exceeds the flip cap"
+    },
+    {
+      "case": "swap impossible on two switches",
+      "caps": {
+        "switches": 2,
+        "degree": 1
+      },
+      "linear_systems": 0,
+      "dimension_ceiling": 2,
+      "ceiling_sources": {
+        "pareto": 729,
+        "requested_switches": 2,
+        "pairwise_compiler": 14
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 0,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 0,
+      "matched_leg_contexts": 0,
+      "lower_bounds": {
+        "minimum_switches": 3,
+        "minimum_flips": 1,
+        "minimum_terms": 0,
+        "impossible_under_flip_cap": false,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 6,
+        "admissible_columns": 7,
+        "coverage_signatures": 5,
+        "cover_subproblems": 8
+      },
+      "status": "infeasible within requested caps",
+      "searched_through": 2
+    },
+    {
+      "case": "three-switch swap impossible with two terms",
+      "caps": {
+        "switches": 3,
+        "degree": 1,
+        "terms": 2
+      },
+      "linear_systems": 240,
+      "dimension_ceiling": 3,
+      "ceiling_sources": {
+        "pareto": 729,
+        "requested_switches": 3,
+        "term_compression": 9,
+        "factor_compression": 5
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 88,
+      "support_order_pruned": 240,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 46,
+      "matched_leg_contexts": 72,
+      "lower_bounds": {
+        "minimum_switches": 3,
+        "minimum_flips": 1,
+        "minimum_terms": 2,
+        "impossible_under_flip_cap": false,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 6,
+        "span_envelope_intervals": 1,
+        "admissible_columns": 7,
+        "coverage_signatures": 5,
+        "cover_subproblems": 8
+      },
+      "status": "infeasible within requested caps",
+      "searched_through": 3
+    },
+    {
+      "case": "three-switch swap with three terms",
+      "caps": {
+        "degree": 1,
+        "terms": 3
+      },
+      "linear_systems": 13,
+      "dimension_ceiling": 7,
+      "ceiling_sources": {
+        "pareto": 729,
+        "term_compression": 13,
+        "factor_compression": 7
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 1,
+      "trace_order_pruned": 25,
+      "support_order_pruned": 12,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 11,
+      "matched_leg_contexts": 5,
+      "lower_bounds": {
+        "minimum_switches": 3,
+        "minimum_flips": 1,
+        "minimum_terms": 2,
+        "impossible_under_flip_cap": false,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 6,
+        "span_envelope_intervals": 1,
+        "admissible_columns": 7,
+        "coverage_signatures": 5,
+        "cover_subproblems": 8
+      },
+      "status": "feasible",
+      "minimum_switches": 3,
+      "witness": {
+        "n": 3,
+        "encoding": [
+          0,
+          1
+        ],
+        "span": "10/13",
+        "biases": [
+          "-2/13",
+          "-4/13",
+          "2/13"
+        ],
+        "terms": [
+          [
+            0,
+            4,
+            "6/13"
+          ],
+          [
+            1,
+            1,
+            "8/13"
+          ],
+          [
+            2,
+            2,
+            "3/13"
+          ]
+        ],
+        "resources": [
+          3,
+          2,
+          1,
+          3
+        ],
+        "traces": [
+          [
+            [
+              [
+                1,
+                "6/13"
+              ],
+              [
+                0,
+                "8/13"
+              ]
+            ],
+            [
+              [
+                1,
+                "4/13"
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                2,
+                "12/13"
+              ]
+            ],
+            [
+              [
+                0,
+                "4/13"
+              ],
+              [
+                2,
+                "2/13"
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "case": "intentional incomplete query",
+      "caps": {
+        "switches": 3,
+        "max_systems": 0
+      },
+      "linear_systems": 0,
+      "dimension_ceiling": 3,
+      "ceiling_sources": {
+        "pareto": 729,
+        "requested_switches": 3,
+        "pairwise_compiler": 14,
+        "unrestricted_compiler": 8
+      },
+      "quotient_vertices": 4,
+      "exact_eliminations": 0,
+      "trace_order_pruned": 25,
+      "support_order_pruned": 0,
+      "winner_conflicts": 0,
+      "symmetry_pruned": 11,
+      "matched_leg_contexts": 5,
+      "lower_bounds": {
+        "minimum_switches": 3,
+        "minimum_flips": 1,
+        "minimum_terms": 0,
+        "impossible_under_flip_cap": false,
+        "relaxation": "exact Boolean cover",
+        "forced_distinctions": 6,
+        "admissible_columns": 7,
+        "coverage_signatures": 5,
+        "cover_subproblems": 8
+      },
+      "status": "inconclusive",
+      "stopped_at_switches": 3,
+      "reason": "linear system limit reached"
+    }
+  ]
+}

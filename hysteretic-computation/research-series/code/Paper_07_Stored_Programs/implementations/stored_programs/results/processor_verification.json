@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "logical_symbol_checks": 31440,
+  "valid_programs": 90,
+  "logical_executions": 1020,
+  "physical": {
+    "switches": 1229,
+    "program_bits": 6,
+    "pulses": 96,
+    "events": 118672,
+    "demonstrations": [
+      {
+        "program": "NOT",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "parameter_sha256": "31d053bdb5c467a6ba8c9affe673c888246142b5618b4ea1af8f3ec6c699b1c7"
+      },
+      {
+        "program": "IDENTITY",
+        "pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "parameter_sha256": "31d053bdb5c467a6ba8c9affe673c888246142b5618b4ea1af8f3ec6c699b1c7"
+      }
+    ]
+  },
+  "seconds": 68.321,
+  "scope": "Two physical programs in one processor; 90 separately tested logical programs. Not an exhaustive physical check of all circuit programs."
+}

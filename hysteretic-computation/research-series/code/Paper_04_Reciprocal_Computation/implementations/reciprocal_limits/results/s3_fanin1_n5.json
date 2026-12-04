@@ -1,0 +1,41 @@
+{
+  "problem": {
+    "table": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "fanin": 1
+  },
+  "result": {
+    "status": "unknown",
+    "reason": "timeout",
+    "n": 5,
+    "build_seconds": 0.004143930000054752,
+    "total_seconds": 6.551465658000097,
+    "formula_bytes": 353355
+  }
+}

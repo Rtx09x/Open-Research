@@ -1,0 +1,145 @@
+{
+  "t2": [
+    {
+      "n": 17,
+      "gap_rank_pruned": 0,
+      "exclusions": {
+        "polynomial_degree": 1
+      },
+      "survivors": []
+    },
+    {
+      "n": 18,
+      "gap_rank_pruned": 5,
+      "exclusions": {
+        "polynomial_degree": 2
+      },
+      "survivors": []
+    },
+    {
+      "n": 19,
+      "gap_rank_pruned": 19,
+      "exclusions": {
+        "polynomial_degree": 4
+      },
+      "survivors": []
+    },
+    {
+      "n": 20,
+      "gap_rank_pruned": 51,
+      "exclusions": {
+        "polynomial_degree": 8,
+        "nonnegative_quadratic": 1
+      },
+      "survivors": []
+    }
+  ],
+  "t3": [
+    {
+      "n": 31,
+      "gap_rank_pruned": 0,
+      "exclusions": {
+        "polynomial_degree": 1
+      },
+      "survivors": []
+    },
+    {
+      "n": 32,
+      "gap_rank_pruned": 7,
+      "exclusions": {
+        "polynomial_degree": 2
+      },
+      "survivors": []
+    },
+    {
+      "n": 33,
+      "gap_rank_pruned": 35,
+      "exclusions": {
+        "polynomial_degree": 3
+      },
+      "survivors": []
+    },
+    {
+      "n": 34,
+      "gap_rank_pruned": 118,
+      "exclusions": {
+        "polynomial_degree": 5
+      },
+      "survivors": []
+    },
+    {
+      "n": 35,
+      "gap_rank_pruned": 324,
+      "exclusions": {
+        "polynomial_degree": 10,
+        "nonnegative_quadratic": 1
+      },
+      "survivors": []
+    },
+    {
+      "n": 36,
+      "gap_rank_pruned": 783,
+      "exclusions": {
+        "polynomial_degree": 20
+      },
+      "survivors": []
+    },
+    {
+      "n": 37,
+      "gap_rank_pruned": 1699,
+      "exclusions": {
+        "polynomial_degree": 36,
+        "nonnegative_quadratic": 1
+      },
+      "survivors": []
+    },
+    {
+      "n": 38,
+      "gap_rank_pruned": 3404,
+      "exclusions": {
+        "polynomial_degree": 64,
+        "nonnegative_quadratic": 1
+      },
+      "survivors": []
+    },
+    {
+      "n": 39,
+      "gap_rank_pruned": 6390,
+      "exclusions": {
+        "polynomial_degree": 108,
+        "nonnegative_quadratic": 2
+      },
+      "survivors": []
+    },
+    {
+      "n": 40,
+      "gap_rank_pruned": 11367,
+      "exclusions": {
+        "polynomial_degree": 175,
+        "nonnegative_quadratic": 6,
+        "polygon": 2
+      },
+      "survivors": []
+    },
+    {
+      "n": 41,
+      "gap_rank_pruned": 19323,
+      "exclusions": {
+        "polynomial_degree": 290,
+        "nonnegative_quadratic": 16,
+        "polygon": 2
+      },
+      "survivors": []
+    },
+    {
+      "n": 42,
+      "gap_rank_pruned": 31620,
+      "exclusions": {
+        "polynomial_degree": 479,
+        "nonnegative_quadratic": 29,
+        "polygon": 4
+      },
+      "survivors": []
+    }
+  ]
+}

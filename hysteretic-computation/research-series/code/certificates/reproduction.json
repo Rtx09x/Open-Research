@@ -1,0 +1,500 @@
+{
+  "status": "PASS",
+  "suite_count": 41,
+  "suites": [
+    {
+      "suite": "1_activity_frontier.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+      "command": [
+        "python",
+        "activity_frontier.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.067
+    },
+    {
+      "suite": "1_adversarial_raw.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "memory_capacity/src/adversarial_raw.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.917
+    },
+    {
+      "suite": "1_check_connected_cover.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/reset_kernels",
+      "command": [
+        "python",
+        "code/check_connected_cover.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.771
+    },
+    {
+      "suite": "1_check_reset.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/reset_kernels",
+      "command": [
+        "python",
+        "code/check_reset.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 5.58
+    },
+    {
+      "suite": "1_check_run.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "memory_capacity/src/check_run.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 20.32
+    },
+    {
+      "suite": "1_ordered_alphabet.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+      "command": [
+        "python",
+        "ordered_alphabet.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.068
+    },
+    {
+      "suite": "1_replay.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+      "command": [
+        "python",
+        "replay.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.767
+    },
+    {
+      "suite": "1_reset_capacity.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+      "command": [
+        "python",
+        "reset_capacity.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 3.882
+    },
+    {
+      "suite": "1_test_memory.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "memory_capacity/src/test_memory.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.469
+    },
+    {
+      "suite": "1_test_verifier.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "interaction_separations/src/test_verifier.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.018
+    },
+    {
+      "suite": "1_verify.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "interaction_separations/src/verify.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.167
+    },
+    {
+      "suite": "1_verify_reset.py",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "interaction_separations/src/verify_reset.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.431
+    },
+    {
+      "suite": "2_amplitude_regions_check.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/amplitude_regions_check.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.996
+    },
+    {
+      "suite": "2_autonomous_rule_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/autonomous_rule_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.67
+    },
+    {
+      "suite": "2_check_clocked_audit.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/check_clocked_audit.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.902
+    },
+    {
+      "suite": "2_check_waveform_witness_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/check_waveform_witness_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.868
+    },
+    {
+      "suite": "2_clocked_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/clocked_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.871
+    },
+    {
+      "suite": "2_digital_input_precision_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/digital_input_precision_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.917
+    },
+    {
+      "suite": "2_fast_bounds_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/fast_bounds_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 33.075
+    },
+    {
+      "suite": "2_replay_pair_clock.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/replay_pair_clock.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.12
+    },
+    {
+      "suite": "2_robust_inputs_checks.py",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+      "command": [
+        "python",
+        "waveform/robust_inputs_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 9.944
+    },
+    {
+      "suite": "3_autonomous_checks.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/autonomous_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 1.37
+    },
+    {
+      "suite": "3_check_order_search.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/check_order_search.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.52
+    },
+    {
+      "suite": "3_compact_compiler.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/compact_compiler.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.171
+    },
+    {
+      "suite": "3_factor_compression.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/factor_compression.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 5.34
+    },
+    {
+      "suite": "3_fanin2_compiler.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/fanin2_compiler.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 21.976
+    },
+    {
+      "suite": "3_fanin3_compiler.py",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+      "command": [
+        "python",
+        "arbitrary/fanin3_compiler.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 8.989
+    },
+    {
+      "suite": "P1_geometry_complete",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/memory",
+      "command": [
+        "python",
+        "exact_geometry/src/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 20.998
+    },
+    {
+      "suite": "P1_strict",
+      "paper": 1,
+      "directory": "Paper_01_Physical_Resources/implementations/strict_unary",
+      "command": [
+        "python",
+        "strict_budget_two.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.083
+    },
+    {
+      "suite": "P2_waveform_extensions",
+      "paper": 2,
+      "directory": "Paper_02_Scalar_Waveforms/implementations/waveform_extensions",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 40.467
+    },
+    {
+      "suite": "P3_architectural_limits",
+      "paper": 3,
+      "directory": "Paper_03_Sparse_Architectures/implementations/architectural_limits",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 7.357
+    },
+    {
+      "suite": "P4_circuits",
+      "paper": 4,
+      "directory": "Paper_04_Reciprocal_Computation/implementations/circuit_compiler",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 63.076
+    },
+    {
+      "suite": "P4_compact",
+      "paper": 4,
+      "directory": "Paper_04_Reciprocal_Computation/implementations/compact_tables",
+      "command": [
+        "python",
+        "code/run_all.py",
+        "--extended"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 132.735
+    },
+    {
+      "suite": "P4_reverse",
+      "paper": 4,
+      "directory": "Paper_04_Reciprocal_Computation/implementations/reverse_compiler",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 14.636
+    },
+    {
+      "suite": "P4_tables",
+      "paper": 4,
+      "directory": "Paper_04_Reciprocal_Computation/implementations/reciprocal_tables",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 18.826
+    },
+    {
+      "suite": "P4_unary",
+      "paper": 4,
+      "directory": "Paper_04_Reciprocal_Computation/implementations/unary_reciprocal",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 16.455
+    },
+    {
+      "suite": "P5_guard_geometry",
+      "paper": 5,
+      "directory": "Paper_05_Capacity_and_Robustness/implementations/guard_duality",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 6.837
+    },
+    {
+      "suite": "P5_robust",
+      "paper": 5,
+      "directory": "Paper_05_Capacity_and_Robustness/implementations/robust_synthesis",
+      "command": [
+        "python",
+        "code/run_checks.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 26.399
+    },
+    {
+      "suite": "P6_minimization",
+      "paper": 6,
+      "directory": "Paper_06_Synthesis_Complexity/implementations/table_minimization",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 27.915
+    },
+    {
+      "suite": "P7_programs",
+      "paper": 7,
+      "directory": "Paper_07_Stored_Programs/implementations/stored_programs",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 174.957
+    },
+    {
+      "suite": "P8_interactive",
+      "paper": 8,
+      "directory": "Paper_08_Interactive_Systems/implementations/interactive_systems",
+      "command": [
+        "python",
+        "code/run_all.py"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 168.771
+    }
+  ],
+  "interpretation": "Exact finite replay and certificate suites. Mathematical generality is established by the accompanying proofs, not by these counts."
+}

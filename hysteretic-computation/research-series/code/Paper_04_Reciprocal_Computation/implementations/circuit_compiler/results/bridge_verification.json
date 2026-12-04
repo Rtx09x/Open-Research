@@ -1,0 +1,276 @@
+{
+  "totals_main": {
+    "devices": 1221,
+    "pulses": 12149,
+    "events": 1143630
+  },
+  "suites": [
+    {
+      "suite": "all_tables",
+      "m": 2,
+      "q": 1,
+      "devices": 4,
+      "pulses": 8,
+      "events": 288,
+      "seconds": 0.007
+    },
+    {
+      "suite": "all_tables",
+      "m": 2,
+      "q": 2,
+      "devices": 16,
+      "pulses": 64,
+      "events": 2816,
+      "seconds": 0.059
+    },
+    {
+      "suite": "all_tables",
+      "m": 2,
+      "q": 3,
+      "devices": 64,
+      "pulses": 384,
+      "events": 19968,
+      "seconds": 0.528
+    },
+    {
+      "suite": "all_tables",
+      "m": 3,
+      "q": 1,
+      "devices": 27,
+      "pulses": 81,
+      "events": 4374,
+      "seconds": 0.115
+    },
+    {
+      "suite": "all_tables",
+      "m": 3,
+      "q": 2,
+      "devices": 729,
+      "pulses": 4374,
+      "events": 297432,
+      "seconds": 8.759
+    },
+    {
+      "suite": "all_tables",
+      "m": 4,
+      "q": 1,
+      "devices": 256,
+      "pulses": 1024,
+      "events": 59392,
+      "seconds": 1.753
+    },
+    {
+      "suite": "random_circuits",
+      "devices": 120,
+      "pulses": 4118,
+      "events": 472496,
+      "seconds": 23.677
+    }
+  ],
+  "continuous": [
+    {
+      "k": 3,
+      "pulses": 1000,
+      "events": 74092
+    },
+    {
+      "k": 8,
+      "pulses": 1000,
+      "events": 174116
+    }
+  ],
+  "large_symbolic_state_spaces": [
+    {
+      "bits": 10,
+      "logical_states": 1024,
+      "switches": 209,
+      "pulses": 32,
+      "events": 6912,
+      "minimum_tested_gap": "1/1727000"
+    },
+    {
+      "bits": 16,
+      "logical_states": 65536,
+      "switches": 329,
+      "pulses": 32,
+      "events": 10752,
+      "minimum_tested_gap": "1/5933000"
+    },
+    {
+      "bits": 32,
+      "logical_states": 4294967296,
+      "switches": 649,
+      "pulses": 32,
+      "events": 20992,
+      "minimum_tested_gap": "1/40029000"
+    }
+  ],
+  "cross_engine": [
+    {
+      "k": 1,
+      "state": 0,
+      "command": 0,
+      "events": 34
+    },
+    {
+      "k": 1,
+      "state": 0,
+      "command": 1,
+      "events": 38
+    },
+    {
+      "k": 1,
+      "state": 1,
+      "command": 0,
+      "events": 34
+    },
+    {
+      "k": 1,
+      "state": 1,
+      "command": 1,
+      "events": 38
+    },
+    {
+      "k": 2,
+      "state": 0,
+      "command": 0,
+      "events": 54
+    },
+    {
+      "k": 2,
+      "state": 0,
+      "command": 1,
+      "events": 58
+    },
+    {
+      "k": 2,
+      "state": 3,
+      "command": 0,
+      "events": 54
+    },
+    {
+      "k": 2,
+      "state": 3,
+      "command": 1,
+      "events": 58
+    },
+    {
+      "k": 3,
+      "state": 0,
+      "command": 0,
+      "events": 74
+    },
+    {
+      "k": 3,
+      "state": 0,
+      "command": 1,
+      "events": 78
+    },
+    {
+      "k": 3,
+      "state": 7,
+      "command": 0,
+      "events": 74
+    },
+    {
+      "k": 3,
+      "state": 7,
+      "command": 1,
+      "events": 78
+    }
+  ],
+  "noise_tests": [
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "37/1736000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "83/3906000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "331/15624000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "997/46872000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "143/6696000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "37/1736000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "199/9374400",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "37/1736000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "83/3906000",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "1/46872",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "199/9374400",
+      "max_occupancy": 39,
+      "switches": 61
+    },
+    {
+      "pulses": 6,
+      "events": 408,
+      "minimum_gap": "1/46872",
+      "max_occupancy": 39,
+      "switches": 61
+    }
+  ],
+  "noise_epsilon": "1/46872000",
+  "negative_controls": [
+    "asymmetric_edge_rejected",
+    "wrong_table_rejected",
+    "missing_cleanup_clock_rejected"
+  ],
+  "seconds": 57.267,
+  "qualification": "Finite exact checks support the implementation; the all-size statement is proved separately. Cross-engine and noise replays are not included in main totals."
+}

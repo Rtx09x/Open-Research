@@ -1,0 +1,1900 @@
+{
+  "n": 4,
+  "encoding": [
+    0,
+    1
+  ],
+  "paths": [
+    [
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  ],
+  "order": [
+    "a0",
+    "a1",
+    "a2",
+    "a3",
+    "w0_1",
+    "w0_2",
+    "w0_3",
+    "w1_2",
+    "w1_3",
+    "w2_3",
+    "Delta",
+    "H"
+  ],
+  "strict_reference": [
+    "-1/32",
+    "3/32",
+    "1/32",
+    "-1/16",
+    "1/8",
+    "1/8",
+    "11/32",
+    "-1/32",
+    "3/4",
+    "29/32",
+    "1",
+    "2"
+  ],
+  "boundary_equal_span": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1"
+  ],
+  "boundary_zero_span": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1"
+  ],
+  "formula": "lambda=min(Delta,H-Delta); theta=lambda*P+(Delta-lambda)*B1+(H-Delta-lambda)*B2",
+  "strict_inequality_matrix": [
+    [
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      -1
+    ],
+    [
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      -1
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      -1,
+      0,
+      1,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "slacks": [
+    [
+      "57/32",
+      "1",
+      "1"
+    ],
+    [
+      "25/16",
+      "1",
+      "1"
+    ],
+    [
+      "11/16",
+      "0",
+      "1"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "19/8",
+      "1",
+      "1"
+    ],
+    [
+      "19/32",
+      "0",
+      "0"
+    ],
+    [
+      "15/16",
+      "0",
+      "0"
+    ],
+    [
+      "5/8",
+      "0",
+      "1"
+    ],
+    [
+      "17/16",
+      "1",
+      "0"
+    ],
+    [
+      "3/4",
+      "0",
+      "1"
+    ],
+    [
+      "31/32",
+      "1",
+      "0"
+    ],
+    [
+      "17/32",
+      "0",
+      "0"
+    ],
+    [
+      "49/32",
+      "1",
+      "0"
+    ],
+    [
+      "1/8",
+      "0",
+      "0"
+    ],
+    [
+      "21/32",
+      "0",
+      "0"
+    ],
+    [
+      "1/4",
+      "0",
+      "0"
+    ],
+    [
+      "13/16",
+      "0",
+      "1"
+    ],
+    [
+      "29/16",
+      "1",
+      "1"
+    ],
+    [
+      "1/32",
+      "0",
+      "1"
+    ],
+    [
+      "33/32",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "7/4",
+      "0",
+      "1"
+    ],
+    [
+      "1/16",
+      "0",
+      "0"
+    ],
+    [
+      "17/16",
+      "1",
+      "0"
+    ],
+    [
+      "13/16",
+      "0",
+      "0"
+    ],
+    [
+      "57/32",
+      "1",
+      "1"
+    ],
+    [
+      "3/32",
+      "0",
+      "1"
+    ],
+    [
+      "15/16",
+      "1",
+      "0"
+    ],
+    [
+      "1/16",
+      "0",
+      "1"
+    ],
+    [
+      "15/8",
+      "1",
+      "1"
+    ],
+    [
+      "27/32",
+      "0",
+      "1"
+    ],
+    [
+      "1/8",
+      "0",
+      "0"
+    ],
+    [
+      "33/32",
+      "0",
+      "1"
+    ],
+    [
+      "29/32",
+      "1",
+      "0"
+    ],
+    [
+      "31/32",
+      "1",
+      "1"
+    ],
+    [
+      "17/16",
+      "0",
+      "1"
+    ],
+    [
+      "2",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "15/16",
+      "1",
+      "0"
+    ],
+    [
+      "41/32",
+      "1",
+      "0"
+    ],
+    [
+      "33/32",
+      "0",
+      "0"
+    ],
+    [
+      "15/16",
+      "0",
+      "0"
+    ],
+    [
+      "3/32",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "3/32",
+      "1",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "33/32",
+      "1",
+      "0"
+    ],
+    [
+      "37/32",
+      "1",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "1/16",
+      "0",
+      "0"
+    ],
+    [
+      "17/16",
+      "1",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "1/16",
+      "0",
+      "0"
+    ],
+    [
+      "17/16",
+      "1",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "5/32",
+      "0",
+      "0"
+    ],
+    [
+      "29/32",
+      "0",
+      "0"
+    ],
+    [
+      "15/16",
+      "1",
+      "0"
+    ],
+    [
+      "35/32",
+      "1",
+      "0"
+    ],
+    [
+      "1/16",
+      "0",
+      "0"
+    ],
+    [
+      "7/32",
+      "0",
+      "0"
+    ],
+    [
+      "39/32",
+      "1",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "33/32",
+      "1",
+      "0"
+    ],
+    [
+      "5/32",
+      "0",
+      "0"
+    ],
+    [
+      "15/16",
+      "1",
+      "0"
+    ],
+    [
+      "3/32",
+      "0",
+      "0"
+    ],
+    [
+      "7/32",
+      "0",
+      "0"
+    ],
+    [
+      "1/32",
+      "0",
+      "0"
+    ],
+    [
+      "33/32",
+      "1",
+      "0"
+    ],
+    [
+      "3/8",
+      "0",
+      "0"
+    ],
+    [
+      "31/32",
+      "1",
+      "0"
+    ],
+    [
+      "7/32",
+      "0",
+      "0"
+    ]
+  ],
+  "status": "ALL_COMPARISONS_POSITIVE_FOR_H_GREATER_THAN_DELTA_GREATER_THAN_ZERO",
+  "exact_replays": [
+    {
+      "Delta": "1",
+      "H": "11/10",
+      "lambda": "1/10",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/320",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "101/100",
+      "lambda": "1/100",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/3200",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "1001/1000",
+      "lambda": "1/1000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "10001/10000",
+      "lambda": "1/10000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/320000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "100001/100000",
+      "lambda": "1/100000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/3200000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "1000001/1000000",
+      "lambda": "1/1000000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32000000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "10000001/10000000",
+      "lambda": "1/10000000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/320000000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "100000001/100000000",
+      "lambda": "1/100000000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/3200000000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "1000000001/1000000000",
+      "lambda": "1/1000000000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32000000000",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "2",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "11",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "101",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "1001",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "10001",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "100001",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "1000001",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1",
+      "H": "10000001",
+      "lambda": "1",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1/7",
+      "H": "39/77",
+      "lambda": "1/7",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/224",
+        "recorded_traces_checked": false
+      }
+    },
+    {
+      "Delta": "1000000",
+      "H": "1000000000001/1000000",
+      "lambda": "1/1000000",
+      "replay": {
+        "status": "verified witness",
+        "resources": {
+          "switches": 4,
+          "flips": 3,
+          "degree": 1,
+          "terms": 12
+        },
+        "caps": {},
+        "logical_states": 2,
+        "commands": 1,
+        "pulses_replayed": 2,
+        "measured_legs_replayed": 4,
+        "events_replayed": 10,
+        "minimum_strict_margin": "1/32000000",
+        "recorded_traces_checked": false
+      }
+    }
+  ]
+}

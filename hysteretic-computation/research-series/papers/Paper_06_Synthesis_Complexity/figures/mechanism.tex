@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={draw,rounded corners=2pt,minimum height=10mm,text width=28mm,align=center}]
+\node[box] (a) at (0,0.75) {Short keyed rule};
+\node[box] (b) at (0,-0.75) {Random table};
+\node[box] (t) at (4,0) {Complete\ instruction table};
+\node[box] (o) at (8,0) {Hypothetical\ fast optimizer};
+\draw[->] (a)--(t);\draw[->] (b)--(t);\draw[->] (t)--(o);
+\node[align=center] (d) at (8,-1.65) {Small versus large\\hardware requirement};
+\draw[->] (o)--(d);
+\end{tikzpicture}

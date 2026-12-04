@@ -1,0 +1,64 @@
+{
+  "tree_nodes": 59,
+  "cells": 10,
+  "hyperplanes": 10,
+  "all_certificates_exact": true,
+  "tampered_leaf_rejected": true,
+  "long_chain_root_check": 10000,
+  "two_state_two_command_tables_checked": 16,
+  "realized_tables": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "root_propagation_vs_bruteforce_cases": 300,
+  "seconds": 0.109,
+  "qualification": "Only the N=1,q=2 cell atlas is enumerated. The general complexity argument is in the proof note; this is not a scalable exact optimizer."
+}

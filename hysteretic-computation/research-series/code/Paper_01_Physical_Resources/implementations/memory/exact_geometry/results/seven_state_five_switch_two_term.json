@@ -1,0 +1,113 @@
+{
+  "kind": "explicit_polynomial",
+  "n": 5,
+  "scale": 48,
+  "low": 0,
+  "highs": [
+    144
+  ],
+  "codes": [
+    5,
+    1,
+    4,
+    2,
+    13,
+    21,
+    29
+  ],
+  "f": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    5,
+    6
+  ],
+  "up": [
+    [
+      {
+        "mask": 0,
+        "coefficient": 97
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 242
+      },
+      {
+        "mask": 1,
+        "coefficient": 96
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 99
+      },
+      {
+        "mask": 2,
+        "coefficient": 96
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 196
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 197
+      }
+    ]
+  ],
+  "down": [
+    [
+      {
+        "mask": 0,
+        "coefficient": -191
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -46
+      },
+      {
+        "mask": 1,
+        "coefficient": 96
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -189
+      },
+      {
+        "mask": 2,
+        "coefficient": 96
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -92
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -91
+      }
+    ]
+  ],
+  "common_shifts": true,
+  "uniform_span": true,
+  "degree": 1,
+  "global_avalanche_free_guarantee": true,
+  "directed_monomial_support": 2,
+  "optimality_note": "Feasible five-bit two-term upper bound; no minimum at this resource point is claimed."
+}

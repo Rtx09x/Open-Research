@@ -1,0 +1,20 @@
+{
+  "n": 13,
+  "logical_states": 1000,
+  "verification": {
+    "trials": 1000,
+    "flip_count_histogram": [
+      0,
+      0,
+      1000
+    ],
+    "minimum_slack_numerator": 99,
+    "scale": 112
+  },
+  "analysis": {
+    "method": "saved exact cycle",
+    "capacity_lower_bound": 13,
+    "exact_switch_minimum": true,
+    "note": "Rich-interaction switch minimum; interaction order itself is not minimized."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python recovery.py",
+      "result": "passed"
+    },
+    {
+      "command": "python mixed35.py",
+      "result": "passed"
+    }
+  ]
+}

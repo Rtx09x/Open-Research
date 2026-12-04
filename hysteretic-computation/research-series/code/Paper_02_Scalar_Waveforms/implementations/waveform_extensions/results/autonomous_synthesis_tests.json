@@ -1,0 +1,34 @@
+{
+  "small_crosschecks": 120,
+  "feasible": 46,
+  "infeasible": 74,
+  "strongly_connected_optimal_designs": [
+    {
+      "states": 2,
+      "switches": 1,
+      "synthesis_seconds": 0.00016295200020977063,
+      "independent_check": "PASS"
+    },
+    {
+      "states": 4,
+      "switches": 3,
+      "synthesis_seconds": 0.0011106420006399276,
+      "independent_check": "PASS"
+    },
+    {
+      "states": 8,
+      "switches": 7,
+      "synthesis_seconds": 0.009163869999611052,
+      "independent_check": "PASS"
+    },
+    {
+      "states": 16,
+      "switches": 15,
+      "synthesis_seconds": 0.11514536699996825,
+      "independent_check": "PASS"
+    }
+  ],
+  "two_cycle_impossibility_control": "PASS",
+  "seconds": 0.5296169700004612,
+  "status": "PASS"
+}

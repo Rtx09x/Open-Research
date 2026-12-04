@@ -1,0 +1,122 @@
+[
+  {
+    "rungs": 2,
+    "twist": 1,
+    "maximum_cut": 4,
+    "lower": 9316350845,
+    "upper": 9316350846,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 3,
+    "twist": 0,
+    "maximum_cut": 7,
+    "lower": 9516814769,
+    "upper": 9516814770,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 3,
+    "twist": 1,
+    "maximum_cut": 9,
+    "lower": 8663435823,
+    "upper": 8663435824,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 4,
+    "twist": 0,
+    "maximum_cut": 12,
+    "lower": 8363789702,
+    "upper": 8363789704,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 4,
+    "twist": 1,
+    "maximum_cut": 10,
+    "lower": 9610103920,
+    "upper": 9610103921,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 5,
+    "twist": 0,
+    "maximum_cut": 13,
+    "lower": 9499560872,
+    "upper": 9499560874,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 5,
+    "twist": 1,
+    "maximum_cut": 15,
+    "lower": 8249699343,
+    "upper": 8249699344,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 6,
+    "twist": 0,
+    "maximum_cut": 18,
+    "lower": 8217158672,
+    "upper": 8217158674,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 6,
+    "twist": 1,
+    "maximum_cut": 16,
+    "lower": 9257379205,
+    "upper": 9257379207,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 7,
+    "twist": 0,
+    "maximum_cut": 19,
+    "lower": 9103829341,
+    "upper": 9103829343,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 7,
+    "twist": 1,
+    "maximum_cut": 21,
+    "lower": 8235854023,
+    "upper": 8235854025,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 8,
+    "twist": 0,
+    "maximum_cut": 24,
+    "lower": 8235854023,
+    "upper": 8235854025,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 8,
+    "twist": 1,
+    "maximum_cut": 22,
+    "lower": 8984568025,
+    "upper": 8984568027,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 9,
+    "twist": 0,
+    "maximum_cut": 25,
+    "lower": 8894722344,
+    "upper": 8894722347,
+    "denominator": 10000000000
+  },
+  {
+    "rungs": 9,
+    "twist": 1,
+    "maximum_cut": 27,
+    "lower": 8235854023,
+    "upper": 8235854025,
+    "denominator": 10000000000
+  }
+]

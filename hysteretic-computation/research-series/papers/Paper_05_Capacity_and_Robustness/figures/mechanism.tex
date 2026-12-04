@@ -1,0 +1,7 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={draw,rounded corners=2pt,minimum height=11mm,text width=38mm,align=center}]
+\node[box] (s) at (0,0) {Live state\\$N$ binary switches};
+\node[box] (p) at (5.4,0) {Installed parameters\\wiring, biases, strengths};
+\node[box,text width=53mm] (b) at (2.7,-1.8) {Command behavior\\state transition maps};
+\draw[->,thick] (s)--(b);\draw[->,thick] (p)--(b);
+\node[align=center] at (2.7,-2.8) {Behavioral description capacity is distinct from runtime memory.};
+\end{tikzpicture}

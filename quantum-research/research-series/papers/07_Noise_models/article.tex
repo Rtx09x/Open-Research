@@ -1,0 +1,53 @@
+\section{Introduction}\label{introduction}
+
+Exact correction under equivalent sets of error-product conditions does not imply equal approximate recovery errors. We keep the encoding and the full diamond norm fixed and change only the promise about physical damage. The binomial family is due to Ouyang \cite{gnu}; its separated surviving sectors make it possible to optimize the receiver exactly, rather than test a single decoder \cite{bo,error}.
+
+\begin{table}[ht]\centering\begin{tabular}{@{}p{.48\linewidth}p{.40\linewidth}@{}}\toprule Noise on the same 20,100-qubit code & Full logical diamond error\\\midrule
+Known loss of 200 sites & $7.7504\times10^{-41}<\delta<7.7506\times10^{-41}$\\Coherent channel using 79 address queries & $\delta>0.8198$ for every decoder\\\bottomrule\end{tabular}\caption{The first row encloses an optimum; the second bounds an explicitly different physical channel.}\end{table}
+\section{A receiver that attains the converse}\label{a-receiver-that-attains-the-converse}
+
+Set \(n=gm\) and put normalized population \(2^{1-m}\binom mi\) on Dicke row \(gi\) of logical word \(b\) when \(i\equiv b\pmod2\). Suppose \(k<g\) specified qubits are erased. The probability of \(a\) lost excitations is
+
+\[p_b(a)=\frac{2^{1-m}}{\binom nk}\sum_{i\equiv b\ (2)}\binom mi\binom{gi}a\binom{n-gi}{k-a}.\]
+
+The Dicke Schmidt decomposition gives this hypergeometric mixture directly:
+\[
+ |D_w^n\rangle=\sum_a\sqrt{\frac{\binom ka\binom{n-k}{w-a}}{\binom nw}}\,|D_a^k\rangle|D_{w-a}^{n-k}\rangle .
+\]
+With $|\phi_{ba}\rangle$ the unnormalized surviving vector obtained by projecting the lost subsystem on $|D_a^k\rangle$, the loss channel on the logical input $|b\rangle\langle b'|$ is $\sum_a|\phi_{ba}\rangle\langle\phi_{b'a}|$. In particular $\|\phi_{ba}\|^2=p_b(a)$; the formula above follows by rearranging the three binomial coefficients. Since \(gi-a=gj-a'\) implies \(i=j\) and \(a=a'\), surviving sectors for different \(a\) are orthogonal; the two logical words within each sector have disjoint supports. A sector measurement therefore reads \(a\) without resolving a logical basis state.
+
+\textbf{Theorem 1.} The minimum full diamond distance from the recovered channel to the logical identity is \(1-B\), with \(B=\sum_a\sqrt{p_0(a)p_1(a)}\).
+
+\textbf{Proof.} Map the two normalized surviving words in sector \(a\) back to their logical basis vectors, completing the map arbitrarily on unused dimensions. Each resulting logical Kraus coefficient is diagonal with entries \(\sqrt{p_b(a)}\). The recovery fixes both logical diagonals and multiplies off-diagonals by \(B\). Its distance to the identity is \(1-B\) since it is dephasing by \(Z\) with probability \((1-B)/2\).
+
+For the opposite inequality, send half a Bell state through any decoder with Kraus operators $R_\ell$. Its Bell probability is
+\[
+ F_e=\frac14\sum_{a,\ell}|\langle0|R_\ell\phi_{0a}\rangle+\langle1|R_\ell\phi_{1a}\rangle|^2.
+\]
+Trace preservation bounds each squared-amplitude sum by $p_b(a)$. The triangle inequality in the Kraus index gives $F_e\le\frac14\sum_a(\sqrt{p_0(a)}+\sqrt{p_1(a)})^2$. The diagonal contributions to Bell overlap in sector \(a\) cannot exceed the corresponding sector populations, and the absolute cross contribution is bounded by \(\sqrt{p_0(a)p_1(a)}\) by Cauchy--Schwarz on Kraus amplitudes. Summation gives Bell overlap at most \((1+B)/2\). Measuring the target Bell projector shows full trace distance at least twice the failure probability. This also lower-bounds the channel diamond distance. \(\square\)
+
+For \(K\) logical labels with the same sector orthogonality, the corresponding maximum Bell fidelity is \(K^{-2}\sum_a(\sum_j\sqrt{p_j(a)})^2\). The optimum success probability of heralded perfect recovery is \(\sum_a\min_j p_j(a)\). A scaled inverse diagonal filter attains this in each sector. Conversely a perfect success channel has rank-one Choi matrix, so each success Kraus operator is proportional to identity and has common mass at most the least input-sector mass.
+
+\section{Access to coherent errors across positions}\label{access-to-coherent-errors-across-positions}
+
+Let \(|s\rangle=n^{-1/2}\sum_j |j\rangle\) be a uniform address. The address-controlled Pauli \(D=\sum_j|j\rangle\langle j|\otimes Z_j\) is a single query. On a physical basis string of weight \(w\), \(W=(2|s\rangle\langle s|-I)D\) is a product of reflections, and \(\langle s|W^h|s\rangle=T_h(1-2w/n)\) with \(T_h(\cos\theta)=\cos(h\theta)\). Put the choice of \(W^q\) or \(W^{-q}\) in a coherent control and discard the address and control to the environment. Every physical Kraus operator is a sum of weight-at-most-\(q\) Pauli strings. This is not a channel on one fixed set of \(q\) sites.
+
+The environmental control has plus probability \(r_b=(1+2^{1-m}\sum_{i\equiv b\ (2)}\binom mi T_{2q}(1-2i/m))/2\). To justify the converse, let $|\psi_b\rangle$ denote the joint physical--environment output on logical input $b$ and $X=\Tr_E|\psi_0\rangle\langle\psi_1|$. Trace-norm duality and the purification form of fidelity give $\|X\|_1=\max_U|\langle\psi_1|(U\otimes I)|\psi_0\rangle|=F_{\rm root}(\rho_E^0,\rho_E^1)$, with the maximum over physical unitaries (a partial isometry can be extended). This equality is independent of the decoder. Measurement increases root fidelity; recovery cannot increase the trace norm of the cross block. Hence the same Bell test gives the following lower bound for \emph{every} decoder:
+
+\[\delta_{\rm coherent}\ge1-\sqrt{r_0r_1}-\sqrt{(1-r_0)(1-r_1)}.\]
+
+At \((g,m,k,q)=(201,100,200,79)\) the 20,100-qubit encoding has optimal loss error between \(7.7504\times10^{-41}\) and \(7.7506\times10^{-41}\). The coherent bound exceeds \(0.8198\). The certificate computes binomial masses and the recurrence \(T_{h+1}=2xT_h-T_{h-1}\) as rationals, then encloses square roots by integer square roots. These are full channel distances, not experimental failure probabilities.
+
+\section{Separation for a growing family}\label{separation-for-a-growing-family}
+
+Take even \(m\), \(g=2m+1\), \(k=2m\) and \(q\) the nearest integer to \(\pi m/4\). Generate \(m\) fair hidden bits conditioned on parity, replicate each \(g\) times and sample \(k\) physical positions without replacement. The sum of the sample has exactly the hypergeometric-mixture law. Unless every group is touched the two parity-conditioned observations agree in distribution. Thus \(1-B\) is at most the probability of touching all groups. Under sampling with replacement, independent Poisson counts of mean two conditioned on total \(2m\) bound this probability above by \((1-e^{-2})^m/\Pr\{\mathrm{Pois}(2m)=2m\}\). Conditioning on distinct physical positions costs only a bounded factor: its probability is $\prod_{j=0}^{k-1}(1-j/n)\ge\exp(-\sum_j j/(n-j))$, whose exponent is bounded when $k=2m$, $n=m(2m+1)$. The two parity mixtures have total variation at most the touching probability by coupling all observed hidden bits. Since $1-\sum_a\sqrt{p_0(a)p_1(a)}\le\frac12\sum_a|p_0(a)-p_1(a)|$, the same bound applies to optimal diamond error. The known-loss error is exponentially small in \(m\).
+
+On the binomial bulk \(i=m/2+j\), \(|j|\le\sqrt{m}\log m\), Taylor expansion gives \(2q\arccos(-2j/m)=q\pi+\pi j+O((\log m)^3/\sqrt m)\). The complementary tail has vanishing mass on both parities. Thus the two \(r_b\) approach opposite endpoints, up to interchange, and the coherent error lower bound approaches one. This establishes a difference of physical promises for the same code, not a difference between optimized universal resource thresholds.
+
+\section{An averaged marginal need not describe a physical recovery}\label{an-averaged-marginal-need-not-describe-a-physical-recovery}
+
+On 35 sites take positive magnetic weights \(s_i=(7,11,23,35)_i/2\) and masses proportional to \(|s_i\prod_{j\ne i}(s_i^2-s_j^2)|^{-1}\). Interpolation gives vanishing signed moments of orders one, three and five. Form a Kramers pair on \(s_0,s_2\) and their negatives, and a second on \(-s_1,-s_3\) and their negatives. Give each pair its total population as a mixing probability. Each rail has orthogonal rows after six specified losses; averaging the logical six-site marginals cancels the residual. However, the encoder's branch record is another environmental system. Giving the branch to the receiver can only improve optimal recovery. The resulting Bell fidelity is the average of \((1+B_j)/2\) with the two branch overlaps from the hypergeometric formula. Rational evaluation gives a strict upper bound of 0.883281 on the fidelity; the full diamond error exceeds 0.233438. This does not exclude all 35-qubit isometric encodings.
+
+\section{Discussion}\label{discussion}
+
+The separation is operational for one family and two different noise promises. It does not determine whether the optimal exact and approximate resource coefficients coincide.

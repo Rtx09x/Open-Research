@@ -1,0 +1,173 @@
+{
+  "kind": "explicit_polynomial",
+  "n": 4,
+  "scale": 80,
+  "low": 0,
+  "highs": [
+    642
+  ],
+  "codes": [
+    1,
+    2,
+    0,
+    4,
+    5,
+    7,
+    8
+  ],
+  "f": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    5,
+    6
+  ],
+  "up": [
+    [
+      {
+        "mask": 0,
+        "coefficient": 323
+      },
+      {
+        "mask": 2,
+        "coefficient": 160
+      },
+      {
+        "mask": 4,
+        "coefficient": 320
+      },
+      {
+        "mask": 8,
+        "coefficient": 480
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 804
+      },
+      {
+        "mask": 1,
+        "coefficient": 640
+      },
+      {
+        "mask": 4,
+        "coefficient": -320
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 1125
+      },
+      {
+        "mask": 1,
+        "coefficient": -320
+      },
+      {
+        "mask": 2,
+        "coefficient": 320
+      },
+      {
+        "mask": 8,
+        "coefficient": -320
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 486
+      },
+      {
+        "mask": 1,
+        "coefficient": 320
+      },
+      {
+        "mask": 2,
+        "coefficient": 160
+      },
+      {
+        "mask": 4,
+        "coefficient": 160
+      }
+    ]
+  ],
+  "down": [
+    [
+      {
+        "mask": 0,
+        "coefficient": -959
+      },
+      {
+        "mask": 2,
+        "coefficient": 160
+      },
+      {
+        "mask": 4,
+        "coefficient": 320
+      },
+      {
+        "mask": 8,
+        "coefficient": 480
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -478
+      },
+      {
+        "mask": 1,
+        "coefficient": 640
+      },
+      {
+        "mask": 4,
+        "coefficient": -320
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -157
+      },
+      {
+        "mask": 1,
+        "coefficient": -320
+      },
+      {
+        "mask": 2,
+        "coefficient": 320
+      },
+      {
+        "mask": 8,
+        "coefficient": -320
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -796
+      },
+      {
+        "mask": 1,
+        "coefficient": 320
+      },
+      {
+        "mask": 2,
+        "coefficient": 160
+      },
+      {
+        "mask": 4,
+        "coefficient": 160
+      }
+    ]
+  ],
+  "band_lift_scaled": 162,
+  "source_fingerprint": "cd0e51f9bd69a63392c77c0d9a462927b8860782157eb7d5561ea238e9543323",
+  "common_shifts": true,
+  "uniform_span": true,
+  "nonnegative_shifts": false,
+  "directed_monomial_support": 11
+}

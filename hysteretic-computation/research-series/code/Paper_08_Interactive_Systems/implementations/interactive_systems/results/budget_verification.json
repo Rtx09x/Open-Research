@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "feasible": {
+    "status": "FEASIBLE_CONSTRUCTION",
+    "budget": {
+      "switches": 100,
+      "edges": null,
+      "degree": null
+    },
+    "selected": {
+      "name": "shared_and_pruned",
+      "switches": 53,
+      "internal_edges_including_readout": 152,
+      "max_internal_degree": 28,
+      "violated_limits": []
+    },
+    "candidates": [
+      {
+        "name": "direct",
+        "switches": 65,
+        "internal_edges_including_readout": 190,
+        "max_internal_degree": 34,
+        "violated_limits": []
+      },
+      {
+        "name": "shared_and_pruned",
+        "switches": 53,
+        "internal_edges_including_readout": 152,
+        "max_internal_degree": 28,
+        "violated_limits": []
+      }
+    ],
+    "output_latch_extension_required": true,
+    "not_claimed": "Global optimality, manufacturing feasibility, wall-clock speed or energy advantage."
+  },
+  "not_found": {
+    "status": "NO_CERTIFIED_DESIGN_FOUND",
+    "budget": {
+      "switches": 20,
+      "edges": null,
+      "degree": null
+    },
+    "candidates": [
+      {
+        "name": "direct",
+        "switches": 65,
+        "internal_edges_including_readout": 190,
+        "max_internal_degree": 34,
+        "violated_limits": [
+          "switches"
+        ]
+      },
+      {
+        "name": "shared_and_pruned",
+        "switches": 53,
+        "internal_edges_including_readout": 152,
+        "max_internal_degree": 28,
+        "violated_limits": [
+          "switches"
+        ]
+      }
+    ],
+    "warning": "This does NOT prove that no suitable architecture fits."
+  },
+  "proven_impossible": {
+    "status": "PROVEN_INFEASIBLE",
+    "reason": "Distinct baseline encodings exceed the number of binary configurations.",
+    "lower_bound_switches": 2,
+    "budget_switches": 1
+  }
+}

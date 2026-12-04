@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "scripts": [
+    "run_bridge_tests.py",
+    "run_composition_tests.py",
+    "amplitude_window.py",
+    "cell_search.py",
+    "resource_precision.py"
+  ],
+  "seconds": 62.243,
+  "qualification": "Exact finite checks and certificates, not a substitute for all-size proof review."
+}

@@ -1,0 +1,234 @@
+{
+  "composition_and_pareto": [
+    {
+      "states": 1,
+      "commands": 0,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 1,
+      "valid_device_encodings": 1
+    },
+    {
+      "states": 1,
+      "commands": 1,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 1,
+      "valid_device_encodings": 1
+    },
+    {
+      "states": 1,
+      "commands": 2,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 1,
+      "valid_device_encodings": 1
+    },
+    {
+      "states": 2,
+      "commands": 0,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 2,
+      "valid_device_encodings": 2
+    },
+    {
+      "states": 2,
+      "commands": 1,
+      "tables": 4,
+      "realizable": 3,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 3,
+      "physical_devices": 3,
+      "valid_device_encodings": 4
+    },
+    {
+      "states": 2,
+      "commands": 2,
+      "tables": 16,
+      "realizable": 5,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 5,
+      "physical_devices": 4,
+      "valid_device_encodings": 6
+    },
+    {
+      "states": 3,
+      "commands": 0,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 3,
+      "valid_device_encodings": 24
+    },
+    {
+      "states": 3,
+      "commands": 1,
+      "tables": 27,
+      "realizable": 10,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 10,
+      "physical_devices": 7,
+      "valid_device_encodings": 66
+    },
+    {
+      "states": 3,
+      "commands": 2,
+      "tables": 729,
+      "realizable": 31,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 31,
+      "physical_devices": 13,
+      "valid_device_encodings": 132
+    },
+    {
+      "states": 4,
+      "commands": 0,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 4,
+      "valid_device_encodings": 1704
+    },
+    {
+      "states": 4,
+      "commands": 1,
+      "tables": 256,
+      "realizable": 41,
+      "nontrivial_frontiers": 4,
+      "fixed_width_profiles_checked": 45,
+      "physical_devices": 15,
+      "valid_device_encodings": 5208
+    },
+    {
+      "states": 4,
+      "commands": 2,
+      "tables": 65536,
+      "realizable": 237,
+      "nontrivial_frontiers": 8,
+      "fixed_width_profiles_checked": 245,
+      "physical_devices": 40,
+      "valid_device_encodings": 12288
+    },
+    {
+      "states": 1,
+      "commands": 3,
+      "tables": 1,
+      "realizable": 1,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 1,
+      "physical_devices": 1,
+      "valid_device_encodings": 1
+    },
+    {
+      "states": 2,
+      "commands": 3,
+      "tables": 64,
+      "realizable": 7,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 7,
+      "physical_devices": 5,
+      "valid_device_encodings": 8
+    },
+    {
+      "states": 3,
+      "commands": 3,
+      "tables": 19683,
+      "realizable": 64,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 64,
+      "physical_devices": 21,
+      "valid_device_encodings": 222
+    },
+    {
+      "states": 2,
+      "commands": 4,
+      "tables": 256,
+      "realizable": 9,
+      "nontrivial_frontiers": 0,
+      "fixed_width_profiles_checked": 9,
+      "physical_devices": 6,
+      "valid_device_encodings": 10
+    }
+  ],
+  "excursions_and_endpoint_rules": {
+    "physical_devices": 1776,
+    "valid_device_encodings": 22872,
+    "upper_only": 22312,
+    "without_any_event": 3648,
+    "with_falling_excursions": 560
+  },
+  "four_state_reset": [
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "asymmetric_subtree_check": {
+    "frontier": [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "width_cases": [
+      {
+        "widths": [
+          2,
+          2
+        ],
+        "assignments": 36,
+        "minimum": 3
+      },
+      {
+        "widths": [
+          2,
+          3
+        ],
+        "assignments": 1260,
+        "minimum": 3
+      },
+      {
+        "widths": [
+          3,
+          2
+        ],
+        "assignments": 1260,
+        "minimum": 2
+      },
+      {
+        "widths": [
+          3,
+          3
+        ],
+        "assignments": 44100,
+        "minimum": 2
+      }
+    ]
+  },
+  "review": {
+    "result": "PASS",
+    "algebra": "All four checks passed: composition, exact hardware, minimum unlimited-hardware activity, and fixed-width Pareto recurrence.",
+    "necessity": "Variable encoded bits have positive upper and negative lower thresholds. They are prefix clocks or retainers. Stage labels of a baseline state depend only on its preceding image, and must be distinct within each fiber. Survivor images have all reached clock bits equal to one.",
+    "widths": "Reserve the all-ones mask for the self child. Distinct nonzero zero-set masks for other children are otherwise unrestricted within each fiber. Minimax exchange pairs largest inherited costs with smallest distinct mask weights. The largest fiber can use a distinct singleton zero-set per child at width M_s-1.",
+    "excursions": "Any autonomous falling event on a closure-preserving encoded pulse came from an initially off coordinate constant on all baseline codes. Excursions never improved hardware or activity. Boundary triggering options were tested separately."
+  }
+}

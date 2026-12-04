@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "command": "python code/check_structural.py",
+      "status": "PASS"
+    },
+    {
+      "command": "python code/check_extended.py",
+      "status": "PASS"
+    },
+    {
+      "command": "python code/check_sparse.py",
+      "status": "PASS"
+    },
+    {
+      "command": "python code/two_bit_absorption.py verify",
+      "status": "PASS"
+    }
+  ]
+}

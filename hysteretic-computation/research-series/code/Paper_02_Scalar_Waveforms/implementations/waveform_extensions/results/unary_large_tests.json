@@ -1,0 +1,10 @@
+{
+  "cases": 8,
+  "pulses": 600,
+  "events": 1042,
+  "independent_fixtures": 0,
+  "independent_pulses": 0,
+  "max_switches": 200,
+  "seconds": 0.2364837830000397,
+  "status": "PASS"
+}

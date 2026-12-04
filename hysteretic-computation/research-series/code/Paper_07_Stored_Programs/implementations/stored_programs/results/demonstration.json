@@ -1,0 +1,68 @@
+[
+  {
+    "name": "toggle_and_reset",
+    "table": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "commands": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "observed_states": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0"
+  },
+  {
+    "name": "identity_and_set",
+    "table": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "commands": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "observed_states": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0"
+  }
+]

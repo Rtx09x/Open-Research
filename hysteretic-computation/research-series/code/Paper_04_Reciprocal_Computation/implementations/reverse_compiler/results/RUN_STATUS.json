@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "script": "run_tests.py",
+      "return_code": 0,
+      "log": "results/run_tests.log"
+    },
+    {
+      "script": "check_workspace.py",
+      "return_code": 0,
+      "log": "results/check_workspace.log"
+    },
+    {
+      "script": "check_saved_witnesses.py",
+      "return_code": 0,
+      "log": "results/check_saved_witnesses.log"
+    }
+  ],
+  "seconds": 13.367,
+  "code_sha256": {
+    "check_saved_witnesses.py": "fa55174d2217064cc5e1ee6c1a4ba828d9dd86f5b3b1d5980c8aaeca518c1f8d",
+    "check_workspace.py": "36d2955949defd7c0bc10e633677ad35ab3c9d3b8b23dd7630aeed057e4c41a1",
+    "compact_reciprocal.py": "80473b6fcfd01cc9b7d5af9d45e181409be7692860da5d774a0b91e749dd0c1b",
+    "families.py": "58f654ece94c2fc6dc6a58026c638d6ea4c1f647792ea480c42a989c4165af51",
+    "inherited_core.py": "5e09cf43484d22b19f5f7f32ff96026d39ed0307932c05b2ad42c4d62548f57f",
+    "new_simulator.py": "8b5f6f71b636aa6b5fe744f45b94545e8aefb7aa32a9264e59b81bd833de3490",
+    "reverse_bridge.py": "b29437bad859f71b6dbfc1227d71801992f008d90b00cfe3cf61f21924c23e85",
+    "run_all.py": "24f977b37fbb642d9344be342ef817a77c95c4588db59aa2f4f0be827a3210ad",
+    "run_tests.py": "a4af1a594db44f082d221bd61567c53db3b7a56c0994c59aab4da5faaccbb4b7",
+    "synthesize.py": "e82a7d6cd64d5541eb05d6b7040dab4fd3890c13f9fe4f7699dcf2e766831732",
+    "threshold_bridge.py": "357f0a9fc752c4b44c5bb2afa7b71e174b05a8adba2ff45fab949544dc64efa9",
+    "verify_exact.py": "d6c98022c4c8c57edd154a7fc3942f14d467b884ca401e3dd58c699af77db7f1"
+  },
+  "qualification": "Finite computational checks only. Solver UNSAT statuses are not independently certified; UNKNOWN is not impossibility."
+}

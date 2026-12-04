@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "tables": 86592,
+  "transitions": 712797,
+  "seconds": 21.02078866958618,
+  "cases": [
+    {
+      "m": 1,
+      "q": 4,
+      "tables": 1
+    },
+    {
+      "m": 2,
+      "q": 1,
+      "tables": 4
+    },
+    {
+      "m": 2,
+      "q": 2,
+      "tables": 16
+    },
+    {
+      "m": 2,
+      "q": 3,
+      "tables": 64
+    },
+    {
+      "m": 2,
+      "q": 4,
+      "tables": 256
+    },
+    {
+      "m": 3,
+      "q": 1,
+      "tables": 27
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "tables": 729
+    },
+    {
+      "m": 3,
+      "q": 3,
+      "tables": 19683
+    },
+    {
+      "m": 4,
+      "q": 1,
+      "tables": 256
+    },
+    {
+      "m": 4,
+      "q": 2,
+      "tables": 65536
+    }
+  ],
+  "scope": "finite checks; all-size claims require the written proof"
+}

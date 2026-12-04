@@ -1,7 +1,8 @@
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[2]
-reserved = {"templates", "LICENSES"}
+# Frozen checkpoint bundles follow their own archival layout.
+reserved = {"templates", "LICENSES", "research-checkpoints"}
 errors = []
 for name in ("README.md", "CONTRIBUTING.md", "GOVERNANCE.md", "VERIFICATION.md", "CODE_OF_CONDUCT.md", "LICENSE.md", "CITATION.cff"):
     if not (root / name).is_file():

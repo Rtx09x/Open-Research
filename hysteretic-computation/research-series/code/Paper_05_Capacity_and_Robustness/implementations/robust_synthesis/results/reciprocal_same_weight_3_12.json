@@ -1,0 +1,35 @@
+{
+  "problem": {
+    "table": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "reciprocal": true,
+    "span": 1,
+    "encoding": [
+      3,
+      12
+    ]
+  },
+  "result": {
+    "status": "unsat",
+    "reason": null,
+    "n": 4,
+    "build_seconds": 0.0008972870000434341,
+    "total_seconds": 0.03451871199968082,
+    "formula_bytes": 73955
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dag": {
+    "status": "PASS",
+    "networks_with_closed_strict_state_sets": 1501,
+    "word_exponent_tests": 21014,
+    "largest_graph_depth": 4,
+    "scope": "random finite strict controls; all-size result is proved separately"
+  },
+  "weighted_reciprocity": {
+    "status": "PASS",
+    "exact_flip_identities": 6192,
+    "enabled_flip_decrease_checks": 5678,
+    "asymmetric_example_weights": [
+      1,
+      2
+    ],
+    "invalid_cycle_and_one_way_controls_rejected": true
+  },
+  "algebra": {
+    "status": "PASS",
+    "C5_congruences": 2,
+    "S3_action_congruences": 2,
+    "C4_congruences": 3,
+    "two_switch_example_pulses": 8
+  }
+}

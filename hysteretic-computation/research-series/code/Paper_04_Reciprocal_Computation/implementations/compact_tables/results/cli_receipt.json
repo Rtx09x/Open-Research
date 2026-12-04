@@ -1,0 +1,13 @@
+{
+  "switches": 26,
+  "construction": "column_bits",
+  "output": "results/example_witness.json",
+  "global_minimum_claim": false,
+  "verification": {
+    "pulses": 8,
+    "events": 240,
+    "minimum_gap": "1/32",
+    "max_occupancy": 20,
+    "switches": 26
+  }
+}

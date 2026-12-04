@@ -1,0 +1,78 @@
+{
+  "title": "Mathematical Foundations of Hysteretic Computation",
+  "author": "Rudra Tiwari",
+  "affiliation": "University of Delhi, New Delhi, India",
+  "manuscripts": 8,
+  "technical_supplements": 8,
+  "main_pages": 85,
+  "supplement_pages": 245,
+  "proof_units": 78,
+  "indexed_results": 95,
+  "verification_suites": 41,
+  "papers": [
+    {
+      "directory": "Paper_01_Physical_Resources",
+      "main_pages": 23,
+      "title": "Physical Resource Complexity of Hysteretic State Machines",
+      "main_sha256": "9ffe8ab819433589632ef73c36bc2d706581c3998c660e41470f0cd3a7102360",
+      "supplement_pages": 35,
+      "supplement_sha256": "144e306c8c2c3e102ab26b3a92fa036c998d6860dc417e3003f5b1330795cec3"
+    },
+    {
+      "directory": "Paper_02_Scalar_Waveforms",
+      "main_pages": 10,
+      "title": "Programming Hysteretic Matter with Scalar Waveforms: Realizability and Resource Frontiers",
+      "main_sha256": "7bf5f7136bb1864f0de6227c7f339d88067ea5b0038d939f9cb02a4df3137a5e",
+      "supplement_pages": 60,
+      "supplement_sha256": "fe44fd062296509316101ae4eb28a4fef0fbe70e1625cdc459f9279d257249e4"
+    },
+    {
+      "directory": "Paper_03_Sparse_Architectures",
+      "main_pages": 9,
+      "title": "Sparse Hysteretic Computation: Universality, Feedback and Architectural Resource Laws",
+      "main_sha256": "aab0cb5a15f6feaec0afb62dc54807e71e3dcbe6f527ec95b23d955b6f986446",
+      "supplement_pages": 41,
+      "supplement_sha256": "f661f42ce8059e67820b4b8873998ffb4ca440a5f34e66a866528347026ac185"
+    },
+    {
+      "directory": "Paper_04_Reciprocal_Computation",
+      "main_pages": 9,
+      "title": "Universal Reciprocal Hysteretic Computation",
+      "main_sha256": "735acdff593a7694681b15d7d538c6ff280ab9ab4e09446f1cbf83654db4d107",
+      "supplement_pages": 42,
+      "supplement_sha256": "59abb98f3369e588995403fca9ad60c2e6240f1132a32168169b91af471bbd15"
+    },
+    {
+      "directory": "Paper_05_Capacity_and_Robustness",
+      "main_pages": 9,
+      "title": "Information Capacity, Precision and Robustness in Hysteretic Computing Networks",
+      "main_sha256": "b5f7e646bafb7e2f59552efd64acb04ca802eeffce374fe091386e50541de61f",
+      "supplement_pages": 25,
+      "supplement_sha256": "edd760a0048d72dec63e8c08b9529afb0467fb2a3e673b01dac633ef07ea5ab2"
+    },
+    {
+      "directory": "Paper_06_Synthesis_Complexity",
+      "main_pages": 9,
+      "title": "The Computational Complexity of Hysteretic State-Machine Synthesis",
+      "main_sha256": "a2956e8c24b83506c597c65f852359c45b104ba7377e4d84c68deceb0c36d936",
+      "supplement_pages": 19,
+      "supplement_sha256": "9af4cafcd08beb060e8619c7d1427d70e7ec45166e7e1dc77f2c14da4a26d895"
+    },
+    {
+      "directory": "Paper_07_Stored_Programs",
+      "main_pages": 8,
+      "title": "Stored-Program Computing with Interacting Hysterons",
+      "main_sha256": "19e48ab41b3b1edb50dfd7946b127ab99786b4da0c9fd6917c1613357426933e",
+      "supplement_pages": 10,
+      "supplement_sha256": "a8c4a9346e44f589e46e414fbcb11c3b23d076cce2d7297f903969a31ecd9334"
+    },
+    {
+      "directory": "Paper_08_Interactive_Systems",
+      "main_pages": 8,
+      "title": "A General Compiler for Interactive and Composable Hysteretic Systems",
+      "main_sha256": "593fdac1d677cec08e7b606472a705b37cf5b8ae1c1618badb03c09c539367d6",
+      "supplement_pages": 13,
+      "supplement_sha256": "bd8c326944b8cf9505d081ad1aaaf1ff8141ab9e7b80f7b31ea40b972a20b9fb"
+    }
+  ]
+}

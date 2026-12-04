@@ -1,0 +1,30 @@
+[
+  {
+    "file": "cycle_n6_q15_d1_c0_u0_p1_completed.json",
+    "n": 6,
+    "q": 15,
+    "degree": 1,
+    "common": false,
+    "uniform": false,
+    "support": 30,
+    "trials": 15,
+    "scale": 560,
+    "margin": 1003,
+    "min_span": 26316,
+    "band_gap": 1120
+  },
+  {
+    "file": "cycle_n7_q35_d2_c1_u1_p1_completed.json",
+    "n": 7,
+    "q": 35,
+    "degree": 2,
+    "common": true,
+    "uniform": true,
+    "support": 110,
+    "trials": 35,
+    "scale": 640,
+    "margin": 1019,
+    "min_span": 186883,
+    "band_gap": 1280
+  }
+]

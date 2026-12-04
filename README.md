@@ -22,6 +22,11 @@ Anyone is welcome to contribute, regardless of their academic background or prof
 
 ## Research
 
+### Research collections
+
+- [Hysteretic Computation](hysteretic-computation/) · Eight papers, technical supplements, proofs, implementations, and verification data.
+- [Quantum Research](quantum-research/) · Twelve papers and a compendium of proofs, certificates, code, and reproduction instructions.
+
 <a id="preprints"></a>
 
 ### Founding collection · 2026

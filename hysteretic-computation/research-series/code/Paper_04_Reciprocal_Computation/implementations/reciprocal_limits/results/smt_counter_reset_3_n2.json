@@ -1,0 +1,39 @@
+{
+  "problem": {
+    "table": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ]
+    ]
+  },
+  "settings": {},
+  "result": {
+    "status": "unsat",
+    "reason": null,
+    "n": 2,
+    "build_seconds": 0.0007311450001452613,
+    "total_seconds": 0.03789361600001939,
+    "formula_bytes": 39539
+  }
+}

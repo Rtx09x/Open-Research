@@ -1,0 +1,11 @@
+{
+  "pulses": 30,
+  "events": 1680,
+  "minimum_margin": "1/44",
+  "proven_margin": "1/44",
+  "max_occupancy": 32,
+  "switches": 68,
+  "edges": 669,
+  "max_degree": 44,
+  "integer_scale": 176
+}

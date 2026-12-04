@@ -1,5 +1,7 @@
 # Quantum channel capacity
 
+The [revised flagged recovery manuscript and companion material](../../quantum-research/research-series/#papers-and-supporting-material) are in the Quantum Research series.
+
 ## Question
 
 Can quantum information be transmitted at positive rate for the stated qubit depolarizing-channel noise level?

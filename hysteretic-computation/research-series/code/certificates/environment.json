@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "operating_system": "Linux",
+  "architecture": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "symbolic_solver": "System Z3 shared library; package installation is an alternative.",
+  "arithmetic": "Integer and Fraction arithmetic for event and certificate verification; numerical discovery uses the libraries identified by each module."
+}

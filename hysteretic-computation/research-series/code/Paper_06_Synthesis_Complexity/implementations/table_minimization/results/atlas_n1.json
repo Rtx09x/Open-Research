@@ -1,0 +1,185 @@
+{
+  "spec": {
+    "n": 1,
+    "q": 0,
+    "P": 2,
+    "edges": [],
+    "delta": 1,
+    "h0": 2,
+    "hyperplanes": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "domain": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "tree": [
+    {
+      "signs": [],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "signs": [
+        -1
+      ],
+      "certificate": {
+        "kind": "dual",
+        "vector": [
+          "1/2",
+          "1/2"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        -1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "-1",
+          "1"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "-2",
+          "1"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "-1",
+          "2"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "certificate": {
+        "kind": "dual",
+        "vector": [
+          "0",
+          "1/3",
+          "1/3",
+          "1/3"
+        ]
+      }
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "certificate": {
+        "kind": "primal",
+        "vector": [
+          "1",
+          "1"
+        ]
+      }
+    }
+  ],
+  "leaves": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "vector": [
+        "-2",
+        "1"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "vector": [
+        "-1",
+        "2"
+      ]
+    },
+    {
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "vector": [
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

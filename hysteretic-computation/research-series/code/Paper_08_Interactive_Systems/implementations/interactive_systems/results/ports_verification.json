@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "physical_devices": 29,
+  "physical_pulses": 508,
+  "physical_events": 42992,
+  "cross_engine_pulses": 4,
+  "minimum_sampled_gap": "1/360500",
+  "input_box_certificates": [
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 0,
+      "lo": [
+        "0"
+      ],
+      "hi": [
+        "1/4"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 1,
+      "lo": [
+        "5/12"
+      ],
+      "hi": [
+        "7/12"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 3,
+      "lo": [
+        "3/4"
+      ],
+      "hi": [
+        "1"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 0,
+      "lo": [
+        "0"
+      ],
+      "hi": [
+        "1/4"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 1,
+      "lo": [
+        "5/12"
+      ],
+      "hi": [
+        "7/12"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 3,
+      "lo": [
+        "3/4"
+      ],
+      "hi": [
+        "1"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 0,
+      "lo": [
+        "0"
+      ],
+      "hi": [
+        "1/4"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 1,
+      "lo": [
+        "5/12"
+      ],
+      "hi": [
+        "7/12"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 3,
+      "lo": [
+        "3/4"
+      ],
+      "hi": [
+        "1"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 0,
+      "lo": [
+        "0"
+      ],
+      "hi": [
+        "1/4"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 1,
+      "lo": [
+        "5/12"
+      ],
+      "hi": [
+        "7/12"
+      ],
+      "events": 58
+    },
+    {
+      "status": "CERTIFIED_FIXED_TRACE_BOX",
+      "vertices": 2,
+      "minimum_guard": "1/165000",
+      "destination": 3,
+      "lo": [
+        "3/4"
+      ],
+      "hi": [
+        "1"
+      ],
+      "events": 58
+    }
+  ],
+  "negative_controls": {
+    "decision_threshold_rejected": 2,
+    "disabled_sampler_detected": true
+  }
+}

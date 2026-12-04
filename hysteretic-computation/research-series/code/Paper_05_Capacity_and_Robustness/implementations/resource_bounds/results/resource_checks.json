@@ -1,0 +1,321 @@
+{
+  "physical_bookkeeping": [
+    {
+      "m": 2,
+      "q": 1,
+      "mode": "entries",
+      "switches": 13,
+      "palette_size": 12,
+      "palette_cap": 16,
+      "observed_margins": [
+        "1/12",
+        "1/12"
+      ],
+      "proved_grid_margin": "1/576",
+      "edges": 30,
+      "max_integer_parameter_bits": 25
+    },
+    {
+      "m": 2,
+      "q": 1,
+      "mode": "column_bits",
+      "switches": 13,
+      "palette_size": 12,
+      "palette_cap": 16,
+      "observed_margins": [
+        "1/12",
+        "1/12"
+      ],
+      "proved_grid_margin": "1/576",
+      "edges": 30,
+      "max_integer_parameter_bits": 25
+    },
+    {
+      "m": 2,
+      "q": 1,
+      "mode": "row_bits",
+      "switches": 15,
+      "palette_size": 13,
+      "palette_cap": 16,
+      "observed_margins": [
+        "1/20",
+        "1/20"
+      ],
+      "proved_grid_margin": "1/960",
+      "edges": 40,
+      "max_integer_parameter_bits": 27
+    },
+    {
+      "m": 2,
+      "q": 3,
+      "mode": "entries",
+      "switches": 21,
+      "palette_size": 19,
+      "palette_cap": 20,
+      "observed_margins": [
+        "1/28",
+        "1/28"
+      ],
+      "proved_grid_margin": "1/2688",
+      "edges": 88,
+      "max_integer_parameter_bits": 30
+    },
+    {
+      "m": 2,
+      "q": 3,
+      "mode": "column_bits",
+      "switches": 20,
+      "palette_size": 19,
+      "palette_cap": 20,
+      "observed_margins": [
+        "1/24",
+        "1/16"
+      ],
+      "proved_grid_margin": "1/2304",
+      "edges": 78,
+      "max_integer_parameter_bits": 29
+    },
+    {
+      "m": 2,
+      "q": 3,
+      "mode": "row_bits",
+      "switches": 19,
+      "palette_size": 19,
+      "palette_cap": 20,
+      "observed_margins": [
+        "1/20",
+        "1/20"
+      ],
+      "proved_grid_margin": "1/1920",
+      "edges": 70,
+      "max_integer_parameter_bits": 29
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "mode": "entries",
+      "switches": 24,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/28",
+        "1/28"
+      ],
+      "proved_grid_margin": "1/3360",
+      "edges": 104,
+      "max_integer_parameter_bits": 30
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "mode": "column_bits",
+      "switches": 25,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/32",
+        "1/32"
+      ],
+      "proved_grid_margin": "1/3840",
+      "edges": 95,
+      "max_integer_parameter_bits": 30
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "mode": "row_bits",
+      "switches": 30,
+      "palette_size": 18,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/52",
+        "1/52"
+      ],
+      "proved_grid_margin": "1/6240",
+      "edges": 140,
+      "max_integer_parameter_bits": 32
+    },
+    {
+      "m": 7,
+      "q": 4,
+      "mode": "entries",
+      "switches": 56,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/116",
+        "1/116"
+      ],
+      "proved_grid_margin": "1/32480",
+      "edges": 598,
+      "max_integer_parameter_bits": 36
+    },
+    {
+      "m": 7,
+      "q": 4,
+      "mode": "column_bits",
+      "switches": 54,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/100",
+        "1/100"
+      ],
+      "proved_grid_margin": "1/28000",
+      "edges": 461,
+      "max_integer_parameter_bits": 36
+    },
+    {
+      "m": 7,
+      "q": 4,
+      "mode": "row_bits",
+      "switches": 70,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/172",
+        "1/172"
+      ],
+      "proved_grid_margin": "1/48160",
+      "edges": 682,
+      "max_integer_parameter_bits": 37
+    },
+    {
+      "m": 16,
+      "q": 2,
+      "mode": "entries",
+      "switches": 62,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/132",
+        "1/132"
+      ],
+      "proved_grid_margin": "1/28512",
+      "edges": 671,
+      "max_integer_parameter_bits": 35
+    },
+    {
+      "m": 16,
+      "q": 2,
+      "mode": "column_bits",
+      "switches": 55,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/68",
+        "1/68"
+      ],
+      "proved_grid_margin": "1/14688",
+      "edges": 520,
+      "max_integer_parameter_bits": 35
+    },
+    {
+      "m": 16,
+      "q": 2,
+      "mode": "row_bits",
+      "switches": 158,
+      "palette_size": 18,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/516",
+        "1/516"
+      ],
+      "proved_grid_margin": "1/111456",
+      "edges": 1631,
+      "max_integer_parameter_bits": 40
+    },
+    {
+      "m": 32,
+      "q": 4,
+      "mode": "entries",
+      "switches": 170,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/516",
+        "1/516"
+      ],
+      "proved_grid_margin": "1/227040",
+      "edges": 3793,
+      "max_integer_parameter_bits": 41
+    },
+    {
+      "m": 32,
+      "q": 4,
+      "mode": "column_bits",
+      "switches": 103,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/164",
+        "1/164"
+      ],
+      "proved_grid_margin": "1/72160",
+      "edges": 2028,
+      "max_integer_parameter_bits": 39
+    },
+    {
+      "m": 32,
+      "q": 4,
+      "mode": "row_bits",
+      "switches": 362,
+      "palette_size": 22,
+      "palette_cap": 22,
+      "observed_margins": [
+        "1/1284",
+        "1/1284"
+      ],
+      "proved_grid_margin": "1/564960",
+      "edges": 6609,
+      "max_integer_parameter_bits": 44
+    },
+    {
+      "m": 128,
+      "q": 2,
+      "mode": "entries",
+      "switches": 314,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/1028",
+        "1/1028"
+      ],
+      "proved_grid_margin": "1/370080",
+      "edges": 10641,
+      "max_integer_parameter_bits": 43
+    },
+    {
+      "m": 128,
+      "q": 2,
+      "mode": "column_bits",
+      "switches": 156,
+      "palette_size": 17,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/228",
+        "1/228"
+      ],
+      "proved_grid_margin": "1/82080",
+      "edges": 4962,
+      "max_integer_parameter_bits": 40
+    },
+    {
+      "m": 128,
+      "q": 2,
+      "mode": "row_bits",
+      "switches": 1850,
+      "palette_size": 18,
+      "palette_cap": 18,
+      "observed_margins": [
+        "1/7172",
+        "1/7172"
+      ],
+      "proved_grid_margin": "1/2581920",
+      "edges": 50577,
+      "max_integer_parameter_bits": 49
+    }
+  ],
+  "scalar_cases": 96,
+  "note": "These finite checks accompany, and do not replace, the symbolic all-size proofs."
+}

@@ -1,0 +1,145 @@
+\section{Introduction}\label{introduction}
+
+In quantum code optimization a feasible list of moments need not arise from one encoding. Complete hierarchies for quantum codes already exist \cite{sdp,rational}. Here the question is more specific: do arbitrary quadratic tests in the frame variables reveal information beyond the spin enumerator at degree four? Compact group averaging allows the full relaxation, not just a preferred subset of tests, to be compared with the scalar constraints.
+
+\section{The complete quartic frame relaxation equals the scalar spin LP}\label{the-complete-quartic-frame-relaxation-equals-the-scalar-spin-lp}
+
+For every length \(n\), logical dimension \(2\le K\le N=n+1\), and detection cutoff \(k\le n\), the ordinary-plus-shadow spin LP is feasible if and only if the \textbf{full degree-four real moment relaxation of the encoding-frame equations} is feasible. The frame equations are the quadratic isometry and Knill--Laflamme equations in the real and imaginary entries of an unrestricted complex encoding frame. The relaxation tests the square of every real polynomial of degree at most two, and the product of every defining equation with every polynomial of degree at most two.
+
+Thus arbitrary noninvariant quadratic tests and arbitrary quadratic equation multipliers, used together at degree four, cannot improve the scalar LP. In particular no such sum-of-squares contradiction can rule out \(n=35\) or 36 at three errors. Exact rational scalar witnesses at both lengths extend to all the required moments. This is a restriction on this formulation and proof degree. A nonlinear chart, a nonsum-of-squares positivity certificate, or higher moments can retain further information. It also does not identify the asymptotic threshold of the full finite spin LP with the triangular-lattice threshold of its bounded-degree radial tests.
+
+There is an exact two-copy reformulation behind the barrier. A code exists precisely when the explicitly specified invariant two-copy matrix \(W(a)\) is \textbf{separable across copies} for at least one feasible scalar vector \(a\). The scalar LP itself imposes exactly positivity and positive partial transpose, together with the prescribed affine equations, on this matrix family. The separability condition may be difficult to decide. Pure-state marginal hierarchies and symmetry-reduced SDPs for quantum codes are established frameworks. The calculation below gives the complete blocks for the spin-frame formulation.
+
+\subsection{Encoding variables and symmetry}\label{encoding-variables-and-symmetry}
+
+Let \(z=\operatorname{vec}(V)/\sqrt K\) belong to the product of the physical spin space and a logical space of dimension \(K\). Collect the frame equations as follows.
+
+\begin{itemize}
+\tightlist
+\item
+  \(\|z\|^2=1\).
+\item
+  \(z^*(T_{ri}\otimes S_\alpha)z=0\) for \(0\le r\le k\), all spin components \(i\), and every traceless Hermitian logical basis element \(S_\alpha\).
+\end{itemize}
+
+Here \(T_{ri}\) is a Hilbert--Schmidt orthonormal Hermitian tensor basis of physical rank \(r\), with \(T_{00}=I/\sqrt N\). Logical transposition under vectorization preserves the space of traceless Hermitian matrices. The \(r=0\) rows impose the traceless part of the isometry, and the norm fixes its trace. Use \(S_0=I/\sqrt K\) to complete the orthonormal logical basis. For \(k=2t\) these are precisely the symmetric-subspace detection conditions for \(t\) arbitrary errors.
+
+An order-four real pseudoexpectation \(L\) is a real linear normalized functional on polynomials through degree four, positive on squares of polynomials through degree two, with \(L(gq)=0\) for all defining quadratics \(g\) and all \(q\) through degree two. Extend \(L\) complex linearly. The equations and their span are preserved by physical rotations and all logical unitaries, so averaging any feasible \(L\) over this compact group preserves feasibility. This averages the functional and puts no symmetry requirement on a physical code or a would-be impossibility proof. Logical scalar phase makes all unequal holomorphic/antiholomorphic degree moments vanish. The first nonconstant moment, \(L(zz^*)\), must be \(I/(NK)\) by the group action and the norm equation.
+
+\subsection{The holomorphic block and its spin coordinates}\label{the-holomorphic-block-and-its-spin-coordinates}
+
+The balanced fourth moment \(W=L[(zz^*)^{\otimes2}]\) is the Gram of holomorphic quadratic monomials. Written with the two physical factors first and logical factors last, it is supported in the sector where the physical and logical pair swaps have the same sign. This follows from symmetry in the holomorphic indices and separately in their conjugates. The physical pair is multiplicity-free with spin-\(J\) projector \(\Pi_J\), dimension \(d_J=2J+1\), and swap sign \(\eta_J=(-1)^{n-J}\). The logical symmetric and exterior-square projectors \(E_\eta\) have dimension \(h_\eta=K(K+\eta)/2\) and are each irreducible under \(U(K)\). Thus the physical partial data \(Y=\operatorname{Tr}_{\text{both logical}}W\) completely determine the invariant \(W\). Define \(s_J=N\operatorname{Tr}(\Pi_JY)\). Then
+
+\[
+ W=\sum_{J=0}^n \frac{s_J}{N d_J h_{\eta_J}}\,\Pi_J\otimes E_{\eta_J}. \tag{1}
+\]
+
+In particular the holomorphic block is positive semidefinite exactly when every \(s_J\ge0\).
+
+For the tensor-rank invariant basis put \(X_r=\sum_iT_{ri}\otimes T_{ri}\), and let \(F\) be physical swap. In these conventions
+
+\[
+ a_r=N\operatorname{Tr}(X_rY),\qquad b_r=KN\operatorname{Tr}(X_r F Y),\qquad
+ b=KMa,\qquad s_J=\sum_r(-1)^rM_{Jr}a_r. \tag{2}
+\]
+
+These change-of-basis and physical-swap identities are linear on the \emph{whole} invariant operator space, so they apply to a pseudoexpectation. For a physical frame, \(Y\) is the rotation average of \((VV^*/K)^{\otimes2}\). Since \(X_0=I/N\) and \(\sum_rX_r=F\), \(a_0=\operatorname{Tr}Y=1\) and \(\sum_r a_r=N\operatorname{Tr}(FY)\). The isometry fixes the second quantity to \(N/K\) even at the pseudoexpectation level. Indeed \(\operatorname{Tr}(FY)\) is the expected squared purity trace \(L[\operatorname{Tr}(\rho_L^2)]\) for \(\rho_L=\operatorname{Tr}_{\rm phys}(zz^*)\). The equations force all traceless components of \(\rho_L\) to have zero expected square and force its trace-square to one.
+
+\subsection{The mixed quadratic block supplies the ordinary inequalities}\label{the-mixed-quadratic-block-supplies-the-ordinary-inequalities}
+
+The real coordinates \(c_{ri\alpha}=z^*(T_{ri}\otimes S_\alpha)z\) span the Hermitian mixed quadratics. Their complex span contains every mixed quadratic. Under the group they split into pairwise inequivalent irreducibles indexed by \(r\) and logical scalar versus traceless components. For the latter the complexified logical representation is the irreducible adjoint of \(SU(K)\). Therefore the Gram \(L(c_{ri\alpha}c_{sj\beta})\) is a scalar multiple of identity on each component. Its traces are
+
+\[
+ \sum_i L(c_{ri0}^2)=\frac{a_r}{KN},\qquad
+ \sum_{i,\alpha\ne0} L(c_{ri\alpha}^2)=\frac{b_r-a_r}{KN}. \tag{3}
+\]
+
+For the first identity contract \(W\) against \(X_r\otimes I/K\). For the second, use \(\sum_{\alpha\ne0} S_\alpha\otimes S_\alpha=F_L-I/K\), where \(F_L\) is logical swap, and use \(F_LW=FW\) from pair parity. Eq. (2) now gives (3). Dividing the displayed traces by \(d_r\) and \(d_r(K^2-1)\) respectively gives every eigenvalue. Hence positivity supplies exactly \(a\ge0\) and \(b-a\ge0\). On detected ranks the logical traceless block is zero, so \(b_r=a_r\) there. Equivalently, the mixed Gram (up to a unitary coordinate change) is \(W^{\Gamma_2}\), the transpose on the entire second physical-plus-logical copy. On actual vectors this sends the pure tensor-square projector to the projector onto \(z\otimes\bar z\); for (1) the same identity holds by index rearrangement and separate symmetry of the two holomorphic and antiholomorphic indices.
+
+\subsection{Converse and separation from exact existence}\label{converse-and-separation-from-exact-existence}
+
+Given any scalar \(a\) satisfying \[
+ a_0=1,\quad \sum a_r=N/K,\quad a\ge0,\quad b-a\ge0,\quad
+ b_{0:k}=a_{0:k},\quad s\ge0,
+\] take (1), set the first moment to \(I/(NK)\), set the constant to one, and kill all phase-unbalanced moments. Index symmetry makes these assignments a well-defined functional on commuting polynomials. The degree-two Gram of all polynomials splits by phase charge. Charges \(\pm2\) are \(W\) and its conjugate, charges \(\pm1\) are the positive first-moment blocks, and charge zero consists of the constant and the mixed block in (3). Its sole constant cross term lies in \(c_{000}=\|z\|^2/\sqrt{NK}\). Its mean is \(1/\sqrt{NK}\) and its second moment is \(1/(NK)\). This two-by-two block is positive with the normalization residual in its kernel; the other blocks are positive by (3). Every detected scalar-compression residual has zero squared norm there. Cauchy--Schwarz for this positive Gram annihilates its product with \emph{every} polynomial through degree two. All required equality multipliers and all real quadratic squares are therefore satisfied. This proves both directions, including certificates that mix holomorphic, antiholomorphic and mixed terms.
+
+For exact existence, averaging a physical frame supplies a separable \(W\). Conversely, a separable \(W(a)\) decomposes into a mixture of unit product rays. Because its support lies in the symmetric square of the whole physical-plus-logical space, every ray lies there separately. A symmetric nonzero product \(z\otimes w\) has \(w\) proportional to \(z\), so the decomposition consists of \(|z\otimes z\rangle\langle z\otimes z|\). On every detected traceless block, (3) is a zero average of nonnegative quadratic squares. Each term in this finite decomposition satisfies every frame equation. Any one term gives the code.
+
+At three errors previous rational scalar witnesses pass both sectors. The exact checker computes their holomorphic and mixed Gram eigenvalues, independently derives (3) from pair-spin coefficients using the swap signs, and checks the exact zero rows through rank six. It also tests the general logical normalizations on full frames of dimensions 3, 4 and 5.
+
+\section{A convergent spectral test on actual two-dimensional code spaces}\label{a-convergent-spectral-test-on-actual-two-dimensional-code-spaces}
+
+For any physical length \(n\ge1\) and detected weight \(0\le k\le n\), use the spin space \(V=\operatorname{Sym}^n\mathbb C^2\) of dimension \(N=n+1\). For correction of \(t\) arbitrary errors set \(k=2t\). Let the Hermitian \(T_\mu\) be a Hilbert--Schmidt orthonormal basis of the spin ranks zero through \(k\). Write \(Q=\sum_\mu T_\mu\otimes T_\mu\), \(F\) for exchange of the two physical factors, and \(P_\pm=(I\pm F)/2\).
+
+An isometric encoding with frame \(U\) has error \[
+ f(C)=\frac14\sum_\mu\left[2\operatorname{Tr}(B_\mu^2)-(\operatorname{Tr} B_\mu)^2\right],
+ \qquad B_\mu=U^*T_\mu U,\quad C=\operatorname{im}U .
+\] Each summand is one quarter of the squared difference of the two eigenvalues. The code condition is exactly \(f(C)=0\). The minimum \(e_{n,k}\) exists by compactness. The test below retains the isometry at every stage.
+
+\subsection{Physical matrices and their exact meaning}\label{physical-matrices-and-their-exact-meaning}
+
+For \(h\ge2\), form the two-row rectangular Schur module \(S_{(h,h)}V\) in \(2h\) copies of \(V\). Equivalently it is the span of \((u\wedge v)^{\otimes h}\) in the symmetric power of the exterior square. Set \[
+ p_+=\frac{3(h-1)}{2(2h-1)},\qquad p_-=\frac{h+1}{2(2h-1)}.
+\] Compress the average of the following physical interaction over all unordered pairs to this module and call the resulting operator \(G_h\). \[
+ Q\left(\frac{3P_+}{4p_+}-\frac{3P_-}{4p_-}\right).
+\] At the first level this is simply \(G_2=\frac14\sum_{a<b}F_{ab}Q_{ab}\) on \(S_{(2,2)}V\).
+
+\textbf{Theorem.} Its least eigenvalues increase to the minimum error over actual isometric code planes. A finite level with \(G_h\) positive definite exists exactly when no code of this length can correct the specified errors. A nonpositive finite level alone gives a lower bound on the error. This criterion applies to every complex encoding within the fully symmetric qubit space.
+
+To verify the calibration, choose orthonormal \(u,v\) in the plane and set \(w=u\wedge v\) with unit norm. Consider the average pair marginal of \(w^{\otimes h}\) in its physical tensor embedding. The two entries from one wedge form the antisymmetric state. Entries from different wedges are independent, each uniform on the plane. The same-wedge probability is \(1/(2h-1)\). Hence the averaged pair marginal equals \(p_+P_+(C)/3+p_-P_-(C)\), with the projectors restricted to the plane. The two pair traces of \(T_\mu\otimes T_\mu\) are \(\big[(\operatorname{Tr}B_\mu)^2\pm\operatorname{Tr}(B_\mu^2)\big]/2\). Substitution gives exactly \(f(C)\) at every level, including zeros of the physical error.
+
+These coherent expectations determine an operator on the entire rectangular space. In a local holomorphic chart the unnormalized wedge powers are polynomials in the chart coordinates. Polarizing a zero diagonal matrix element, treating the chart variables and their conjugates independently, gives zero between any two chart vectors. They span the rectangular space. Consequently \(G_h\) is also the compression of the two-wedge operator \(G_2\), averaged over wedge pairs. Taking one-wedge partial traces maps a state in level \(h+1\) to a state supported in level \(h\). This follows directly from the span by decomposable tensor powers. The variational principle now gives monotonicity and the coherent plane gives the upper bound \(\lambda_{\min}(G_h)\le e_{n,k}\).
+
+\subsection{Certified finite-level error}\label{certified-finite-level-error}
+
+Write \(d_h=\binom{N+h-1}{h}\binom{N+h-2}{h}/(h+1)\), with \(d_0=1\). For fixed \(N\), \(d_{h-2}/d_h\to1\). With \(\alpha=d_{h-2}/d_h\), the Grassmannian coherent-state measurement gives \[
+ 0\le e_{n,k}-\lambda_{\min}(G_h)
+ \le \frac{1-\alpha}{\alpha}
+   \left(\lambda_{\max}(G_2)-\lambda_{\min}(G_h)\right).
+\] Here is a derivation. From a ground state at level \(h\), apply the normalized covariant coherent measurement on \(h-2\) wedge factors. Write \(\tau_w\) for the remaining unnormalized pair state, \(\rho_2=\int\tau_w\), and \(P_w=|w^2\rangle\langle w^2|\). Irreducibility gives the resolution of identity for the normalized invariant Grassmannian measure at both levels. Thus \(\int P_w\tau_w=\int\tau_w P_w=\alpha\rho_2\), and \(\int P_w\tau_w P_w=\alpha\sigma\), where \(\sigma\) is a convex mixture of coherent plane projectors. Expanding the positive integral \(\int(I-P_w)\tau_w(I-P_w)\) gives \(R=(1-2\alpha)\rho_2+\alpha\sigma\) with trace \(1-\alpha\). Take its energy against \(G_2\), using the largest eigenvalue to bound the energy of \(R\) and the minimum plane energy to bound that of \(\sigma\) from below. This proves the inequality and the theorem. The coherent-measure argument is a specialization of an existing representation-theoretic de Finetti theorem.
+
+\subsection{Exact calculation}\label{exact-calculation}
+
+The pair exchange eigenvalue at spin \(J\) is \((-1)^{n-J}\). The pair operator \(Q\) there has eigenvalue \(\sum_{r=0}^k(-1)^r M_{rJ}\), where \(M\) is the rational spin transform. Interpolation in \(J(J+1)\) constructs the action on unnormalized physical weight monomials using rational arithmetic. Products of two-by-two minors with semistandard indices give a basis for the rectangular module. The small exact implementation builds its energy and Gram matrices in each total-weight block. It checks the exact coherent symbol at a proper cutoff, zero at identity-only detection, and the constant \(3/2\) at full detection. At \(n=3,k=2,h=2\) the smallest eigenvalue is \(1/10\). The full-detection and identity-only examples hold at every level and physical length by their constant plane symbols.
+
+The matrices grow with both physical length and proof level. The convergence rate bounds error at fixed length. There is no established practical uniform stopping level separating all impossible lengths near the unknown physical minimum. Three-error optimality remains open. The full-frame hierarchy and blockwise bounds and limitations of low-copy tests distinguish other spectral tests from this rectangular calibration.
+
+\section{An obstruction at successive spectral levels}\label{an-obstruction-at-successive-spectral-levels}
+
+For odd physical \(n\), write \(N=n+1\). At even cutoff \(k\) there is a trial at each \(h\ge2\) with calibrated expectation
+
+\[\langle G_h\rangle=\frac{3k[h(k+1)-N]}{2N(N+1)(h+1)}.\]
+
+Indeed the two-column polynomial \((z^TJw)^h\) for the symplectic form \(J\) is invariant under the compact symplectic group and has rectangular weight \((h,h)\). Its normalized average two-site marginal lies in the span of identity, swap \(F\) and singlet projector \(P_\Omega\). Trace one, mean swap \((h-2)/(2h-1)\) from the Young contents, and zero total symplectic generator determine it as \(b(2I+F)+cP_\Omega\), with \(b=(h-1)/[N(N+1)(2h-1)]\) and \(c=(N+h)/[(N+1)(2h-1)]\). The last constraint uses a Hilbert--Schmidt normalized traceless generator: expanding its vanishing total squared action gives pair expectation \(-1/[N(2h-1)]\). The singlet expectation on a normalized Hermitian spin-\(r\) component across the two copies is \((-1)^r/N\). Inserting these expressions in the calibrated pair interaction gives \(3[h-(N+h)(-1)^r]/[2N(N+1)(h+1)]\) per traceless component. The ordinary and alternating sums of the multiplicities \(2r+1\), \(1\le r\le k\), are \(k(k+2)\) and \(k\), respectively, giving the formula.
+
+At \((n,k)=(35,6)\) the expectations at \(h=2,3,4,5\) are all negative. Thus none of these unweighted tests can exclude a code through strict positivity. A positive trial at \(h=6\) would not imply that the least eigenvalue is positive. This obstruction is to a specific proof method, not to physical code existence.
+
+\section{An exact univariate decision formula}
+A finite hierarchy is useful for lower bounds, but feasibility itself admits a direct algebraic encoding. The following construction uses full frame coordinates, so no chart-specific regularity assumption is required.
+
+For each length write the two logical vectors in the Dicke basis as $\sqrt{\binom nw}\,q_{bw}$, where the real and imaginary parts of $q$ are independent coordinates $x_1,\ldots,x_p$, $p=4(n+1)$. The two norm equations, orthogonality, and the reduced-state detection equations are rational quadratic polynomials: after dividing out the positive row-dependent binomial square roots, the latter involve $\sum_l\binom{n-k}{l}\bar q_{a,l+i}q_{b,l+j}$ with $k=2t$. Their sum of squared real residuals is a nonnegative rational polynomial $\Phi$ of degree at most four. Its real zeros are exactly valid encodings, and every zero lies in $[-1,1]^p$ by normalization. For $n<2t+1$ feasibility is immediately excluded.
+
+Put $r_i=2^{-i}$, $c=p+1$, and define
+\[
+ R(x)=\sum_i(x_i^4-4r_i^3x_i+3r_i^4),\qquad J_\eta=R+\eta\Phi.
+\]
+Convexity of $x^4$ implies $R\ge0$; it is coercive. On the cube $R\le p+4/7+1/5<c$. If a frame exists, the global minimum of $J_\eta$ is below $c$ for every positive $\eta$. Conversely if a sequence $\eta\to\infty$ admits real points with $J_\eta<c$, coercivity supplies a convergent subsequence, and $\Phi\le c/\eta$ implies a genuine zero.
+
+Define $G_i=x_i^3-r_i^3+(\eta/4)\partial_i\Phi$, and let $G_i^h$ be its cubic homogenization in $x_0,x_1,\ldots,x_p$. Write $L_i=G_i^h|_{x_0=0}$. The resultants
+\begin{align*}
+ A(\eta)&=\operatorname{Res}(L_1,\ldots,L_p),\\
+ S(\eta,z)&=\operatorname{Res}(G_1^h,\ldots,G_p^h,zx_0^4-J_\eta^h)
+\end{align*}
+have degrees $\deg_\eta A\le p3^{p-1}$, $\deg_\eta S\le4p3^{p-1}+3^p$, $\deg_z S\le3^p$ by multihomogeneity. When $A\ne0$, the affine gradient system has $3^p$ roots counted with multiplicity, and the Poisson product identity is $S=A^4\prod_\alpha(z-J_\eta(x_\alpha))$, up to an irrelevant sign. At $\eta=0$, the critical points are $x_i=r_i\omega_i$, $\omega_i^3=1$, with distinct energies $3\sum_i16^{-i}(1-\omega_i)$. The first differing term dominates the tail by a factor of at least 15. Their absolute values are less than one, so no energy equals $c$.
+
+Clear denominators of the nonzero polynomial $B(\eta)=A(\eta)S(\eta,c)\operatorname{Res}_z(S,\partial_zS)$ to obtain integer coefficients $b_i$. Choose $\eta_*=2+\sum_{i<\deg B}|b_i|$. By the elementary root bound no zero of $B$ occurs at or above $\eta_*$. On that ray all critical energies are simple and none crosses $c$; a real energy corresponds to a real critical point because conjugation would otherwise produce a repeated energy. Thus the existence of a real root of $S(\eta_*,z)$ below $c$ is equivalent to existence of real critical points of energy below $c$ for arbitrarily large $\eta$, which is equivalent to code existence by coercivity.
+
+For a finite interval $[L,U]$ containing the minimum, with $U$ supplied by any known code construction, form
+\[
+ P_t(v)=\prod_{n=L}^U S_n(\eta_{*,n},c_n(1-16(v-n)^2)).
+\]
+A real root in the $n$th factor corresponds to a nonnegative real critical energy below $c_n$ and lies within $[n-1/4,n+1/4]$. Conversely every feasible length contributes such a root. Hence if $v_*$ is the smallest real root of $P_t$, then $n_{\min}(t)=\lfloor v_*+1/2\rfloor$. Rational Sturm isolation is sufficient after squarefree reduction. This is an explicit decision formula, not an efficient numerical solver: even a reduced chart with 136 coordinates has gradient degree $3^{136}$. The full-coordinate formulation makes the equivalence transparent independently of any particular chart.
+
+\section{Discussion}\label{discussion}
+
+A feasible relaxation is not an encoding. Conversely a strictly positive least eigenvalue of a calibrated test excludes every physical encoding in its stated model.

@@ -1,0 +1,133 @@
+{
+  "name": "five_hysteron_pairwise_period_8",
+  "n": 5,
+  "degree": 1,
+  "low": "0",
+  "high": "40",
+  "a": [
+    "3001/100",
+    "1851/50",
+    "1703/100",
+    "651/25",
+    "481/20"
+  ],
+  "b": [
+    "-1099/100",
+    "-449/50",
+    "-2397/100",
+    "-349/25",
+    "-379/20"
+  ],
+  "terms": [
+    [
+      {
+        "mask": 2,
+        "coefficient": "8"
+      },
+      {
+        "mask": 4,
+        "coefficient": "7"
+      },
+      {
+        "mask": 8,
+        "coefficient": "0"
+      },
+      {
+        "mask": 16,
+        "coefficient": "7"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "0"
+      },
+      {
+        "mask": 4,
+        "coefficient": "6"
+      },
+      {
+        "mask": 8,
+        "coefficient": "0"
+      },
+      {
+        "mask": 16,
+        "coefficient": "12"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "6"
+      },
+      {
+        "mask": 2,
+        "coefficient": "6"
+      },
+      {
+        "mask": 8,
+        "coefficient": "21"
+      },
+      {
+        "mask": 16,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "11"
+      },
+      {
+        "mask": 2,
+        "coefficient": "6"
+      },
+      {
+        "mask": 4,
+        "coefficient": "0"
+      },
+      {
+        "mask": 16,
+        "coefficient": "6"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "8"
+      },
+      {
+        "mask": 2,
+        "coefficient": "0"
+      },
+      {
+        "mask": 4,
+        "coefficient": "11"
+      },
+      {
+        "mask": 8,
+        "coefficient": "11"
+      }
+    ]
+  ],
+  "path": [
+    3,
+    7,
+    6,
+    14,
+    10,
+    26,
+    24,
+    25,
+    17,
+    21,
+    20,
+    28,
+    12,
+    13,
+    9,
+    11
+  ],
+  "convention": "plus-sign shifts; positive coefficients are inhibitory",
+  "initialization": "Prepare path[0] at low; reset is not part of the target FSM."
+}

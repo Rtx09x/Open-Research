@@ -1,0 +1,32 @@
+{
+  "problem": {
+    "table": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "reciprocal": true,
+    "span": 1,
+    "fanin": 2
+  },
+  "result": {
+    "status": "unsat",
+    "reason": null,
+    "n": 4,
+    "build_seconds": 0.0012866510001003917,
+    "total_seconds": 6.78686109299997,
+    "formula_bytes": 68359
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "status": "independently verified optimum",
+  "lower_bounds": {
+    "switches": 3,
+    "flips": 2,
+    "degree": 1,
+    "terms": 3,
+    "grid_bits": 1,
+    "worst_time": "6"
+  },
+  "two_dependent_target_geometries_checked": 6,
+  "times_by_source_and_command": [
+    [
+      "3",
+      "6"
+    ],
+    [
+      "3",
+      "6"
+    ],
+    [
+      "3",
+      "6"
+    ]
+  ],
+  "physical_replay": {
+    "status": "verified witness",
+    "resources": {
+      "switches": 3,
+      "flips": 2,
+      "degree": 1,
+      "terms": 3
+    },
+    "caps": {
+      "switches": 3,
+      "flips": 2,
+      "degree": 1,
+      "terms": 3
+    },
+    "logical_states": 3,
+    "commands": 2,
+    "pulses_replayed": 6,
+    "measured_legs_replayed": 12,
+    "events_replayed": 18,
+    "minimum_strict_margin": "1/16",
+    "recorded_traces_checked": true
+  }
+}

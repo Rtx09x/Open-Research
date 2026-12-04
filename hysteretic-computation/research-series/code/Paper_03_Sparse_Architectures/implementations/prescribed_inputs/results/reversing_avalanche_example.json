@@ -1,0 +1,84 @@
+{
+  "rows": [
+    [
+      1,
+      [
+        [
+          1,
+          10
+        ]
+      ]
+    ],
+    [
+      3,
+      []
+    ]
+  ],
+  "span": 1,
+  "start": 0,
+  "peak": 5,
+  "end": 0,
+  "report": {
+    "legs": [
+      {
+        "avalanches": 2,
+        "flips": 3
+      },
+      {
+        "avalanches": 2,
+        "flips": 3
+      }
+    ],
+    "reverse_flips": 2,
+    "trace": [
+      {
+        "field": "2",
+        "node": 0,
+        "flip": 1,
+        "leg": 1,
+        "before": 0,
+        "after": 1
+      },
+      {
+        "field": "4",
+        "node": 1,
+        "flip": 1,
+        "leg": 1,
+        "before": 1,
+        "after": 3
+      },
+      {
+        "field": "4",
+        "node": 0,
+        "flip": -1,
+        "leg": 1,
+        "before": 3,
+        "after": 2
+      },
+      {
+        "field": "3",
+        "node": 1,
+        "flip": -1,
+        "leg": -1,
+        "before": 2,
+        "after": 0
+      },
+      {
+        "field": "3",
+        "node": 0,
+        "flip": 1,
+        "leg": -1,
+        "before": 0,
+        "after": 1
+      },
+      {
+        "field": "1",
+        "node": 0,
+        "flip": -1,
+        "leg": -1,
+        "before": 1,
+        "after": 0
+      }
+    ]
+  }
+}

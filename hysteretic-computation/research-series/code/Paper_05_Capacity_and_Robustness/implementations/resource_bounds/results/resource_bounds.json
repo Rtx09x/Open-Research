@@ -1,0 +1,72 @@
+[
+  {
+    "m": 16,
+    "q": 2,
+    "bits": 4,
+    "new_ceiling": 55,
+    "old_ceiling": 86,
+    "combined_ceiling": 55,
+    "mode": "column_bits",
+    "split": 0,
+    "coupling_palette_cap": 18,
+    "meaning": "Sufficient universal size, not an exact instance minimum.",
+    "worst_case_lower_full": 4,
+    "worst_case_lower_18_strengths": 4
+  },
+  {
+    "m": 64,
+    "q": 2,
+    "bits": 6,
+    "new_ceiling": 112,
+    "old_ceiling": 326,
+    "combined_ceiling": 112,
+    "mode": "column_bits",
+    "split": 1,
+    "coupling_palette_cap": 18,
+    "meaning": "Sufficient universal size, not an exact instance minimum.",
+    "worst_case_lower_full": 6,
+    "worst_case_lower_18_strengths": 6
+  },
+  {
+    "m": 256,
+    "q": 2,
+    "bits": 8,
+    "new_ceiling": 232,
+    "old_ceiling": 1286,
+    "combined_ceiling": 232,
+    "mode": "column_bits",
+    "split": 1,
+    "coupling_palette_cap": 18,
+    "meaning": "Sufficient universal size, not an exact instance minimum.",
+    "worst_case_lower_full": 12,
+    "worst_case_lower_18_strengths": 17
+  },
+  {
+    "m": 1024,
+    "q": 2,
+    "bits": 10,
+    "new_ceiling": 466,
+    "old_ceiling": 5126,
+    "combined_ceiling": 466,
+    "mode": "column_bits",
+    "split": 2,
+    "coupling_palette_cap": 18,
+    "meaning": "Sufficient universal size, not an exact instance minimum.",
+    "worst_case_lower_full": 21,
+    "worst_case_lower_18_strengths": 44
+  },
+  {
+    "m": 4096,
+    "q": 2,
+    "bits": 12,
+    "new_ceiling": 958,
+    "old_ceiling": 20486,
+    "combined_ceiling": 958,
+    "mode": "column_bits",
+    "split": 3,
+    "coupling_palette_cap": 18,
+    "meaning": "Sufficient universal size, not an exact instance minimum.",
+    "worst_case_lower_full": 35,
+    "worst_case_lower_18_strengths": 103
+  }
+]

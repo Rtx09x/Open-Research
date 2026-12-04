@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "example": {
+    "logical_states": 1048576,
+    "commands": 2,
+    "hypothetical_switch_budget": 1024,
+    "necessary_log2_number_of_edge_choices": 35.98423179827913
+  },
+  "qualification": "Worst-case necessary conditions only. No sufficiency or exact-minimum conclusion."
+}

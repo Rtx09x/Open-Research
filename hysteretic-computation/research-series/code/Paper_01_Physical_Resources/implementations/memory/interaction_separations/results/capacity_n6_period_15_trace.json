@@ -1,0 +1,331 @@
+{
+  "name": "capacity_n6_period_15",
+  "n": 6,
+  "period": 15,
+  "degree": 2,
+  "trace": [
+    {
+      "digit": 0,
+      "low_mask": 3,
+      "peak_mask": 11,
+      "next_low_mask": 9,
+      "up": {
+        "from_mask": 3,
+        "to_mask": 11,
+        "hysteron": 4,
+        "field": "501/25",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 11,
+        "to_mask": 9,
+        "hysteron": 2,
+        "field": "101/50",
+        "direction": "down"
+      },
+      "minimum_margin": "24/25"
+    },
+    {
+      "digit": 1,
+      "low_mask": 9,
+      "peak_mask": 41,
+      "next_low_mask": 40,
+      "up": {
+        "from_mask": 9,
+        "to_mask": 41,
+        "hysteron": 6,
+        "field": "1003/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 41,
+        "to_mask": 40,
+        "hysteron": 1,
+        "field": "201/100",
+        "direction": "down"
+      },
+      "minimum_margin": "47/50"
+    },
+    {
+      "digit": 2,
+      "low_mask": 40,
+      "peak_mask": 42,
+      "next_low_mask": 10,
+      "up": {
+        "from_mask": 40,
+        "to_mask": 42,
+        "hysteron": 2,
+        "field": "1001/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 42,
+        "to_mask": 10,
+        "hysteron": 6,
+        "field": "103/50",
+        "direction": "down"
+      },
+      "minimum_margin": "49/50"
+    },
+    {
+      "digit": 3,
+      "low_mask": 10,
+      "peak_mask": 26,
+      "next_low_mask": 24,
+      "up": {
+        "from_mask": 10,
+        "to_mask": 26,
+        "hysteron": 5,
+        "field": "401/20",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 26,
+        "to_mask": 24,
+        "hysteron": 2,
+        "field": "101/50",
+        "direction": "down"
+      },
+      "minimum_margin": "19/20"
+    },
+    {
+      "digit": 4,
+      "low_mask": 24,
+      "peak_mask": 56,
+      "next_low_mask": 48,
+      "up": {
+        "from_mask": 24,
+        "to_mask": 56,
+        "hysteron": 6,
+        "field": "1003/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 56,
+        "to_mask": 48,
+        "hysteron": 4,
+        "field": "51/25",
+        "direction": "down"
+      },
+      "minimum_margin": "47/50"
+    },
+    {
+      "digit": 5,
+      "low_mask": 48,
+      "peak_mask": 49,
+      "next_low_mask": 17,
+      "up": {
+        "from_mask": 48,
+        "to_mask": 49,
+        "hysteron": 1,
+        "field": "2001/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 49,
+        "to_mask": 17,
+        "hysteron": 6,
+        "field": "103/50",
+        "direction": "down"
+      },
+      "minimum_margin": "99/100"
+    },
+    {
+      "digit": 6,
+      "low_mask": 17,
+      "peak_mask": 21,
+      "next_low_mask": 20,
+      "up": {
+        "from_mask": 17,
+        "to_mask": 21,
+        "hysteron": 3,
+        "field": "2003/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 21,
+        "to_mask": 20,
+        "hysteron": 1,
+        "field": "201/100",
+        "direction": "down"
+      },
+      "minimum_margin": "97/100"
+    },
+    {
+      "digit": 7,
+      "low_mask": 20,
+      "peak_mask": 28,
+      "next_low_mask": 12,
+      "up": {
+        "from_mask": 20,
+        "to_mask": 28,
+        "hysteron": 4,
+        "field": "501/25",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 28,
+        "to_mask": 12,
+        "hysteron": 5,
+        "field": "41/20",
+        "direction": "down"
+      },
+      "minimum_margin": "24/25"
+    },
+    {
+      "digit": 8,
+      "low_mask": 12,
+      "peak_mask": 44,
+      "next_low_mask": 36,
+      "up": {
+        "from_mask": 12,
+        "to_mask": 44,
+        "hysteron": 6,
+        "field": "1003/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 44,
+        "to_mask": 36,
+        "hysteron": 4,
+        "field": "51/25",
+        "direction": "down"
+      },
+      "minimum_margin": "47/50"
+    },
+    {
+      "digit": 9,
+      "low_mask": 36,
+      "peak_mask": 38,
+      "next_low_mask": 34,
+      "up": {
+        "from_mask": 36,
+        "to_mask": 38,
+        "hysteron": 2,
+        "field": "1001/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 38,
+        "to_mask": 34,
+        "hysteron": 3,
+        "field": "203/100",
+        "direction": "down"
+      },
+      "minimum_margin": "49/50"
+    },
+    {
+      "digit": 10,
+      "low_mask": 34,
+      "peak_mask": 35,
+      "next_low_mask": 33,
+      "up": {
+        "from_mask": 34,
+        "to_mask": 35,
+        "hysteron": 1,
+        "field": "2001/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 35,
+        "to_mask": 33,
+        "hysteron": 2,
+        "field": "101/50",
+        "direction": "down"
+      },
+      "minimum_margin": "99/100"
+    },
+    {
+      "digit": 11,
+      "low_mask": 33,
+      "peak_mask": 37,
+      "next_low_mask": 5,
+      "up": {
+        "from_mask": 33,
+        "to_mask": 37,
+        "hysteron": 3,
+        "field": "2003/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 37,
+        "to_mask": 5,
+        "hysteron": 6,
+        "field": "103/50",
+        "direction": "down"
+      },
+      "minimum_margin": "97/100"
+    },
+    {
+      "digit": 12,
+      "low_mask": 5,
+      "peak_mask": 7,
+      "next_low_mask": 6,
+      "up": {
+        "from_mask": 5,
+        "to_mask": 7,
+        "hysteron": 2,
+        "field": "1001/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 7,
+        "to_mask": 6,
+        "hysteron": 1,
+        "field": "201/100",
+        "direction": "down"
+      },
+      "minimum_margin": "49/50"
+    },
+    {
+      "digit": 13,
+      "low_mask": 6,
+      "peak_mask": 22,
+      "next_low_mask": 18,
+      "up": {
+        "from_mask": 6,
+        "to_mask": 22,
+        "hysteron": 5,
+        "field": "401/20",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 22,
+        "to_mask": 18,
+        "hysteron": 3,
+        "field": "203/100",
+        "direction": "down"
+      },
+      "minimum_margin": "19/20"
+    },
+    {
+      "digit": 14,
+      "low_mask": 18,
+      "peak_mask": 19,
+      "next_low_mask": 3,
+      "up": {
+        "from_mask": 18,
+        "to_mask": 19,
+        "hysteron": 1,
+        "field": "2001/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 19,
+        "to_mask": 3,
+        "hysteron": 5,
+        "field": "41/20",
+        "direction": "down"
+      },
+      "minimum_margin": "99/100"
+    }
+  ],
+  "minimum_trace_margin": "47/50",
+  "effective_threshold_and_endpoint_error_bound_strict": "47/100",
+  "number_trace_inequalities_checked": 585,
+  "configurations_audited": 64,
+  "global_min_up": "2001/100",
+  "global_max_down": "903/50",
+  "global_band_gap": "39/20",
+  "all_checks_passed": true
+}

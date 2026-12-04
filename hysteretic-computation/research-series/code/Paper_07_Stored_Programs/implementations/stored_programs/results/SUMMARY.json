@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "primary_physical_pulses": 1124,
+  "primary_switching_events": 615368,
+  "additional_cross_replay_pulses": 2,
+  "additional_dense_noise_pulses": 6,
+  "logical_symbol_checks": 112824,
+  "table_device_all_programs_tested": 16,
+  "table_physical_test_capacity": [
+    2,
+    2
+  ],
+  "three_state_tables_logical_only": 729,
+  "valid_nand_programs_logical_only": 90,
+  "nand_physical_programs_tested": 2,
+  "qualification": "Counts from final passing runs only. The 816-pulse exhaustive subtest is already included in the 1010-pulse continuous history; do not count it twice."
+}

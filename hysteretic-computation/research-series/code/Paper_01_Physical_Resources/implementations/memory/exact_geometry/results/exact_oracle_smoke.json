@@ -1,0 +1,169 @@
+[
+  {
+    "spec": {
+      "codes": [
+        1,
+        2,
+        4
+      ],
+      "f": [
+        1,
+        2,
+        0
+      ],
+      "n": 3,
+      "degree": 0,
+      "common": false,
+      "uniform": false,
+      "nonnegative": false,
+      "fixed_additions": {},
+      "support": null
+    },
+    "fingerprint": "f4486774d293bed01635466be0d72316b995517ada470eef168d0a295dcf26d3",
+    "variables": [
+      "H",
+      "a:0",
+      "b:0",
+      "a:1",
+      "b:1",
+      "a:2",
+      "b:2"
+    ],
+    "rows": 76,
+    "dimension": 7,
+    "solver": "exact Fourier-Motzkin",
+    "status": "infeasible",
+    "dual": {
+      "43": "1",
+      "59": "1"
+    },
+    "largest_intermediate_rows": 76
+  },
+  {
+    "spec": {
+      "codes": [
+        1,
+        0
+      ],
+      "f": [
+        0,
+        0
+      ],
+      "n": 1,
+      "degree": 0,
+      "common": false,
+      "uniform": false,
+      "nonnegative": false,
+      "fixed_additions": {},
+      "support": null
+    },
+    "fingerprint": "1bc7ec37dff5a74ea06ddc1e815d2659a74bcfdc85f46938950b1e1ac93234ee",
+    "variables": [
+      "H",
+      "a:0",
+      "b:0"
+    ],
+    "rows": 9,
+    "dimension": 3,
+    "solver": "exact Fourier-Motzkin",
+    "status": "feasible",
+    "primal": [
+      "2",
+      "1",
+      "-1"
+    ],
+    "largest_intermediate_rows": 9
+  },
+  {
+    "spec": {
+      "codes": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "f": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "n": 2,
+      "degree": 0,
+      "common": false,
+      "uniform": false,
+      "nonnegative": false,
+      "fixed_additions": {},
+      "support": null
+    },
+    "fingerprint": "3f502f4d7b30ade5a058a19339ea1d85ed68b0c550954419fc4b356f118b4e06",
+    "variables": [
+      "H",
+      "a:0",
+      "b:0",
+      "a:1",
+      "b:1"
+    ],
+    "rows": 31,
+    "dimension": 5,
+    "solver": "exact Fourier-Motzkin",
+    "status": "feasible",
+    "primal": [
+      "2",
+      "1",
+      "-1",
+      "3",
+      "-1"
+    ],
+    "largest_intermediate_rows": 31
+  },
+  {
+    "spec": {
+      "codes": [
+        1,
+        0,
+        2
+      ],
+      "f": [
+        0,
+        0,
+        0
+      ],
+      "n": 2,
+      "degree": 1,
+      "common": false,
+      "uniform": false,
+      "nonnegative": false,
+      "fixed_additions": {},
+      "support": null
+    },
+    "fingerprint": "e4ea4c5f1df1d1645f11515fb9f49ef926ce0363ae9cd8d69da80e00ee20127a",
+    "variables": [
+      "H",
+      "a:0",
+      "P:0:2",
+      "b:0",
+      "D:0:2",
+      "a:1",
+      "P:1:1",
+      "b:1",
+      "D:1:1"
+    ],
+    "rows": 34,
+    "dimension": 9,
+    "solver": "exact Fourier-Motzkin",
+    "status": "feasible",
+    "primal": [
+      "3",
+      "2",
+      "0",
+      "-1",
+      "0",
+      "4",
+      "0",
+      "-1",
+      "2"
+    ],
+    "largest_intermediate_rows": 34
+  }
+]

@@ -1,0 +1,840 @@
+{
+  "status": "PASS",
+  "one_switch_tables": 48,
+  "robust_toggle_controls": 2,
+  "seconds": 2.5095042869997997,
+  "records": [
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.014284757000041282,
+      "independent_radius": "1/4"
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.00953458200001478,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.005417949000047884,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.008131505000164907,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.005229016999919622,
+      "independent_radius": "1/2"
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.00488183100014794,
+      "independent_radius": "1/2"
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004632331000038903,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.005255397000155426,
+      "independent_radius": "1/4"
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004687332000003153,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.005010292999941157,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.008423779000167997,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004970683999999892,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004974729999958072,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004815823000171804,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.004740038999898388,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "0",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.00707352099993841,
+      "independent_radius": "1/4"
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.007315771000094173,
+      "independent_radius": "99/200"
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006836719999910201,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.007596038999963639,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006258849000005284,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.00684737500000665,
+      "independent_radius": "99/200"
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.006882044999883874,
+      "independent_radius": "149/100"
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006319509999912043,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.007279939000000013,
+      "independent_radius": "99/200"
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006085600999995222,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006343946000015421,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006553848000066864,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006275444000038988,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.0063776669999242586,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.008051956000144855,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006364826999970319,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "49/100",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.0072701539997979125,
+      "independent_radius": "99/200"
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.0064845649999369925,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006503864000023896,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006664032000117004,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.0063238160000764765,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006209105999914755,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 0.007214930999907665,
+      "independent_radius": "3/2"
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006134414999905857,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006653647000121055,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.012515045000100145,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.01449533100003464,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.013772454999980255,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.016208318000053623,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006490394000138622,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006166201000041838,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.006156848000046011,
+      "independent_radius": null
+    },
+    {
+      "bias_error": "1/2",
+      "maps": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.00600615299981655,
+      "independent_radius": null
+    },
+    {
+      "n": 3,
+      "reciprocal": true,
+      "expected": "unsat",
+      "status": "unsat",
+      "seconds": 0.36210754400008227,
+      "independent_radius": null
+    },
+    {
+      "n": 4,
+      "reciprocal": true,
+      "expected": "sat",
+      "status": "sat",
+      "seconds": 1.7849020280000332,
+      "independent_radius": "17/1600"
+    }
+  ]
+}

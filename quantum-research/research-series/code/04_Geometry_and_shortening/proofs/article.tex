@@ -1,0 +1,147 @@
+\section{Introduction}\label{introduction}
+
+The same parameters may describe one orbit or a continuum of inequivalent encodings. Logical frame changes do not change the plane; collective rotations move it without changing distance. Measurements can instead change the physical length. We first isolate the structure forced at seven qubits and then examine the tangent and normal equations near larger codes. Known permutation-symmetric examples and spin-based constructions provide reference points \cite{pr,gross,aab}.
+
+\section{The seven-qubit optimum is a single collective-rotation orbit}\label{the-seven-qubit-optimum-is-a-single-collective-rotation-orbit}
+
+\textbf{Every rank-two complex subspace of the fully symmetric seven-qubit space correcting one arbitrary qubit error is a collective rotation of the icosahedral code.} Thus the physical plane is unique up to \(U^{\otimes7}\), with arbitrary unitary change of basis on the logical qubit. The same proof classifies the shortest doublet detecting one arbitrary qubit error. At four qubits this is the single collective-rotation orbit of the usual four-qubit symmetric erasure code.
+
+For general lengths there is a restriction on two exterior spin channels. If \(n\ge5\), \(n\ne7\) and a symmetric doublet detects at least one-body errors, its exterior-square state has strictly positive total mass in spins \(n-3\) and \(n-5\). An exact three-error scalar point at length 45 violates this restriction. At lengths 35 and 36, the single vanishing spin-\((n-3)\) face has an explicit constraint on every Wronskian root, derived below. The unrestricted three-error length interval remains 35--37.
+
+\subsection{The two inputs from the spin enumerators}\label{the-two-inputs-from-the-spin-enumerators}
+
+Represent a logical plane by degree-\(n\) binary forms \(f,g\), and its exterior line by \(w=f\wedge g\). The antisymmetric pair space decomposes into spins \(n-1,n-3,n-5,\ldots\), each once. The spin-\((n-j)\) piece is the binary transvectant \(C_j=(f,g)_j\), up to nonzero normalization. This follows by contracting \(j\) pairs of symmetric spinor indices with the invariant alternating form and symmetrizing the remaining indices. In an affine chart \(C_1\) is proportional to \(W=fg'-f'g\), of homogeneous degree \(D=2n-2\). The scalar shadow entry \(s_{n-j}\) is a positive multiple of the squared norm of this component.
+
+For seven qubits detecting through rank two, the unique ordinary enumerator has \(a_0=1,a_6=3\), with all other entries zero. The shadow transform gives \(s_4=s_2=0\). For four qubits detecting rank one, the unique enumerator has \(a_0=1,a_4=3/2\); it gives \(s_1=0\), and a degree-four pencil has no fifth transvectant. Both cases have \(a_1=0\), equivalent to \(\operatorname{Tr}(P\mathbf J)=0\) for the logical plane projector. These facts concern all codes with the stated parameters.
+
+\subsection{A four-spin projection fixes the Wronskian}\label{a-four-spin-projection-fixes-the-wronskian}
+
+Suppose \(C_3=C_5=0\), with absent channels interpreted as zero. The only remaining exterior components besides spin \(n-1\) have spin at most \(n-7\). In \(w\otimes w\), only the spin-\((n-1)\) component squared can contribute to total spin \(2n-6\). The wedge map \(\operatorname{Sym}^2(\wedge^2 V_n)\to\wedge^4 V_n\) annihilates \(w\otimes w\) by decomposability. Its image in total spin \(2n-6\) is a single irreducible copy, because the highest weight of \(\wedge^4 V_n\) is the unique Dicke wedge \(|0\wedge1\wedge2\wedge3\rangle\). The map is nonzero on the square of spin \(n-1\). Indeed twice lowering its highest vector \(|0\wedge1\rangle\) gives a linear combination of \(|0\wedge3\rangle\) and \(|1\wedge2\rangle\) with both coefficients nonzero. Its wedge square is a nonzero multiple of that highest four-vector.
+
+The fourth transvectant is the unique equivariant projection of two spin-\((n-1)\) vectors into spin \(2n-6\). Thus \((W,W)_4=0\). This is the leading weight-six Plücker relation specialized to two vanishing channels. The wedge argument fixes its nonzero coefficient without evaluating a recoupling matrix.
+
+In affine coordinates the resulting differential equation, divided by a nonzero constant, is \[
+ \tau(W)=WW^{(4)}-\frac{4(D-3)}D W'W'''
+          +\frac{3(D-2)(D-3)}{D(D-1)}(W'')^2=0.                 \tag{1}
+\] It follows by taking the fourth alternating derivative of the two binary forms at a point moved to chart zero. Translation covariance then gives the identity everywhere. The usual classification of squarefree Klein forms implies the following conclusions. The short recurrence provides an independent proof in the degrees used here.
+
+At a root of order \(h\ge2\) the coefficient of order \(2h-4\) in (1), divided by the squared leading coefficient, is \[
+ \frac{6h(h-1)(D-h)(D-h-1)}{D(D-1)} .
+\] Consequently any multiple root has order at least \(D-1\). At any chosen point, choose a basis of the pencil with vanishing orders \(a<b\). Then \(\operatorname{ord}W=a+b-1\). The order \(b=n\) would give a purely coherent logical word. The occupation observable along that axis has a simple extremal eigenvalue on this word. Scalar compression would force the whole plane into the same one-dimensional eigenspace. Detection of one-body operators therefore gives \(b\le n-1\), \(a\le n-2\) and \(a+b-1\le D-2\). Every root of \(W\) must be simple, including any root at infinity.
+
+Move a simple root to zero. Scale its first coefficient to one, and kill the quadratic term by the projective change \((1+cx)^D W(x/(1+cx))\), which adds \((D-1)c\) to that coefficient. Under these algebraic projective coordinate changes the transvectants remain zero. Write \[
+ W=x+\sum_{j=3}^{D} a_jx^j .
+\] In (1), the coefficient of \(x^{j-3}\) equals \[
+ (j)_{\underline3}\left(j-7+\frac{12}{D}\right)a_j
+       +\text{an expression involving only }a_3,\ldots,a_{j-1}.   \tag{2}
+\] Only the terms pairing \(a_jx^j\) with \(x\) can contain \(a_j\). Thus there is at most one free coefficient, at \(j=7-12/D\). Without an integer resonance, induction leaves \(W=x\), which has a root of order \(D-1\) at infinity. This is impossible. Hence \(D\mid12\), proving the general exclusion. For \(D=6\) and 12 the single free coefficient, \(a_5\) or \(a_6\), must be nonzero by the same argument. Rescaling \(x\), followed by scaling \(W\) to restore its linear coefficient, can set it to any prescribed nonzero value. All remaining coefficients follow uniquely from (2).
+
+\subsection{Recovering the plane and the physical rotation}\label{recovering-the-plane-and-the-physical-rotation}
+
+The third-transvectant equation for equal degree \(n\) reads \[
+ fg'''-f'''g-\frac{3(n-2)}n(f'g''-f''g')=0 .
+\] Indeed the unnormalized transvectant has the two coefficients \((n)_{\underline3}\) and \(-3(n-1)(n-2)^2\). In particular, \(f'g''-f''g'=cW''\) with \(c=n/(4n-6)\). Both words solve \[
+ W y''-W' y'+cW'' y=0.                                        \tag{3}
+\] On any disk avoiding the zeros of \(W\), this is a second-order linear equation with a two-dimensional solution space. Its two independent word polynomials span that space. Polynomial identity extends the recovered pencil globally. Multiplying \(W\) by a nonzero scalar leaves (3) unchanged.
+
+The known seven-qubit reference words, in unnormalized binary-form coordinates, are \(f=1+7x^5\), \(g=7x^2-x^7\). Multiplication of a normalized Dicke amplitude by \(\sqrt{\binom nw}\) gives these binary coefficients up to overall scales. Their normalized Wronskian is \(x-11x^6-x^{11}\). It solves (1), and the two words solve (3), as the exact verifier checks. For the four-qubit code the reference words are \(f=1+x^4,\ g=x^2\). Their normalized Wronskian is \(x-x^5\). The single resonant coefficient can be set to its reference value in either degree. Equation (2) then identifies the Wronskians, and (3) identifies the planes up to a complex projective physical transformation.
+
+The complex transformation reduces to a physical rotation. For an orthonormal frame the unit exterior vector satisfies \(\langle w,\mathbf J_{\mathrm{pair}}w\rangle=\operatorname{Tr}(P\mathbf J)=0\) since \(a_1=0\). Lift the complex projective transformation to \(SL_2(\mathbb C)\) and write its polar decomposition \(Ue^H\). The same symbols denote the induced representation, with \(H\) acting as the corresponding Hermitian spin generator in the exterior space. Both \(w\) and the normalized \(e^H w\) have zero spin expectation, since the final unitary rotation preserves this condition. The derivative of \(\log\|e^{tH}w\|^2\) is twice the expectation of \(H\) in the normalized state, and its second derivative is four times the variance. Its first derivative vanishes at both endpoints. The variance therefore vanishes throughout the interval, implying \(w\) is an eigenvector of \(H\) and \(e^H\) fixes its ray. Only the collective unitary rotation is required.
+
+The seven-qubit reference Wronskian has roots at both poles and two staggered pentagons at stereographic radii \(\varphi\) and \(1/\varphi\), where \(\varphi=(1+\sqrt5)/2\). These are the twelve vertices of a regular icosahedron. The four-qubit reference has the six vertices of an octahedron. Since the Wronskian determines the pencil on this branch, the physical rotation groups of the two codes are exactly the rotation groups of these solids, lifted to \(SU(2)\).
+
+\subsection{A necessary constraint on the single-channel face at lengths 35 and 36}\label{a-necessary-constraint-on-the-single-channel-face-at-lengths-35-and-36}
+
+The exact scalar data also include a point at each length with \(s_{n-3}=0\) and \(s_{n-5}>0\). Equation (3) still holds. At a point with local pencil orders \(a<b\), comparing the first potentially nonzero terms in \(f'g''-f''g'=cW''\) gives \[
+ (4n-6)ab=n(a+b-1)(a+b-2).
+\] Here \(a=0,b=1,2\) satisfy the identity directly even where leading coefficients of second derivatives vanish. The known unrestricted bounds are \(b\le11\) at 35 and \(b\le14\) at 36. Exact integer evaluation leaves only \((0,1),(0,2)\) at every point. The pencil has no basepoint and its \(D\) ramification points are all simple.
+
+In a chart where all roots \(\lambda_i\) of \(W\) are finite, choose a word nonvanishing at each root in turn. Equation (3) and its first derivative give \(W'W'''=(1-c)(W'')^2\) there. Logarithmic differentiation of the product of its linear factors gives \[
+ \sum_{j\ne i}\frac1{(\lambda_i-\lambda_j)^2}
+ =\frac1{D-1}\left(\sum_{j\ne i}\frac1{\lambda_i-\lambda_j}\right)^2
+ \qquad\text{at every }i .
+\] If the roots lay on a generalized circle, a complex projective change would move them all onto the real line with no root at infinity. Equality in real Cauchy--Schwarz would require all the distinct real reciprocals for any fixed \(i\) to coincide. Thus concircular divisors are excluded. This restriction relates distinct physical orientations on the scalar face; it does not exclude the entire face.
+
+At length 45 the rational witness satisfies every ordinary and shadow inequality for three-error correction, including \(s_{n-3}=s_{n-5}=0\). The two-channel theorem rules it out as an actual code enumerator. At lengths 35 and 36 the single-channel witnesses illustrate the ramification constraint. They do not witness failure of the paired nonvanishing inequality at those shorter lengths.
+
+\section{Local classification at the optimal nineteen-qubit code}\label{local-classification-at-the-optimal-nineteen-qubit-code}
+
+Near the certified Aydin--Alekseyev--Barg seed, the unrestricted set of symmetric two-dimensional codes detecting four physical sites is a smooth six-real-dimensional manifold. Every nearby solution is invariant under physical time reversal. Modulo identical physical rotations, the local space is \(\mathbb R^3/V_4\), with \(V_4\) acting by the three pairwise sign flips. Generic nearby codes have trivial collective rotation stabilizer. Distinct points in the quotient remain inequivalent under arbitrary product local unitaries and physical permutations. The known nineteen-qubit minimum makes each such code optimal.
+
+\subsection{Normal equations for the unrestricted Grassmannian}\label{normal-equations-for-the-unrestricted-grassmannian}
+
+Identify the physical space with the length-19 symmetric tensors in per-string weight coordinates. Fix the two chart pivot rows at weights 0 and 19 to the identity, and write a plane as a two-column frame \((u,v)\). The antiunitary \((\Theta u)_w=(-1)^{19-w}\overline{u_{19-w}}\) induces the involution \((u,v)\mapsto(-\Theta v,\Theta u)\) on the chart. Its fixed coordinates are the Kramers planes \((f,\Theta f)\). The real tangent splits into 36 fixed directions and 36 normal directions \((h,-\Theta h)\), with \(h_0=h_{19}=0\).
+
+For a Hermitian physical operator \(E\), let \(G_E\) denote its logical Gram matrix in this frame. Scalar compression means \(G_E-(\operatorname{tr}G_E/\operatorname{tr}G_I)G_I=0\). Even time-reversal operators have scalar compression on every Kramers plane. At the seed, let \(B_E=\langle f,Ef\rangle\), \(N=\langle f,f\rangle\), and put \(E'=E-B_E I/N\). For even \(E\), the derivative in direction \((h,-\Theta h)\) gives the real scalar equations, up to nonzero row multipliers,
+
+\[
+\operatorname{Re}\langle h,E'f\rangle,qquad
+\operatorname{Re}\langle h,E'\Theta f\rangle,qquad
+\operatorname{Im}\langle h,E'\Theta f\rangle .
+\]
+
+For the last two equations use the skew identity \(\langle y,E\Theta x\rangle=-\langle x,E\Theta y\rangle\), which follows from Hermiticity, even time reversal and \(\Theta^2=-I\). The subtraction accounts for the derivative of the frame norm. Multiplying by \(N\) clears denominators.
+
+Use collective raising and diagonal spin operators of total degree at most four. In per-string Gram coordinates the raising-by-\(h\) part has the entry
+
+\[
+\binom{19}{w}(19-w)_{\underline h}(2w+h-19)^p
+\quad\text{at matrix position }(w+h,w).
+\]
+
+The linear shift in the diagonal argument centers it between the two physical weights. Its Hermitian real and imaginary parts satisfy time-reversal sign \((-1)^{h+p}\). Taking \(h+p\le4\) even and removing the identity gives fourteen real Hermitian operators. Their degree bounds make them valid detected operators. The checker takes a fixed 36-row minor of their 42 real normal equations and uses rational interval arithmetic. The exact inverse-perturbation bound in maximum row-sum norm is below \(0.26\) on the full \(10^{-6}\) coefficient box around the printed Aydin--Alekseyev--Barg seed. On the certified root box of radius \(10^{-12}\) the bound is below \(2.6\cdot10^{-7}\). Hence the normal derivative is invertible on the selected equations.
+
+For the selected even equations the implicit function theorem gives a unique normal coordinate for every nearby fixed coordinate. The zero normal coordinate already solves these equations identically, so every nearby unrestricted solution is Kramers. On the fixed chart the thirty odd equations have certified rank 30. Their zero set is a smooth submanifold of real dimension \(36-30=6\), and the unrestricted Grassmannian Jacobian has rank \(36+30=66\). The checker also certifies \(\langle f,(2J_z)^5f\rangle\ne0\) in the root box, with the opposite expectation on the time-reversed word. This rules out detection through five sites and gives exact distance five throughout a sufficiently small neighborhood by continuity. The global set of optimal codes remains open.
+
+\subsection{Stabilizer and physically distinct codes}\label{stabilizer-and-physically-distinct-codes}
+
+The exact seed is real in its even-weight word and its other word is the reversal. Hence it is invariant under the two perpendicular collective half-turns, giving \(V_4\) in \(SO(3)\). The spin quadrupole matrix \(\frac{1}{2}\operatorname{Tr}(P(J_iJ_j+J_jJ_i))\), where \(P\) is the rank-two code projector, is diagonal by these symmetries. The verifier certifies its diagonal expectations after dividing by \(\operatorname{Tr}P\) in the three disjoint intervals \((38,40)\), \((29,30)\), and \((31,32)\). Thus any code-preserving physical rotation must preserve each principal axis, and the stabilizer is exactly \(V_4\).
+
+On the 36-dimensional real tangent of the Kramers Grassmannian the four characters of \(V_4\) each have multiplicity nine. For any half-turn the underlying quaternionic line and each of the nine complement lines can be given a basis in which its action is the same imaginary unit. The induced quaternion conjugation on the corresponding tangent component then has trace zero. The rank-one and rank-three physical tensor spaces together have character multiplicities \((1,3,3,3)\). The logical Pauli space has multiplicities \((0,1,1,1)\). Their tensor product, the odd-constraint target, has multiplicities \((9,7,7,7)\). The source therefore permits full rank 30, which the certificate attains. Its kernel has multiplicities \((0,2,2,2)\). The physical rotation tangent uses one copy of each nontrivial character, leaving exactly three slice directions, one of each character. For comparison, the normal source also has multiplicities \((9,9,9,9)\); the even target has \((9,11,11,11)\).
+
+An invariant metric and the slice theorem for the compact rotation group identify the quotient germ with this three-dimensional slice divided by \(V_4\). Each nonidentity element acts as a sign flip on two coordinates and fixes a different coordinate axis. Off the union of these three axes the stabilizer is trivial, up to conjugacy under the collective rotation action. Thus the generic nearby optimal code admits no nontrivial identical physical rotation preserving its plane.
+
+There is also no extra equivalence from allowing different local unitaries. Suppose a product \(U=\bigotimes_i U_i\) takes one symmetric detecting plane to another. For any transposition of sites \(i,j\), applying it before and after \(U\) shows that \((U_i^\dagger U_j)\otimes(U_j^\dagger U_i)\) fixes the source plane on those sites. If \(A=U_i^\dagger U_j\) is nonscalar, the eigenvalue-one space of \(A\otimes A^{-1}\) contains only equal labels in the eigenbasis of \(A\). Source symmetry forces this for every pair. The source plane would equal the span of the two coherent product vectors made from the eigenvectors of \(A\), which have different one-site reductions. This contradicts one-site detection. Hence all \(U_i\) coincide projectively, and permutations already fix every state in both symmetric planes. The local three-dimensional family is physically distinct even under product local unitaries.
+
+\section{Local classification at the real 37-qubit code}\label{local-classification-at-the-real-37-qubit-code}
+
+Near the real Pollatsek--Ruskai seed, the unrestricted symmetric distance-seven planes form a smooth nine-real-dimensional manifold. Every plane in this neighborhood is invariant under physical time reversal. Modulo rotations the germ is \(\mathbb R^6/V_4\). The generic nearby planes have no nontrivial collective rotation stabilizer and admit no real frame in any collective axes. This gives a local family of length-37 codes and an upper bound on the three-error minimum.
+
+\subsection{Exact Jacobian and distance}\label{exact-jacobian-and-distance}
+
+The exact root enclosure and the odd-rank conditions on the time-reversal-fixed Grassmannian use the real per-string coefficients. The separate root certificate places the solution within radius \(10^{-18}\) of the rational center and proves all 63 odd constraint rows are independent there. The fixed chart has real dimension 72.
+
+The normal chart has the same dimension 72. For a Kramers frame \((f,\Theta f)\), its normal variations are \((h,-\Theta h)\), with \(h\) zero at the two pivot indices. For each time-reversal-even Hermitian operator \(E\) of collective degree at most six, the first-order equations, up to nonzero scaling, are
+
+\[
+\operatorname{Re}\langle h,E'f\rangle,
+\quad\operatorname{Re}\langle h,E'\Theta f\rangle,
+\quad\operatorname{Im}\langle h,E'\Theta f\rangle,
+\qquad E'=E-\frac{\langle f,Ef\rangle}{\langle f,f\rangle}I.
+\]
+
+The scalar subtraction accounts for frame normalization. The collective-degree-six even operators furnish 81 real equations. Their selected 72-row minor has rational inverse-perturbation bound below \(2.4\cdot10^{-7}\) throughout the certified box, so its normal derivative is invertible. The selected even equations vanish identically on the Kramers chart. The implicit function theorem therefore forces every nearby unrestricted solution onto that chart. The independent odd rank gives local dimension \(72-63=9\) and full Grassmannian Jacobian rank 135. The same verification bounds the seed's unnormalized first-word expectation of \((2J_z)^7\) below \(-38\cdot10^9\). The time-reversed word has the opposite expectation, so the code has exact distance seven, which persists throughout a sufficiently small neighborhood.
+
+\subsection{Quotient and generic physical symmetries}\label{quotient-and-generic-physical-symmetries}
+
+The seed is invariant under two perpendicular collective half-turns. The spin quadrupole is diagonal in the corresponding axes, and its three diagonal entries averaged over the code projector are certified in the disjoint intervals \((151,152)\), \((116,117)\), and \((93,94)\). A preserving rotation must fix every principal axis as a line, so the exact projective stabilizer is the Klein four group \(V_4\).
+
+The four real characters of this group have multiplicities \((18,18,18,18)\) in the fixed tangent and \((18,15,15,15)\) in the odd target. Surjectivity gives kernel multiplicities \((0,3,3,3)\). Removing the collective rotation tangent leaves \((0,2,2,2)\). The slice theorem thus gives the local quotient \(\mathbb R^6/V_4\), with each half-turn fixing the two-dimensional plane for one nontrivial character and flipping the other two planes. Outside the union of those three planes the stabilizer is trivial. Because a Kramers plane has a real frame after a change of axes exactly when it has a collective half-turn, that open dense subset has no such frame. Equivalence by arbitrary product local unitaries between fully symmetric detecting planes reduces to collective rotation, so these are inequivalent codes under product local unitaries as well.
+
+\section{A physical shortening test}\label{a-physical-shortening-test}
+
+For a rank-two symmetric encoder \(V\) of exact distance \(d\ge2\) put \(A_a=\operatorname{Tr}_{n-d}(V\sigma_aV^*)\) for the three logical Paulis. Some \(A_a\) is nonzero, but each vanishes after tracing one further site. Postselecting either outcome on one site gives a new isometric encoding after normalization: outcome probability is input-independent and positive by one-site detection and symmetry. A test on \(d-2\) surviving sites lifts to one of weight at most \(d-1\), so the child has distance at least \(d-1\).
+
+\textbf{Proposition.} Except on at most one unoriented measurement axis, both children have distance exactly \(d-1\). On the exceptional axis both have distance at least \(d\) and at least one has distance exactly \(d\).
+
+\textbf{Proof.} The two diagonal first-site blocks of \(A_a\) sum to zero. Their simultaneous vanishing removes all row and column weight pairs in \(\{0,\ldots,d-1\}^2\) and in \(\{1,\ldots,d\}^2\). By permutation symmetry only the opposite corners remain: \(A_a=c_a|0^d\rangle\langle1^d|+\bar c_a|1^d\rangle\langle0^d|\). A spinor with both coordinates nonzero retains two distinct matrix units on the surviving sites whenever \(c_a\ne0\), proving uniqueness of the axis. If both exceptional children detected every \(d\)-site test, summing their unnormalized compressions would give the same for the parent, contradicting its distance. \(\square\)
+
+Computationally put \(T_{aj}=\operatorname{Tr}_1[(\sigma_j\otimes I)A_a]\), \(G_{ij}=\sum_a\mathrm{Re}\operatorname{Tr}(T_{ai}^*T_{aj})\). The unnormalized leading leakage in direction \(u\) has square \(u^TGu/4\). A null direction identifies the exceptional axis. A positive definite matrix excludes shortening of that particular code, not independent constructions on fewer particles.
+
+\section{Infinitesimal dependencies and commutators}\label{infinitesimal-dependencies-and-commutators}
+
+Let \(U\) be a detecting frame, \(P=UU^*\), and \(H_i\) Hermitian detected tests with scalar means \(\lambda_i\). In horizontal coordinates \(U^*D=0\), the gradient of \(\tfrac12\operatorname{Tr}(\sigma_aU^*H_iU)\) is \((I-P)H_iU\sigma_a\) for the real Hilbert--Schmidt metric. Half the real Gram of the gradients has entry \(\delta_{ab}C_{ij}+\sum_c\epsilon_{abc}L_{ijc}\), where \(C_{ij}=\frac12\operatorname{Re}\operatorname{Tr}(U^*H_iH_jU)-\lambda_i\lambda_j\) and \(L_{ijc}=\operatorname{Tr}(\sigma_cU^*[H_i,H_j]U)/(4i)\). This follows by cyclically moving the two logical Pauli factors together. After whitening \(q\) active covariance directions, the Gram has trace \(3q\) and squared Hilbert--Schmidt norm \(3q+2\sum_{ijc} L_{ijc}^2\). If its rank is \(R>0\), positivity and Cauchy--Schwarz give \(\sum L_{ijc}^2\ge3q(3q-R)/(2R)\). The collective rotation orbit supplies three kernel directions on a detecting symmetric plane: a nonzero rotation generator has simple physical spectrum and cannot act as a scalar on an invariant two-plane. Thus \(R\le4n-7\). At 35 qubits and three errors the 144 real equations require at least eleven first-order dependencies. This necessary correlation is not an impossibility bound.
+
+\section{Discussion}\label{discussion}
+
+Failure of shortening in one component does not exclude a shorter code elsewhere in the Grassmannian.

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "logical_equalities": 3464,
+  "physical_devices": [
+    {
+      "bits": 5,
+      "gates": 10,
+      "commands": 2,
+      "switches": 109,
+      "verification": {
+        "pulses": 64,
+        "events": 7424,
+        "minimum_gap": "1/216000",
+        "max_occupancy": 69,
+        "switches": 109
+      }
+    },
+    {
+      "bits": 3,
+      "gates": 11,
+      "commands": 1,
+      "switches": 81,
+      "verification": {
+        "pulses": 8,
+        "events": 704,
+        "minimum_gap": "1/174000",
+        "max_occupancy": 50,
+        "switches": 81
+      }
+    },
+    {
+      "bits": 3,
+      "gates": 6,
+      "commands": 2,
+      "switches": 69,
+      "verification": {
+        "pulses": 16,
+        "events": 1216,
+        "minimum_gap": "1/96000",
+        "max_occupancy": 45,
+        "switches": 69
+      }
+    }
+  ],
+  "product_switches_saved": 9,
+  "shared_logic_gates_removed": 6,
+  "shared_logic_switches_saved": 24,
+  "seconds": 0.5274829864501953
+}

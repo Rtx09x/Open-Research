@@ -1,0 +1,25 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python one_turn.py",
+      "result": "passed"
+    },
+    {
+      "command": "python ten_levels.py",
+      "result": "passed"
+    },
+    {
+      "command": "python prime_fields.py",
+      "result": "passed"
+    },
+    {
+      "command": "python sparse_support.py",
+      "result": "passed",
+      "exclusions": {
+        "t2": 16,
+        "t3": 1257
+      }
+    }
+  ]
+}

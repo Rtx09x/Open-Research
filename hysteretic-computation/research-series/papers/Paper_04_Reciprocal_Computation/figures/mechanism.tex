@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth,font=\small,node distance=1cm,box/.style={draw,rounded corners=2pt,minimum width=23mm,minimum height=10mm,align=center}]
+\node[box] (c) at (0,0) {control\\switch};
+\node[box] (a) at (4,0.8) {data switch\\$x_1=1$};
+\node[box] (b) at (4,-0.8) {data switch\\$x_2=1$};
+\draw[<->,thick] (c)--node[above,sloped]{$+w$}(a);
+\draw[<->,thick] (c)--node[below,sloped]{$-w$}(b);
+\node[align=center] at (7.2,0) {return contribution\\$wx_1-wx_2=0$};
+\end{tikzpicture}

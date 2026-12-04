@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "logical_exhaustive_checks": 4160,
+  "physical_pulses": 130,
+  "physical_events": 24292,
+  "delivered_per_source": [
+    35,
+    35
+  ],
+  "simultaneous_acceptances": 20,
+  "service_steps": 66,
+  "single_slot_switches": 123,
+  "two_lane_switches": 235,
+  "acknowledgements_are_counted_persistent_physical_outputs": true,
+  "scope": "Sampled ready/valid protocol; input hold assumed; no arbitrary-time metastability theorem."
+}

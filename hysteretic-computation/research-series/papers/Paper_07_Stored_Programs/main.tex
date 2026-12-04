@@ -1,0 +1,231 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={Stored-Program Computing with Interacting Hysterons},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{Stored-Program Computing with Interacting Hysterons}
+\begin{abstract}
+A task-specific physical computer can encode its instructions in the interactions chosen during fabrication. Reprogrammability requires a different construction: the interactions must remain fixed while the installed task changes. We give two explicit stored-program architectures in a reciprocal pairwise hysteron model with one common span and two fixed scalar pulse heights. The first stores arbitrary finite transition tables and supports program loading, state initialization, command selection, execution, and reset through pulse sequences. For capacity $m$ states and $q$ commands, its hardware grows as $\Theta(mq\log m)$, matching an information lower bound under a fixed-decoder state-query contract. Its loading protocol is within a constant factor of the binary-channel lower bound. The second architecture stores and interprets a feedforward NAND program, using $O((L+qk)\log(k+L))$ switches for $k$ state bits and $L$ gate slots. It evaluates instructions internally and commits the result without external intermediate answers. Both constructions retain one physical parameter set across all programs of the chosen capacity and inherit a program-independent bounded static-error guarantee. The results establish fixed-parameter programmability in the stated model, not a fabricated processor or an unbounded-memory finite device.
+\end{abstract}
+\noindent\textbf{Keywords:} stored programs; hysteretic computation; reprogrammability; physical memory; scalar-pulse protocols.
+
+\section{Introduction}
+A physical realization of one computation need not be a programmable computer. If changing the transition table requires changing interaction strengths or rewiring the device, the instructions are part of the hardware. A stored-program architecture instead represents the task in mutable internal memory and uses fixed interactions to interpret it.
+
+Reprogrammable mechanical logic and in-memory mechanical computing have been demonstrated in several architectures \citep{mei2021,mei2023}. General-purpose origami computing with robotic addressing and activation provides another route to reconfiguration \citep{chen2025}; reprogrammable sequential deformation also supports encoding and logic \citep{yin2026}. The present contribution is not the abstract idea of stored programs or the first physical reprogrammable system. It is an explicit construction under a different operating contract: reciprocal pairwise threshold interactions, one common hysteresis span, two fixed positive scalar pulse heights, and no task-dependent changes of physical parameters after initialization.
+
+We use a circuit-to-hysteron compiler that realizes a supplied next-state circuit and resets its physical helpers after every elementary pulse \citep{paper4}. Program bits are then treated as ordinary persistent inputs to a fixed interpreter circuit. This distinction is essential. Compiling the desired task into new coefficients for every program would remain task-specific hardware, not the fixed platform required here.
+
+The two architectures address different forms of task description. A table interpreter can represent every finite transition table within capacity, but pays for the table's information content. A circuit interpreter avoids that expansion when a task has a compact logical rule, at the cost of executing several internal steps. The lower bounds clarify why these are different resource trades rather than competing descriptions of the same cost.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{Logical responsibilities inside one fixed-parameter stored-program device. Program addresses, work registers, instruction decoding, and output commit are implemented by counted hysterons. The blocks are not uncounted external hardware, and the external pulse sequence does not supply intermediate calculation results.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Fixed-device contract}
+A device has binary hysterons with
+\begin{equation}
+ \ell_i(z)=a_i+\sum_{j\ne i}W_{ij}z_j,\qquad
+ u_i(z)=\ell_i(z)+\Delta,
+\end{equation}
+where $W=W^\mathsf T$, $W_{ii}=0$, and $\Delta>0$ is common. Its two elementary inputs are
+\begin{equation}
+ 0\to H_0\to0,\qquad0\to H_1\to0.
+\end{equation}
+The biases, interactions, topology, span, and both heights are chosen once for a capacity and remain unchanged between programs. Events are individually ordered, strictly interior, aligned with the drive, and followed by stable configurations.
+
+The device begins in a known canonical register state with an empty parser. This is an initialization condition, not a theorem of recovery from every possible metastable configuration. After that preparation, all programming and execution use the two pulse symbols. The output decoder is the same for every program. The external driver sends program bits and requested command labels; it does not calculate and supply the next logical state.
+
+Program retention means that the logical program register is unchanged at elementary-pulse boundaries during execution. Its physical representatives need not remain motionless during the pulse. Physical helpers clear after each elementary pulse; persistent parser, program, and work registers are counted separately.
+
+\subsection{The physical compilation primitive}
+For $n$ logical register bits, $G$ feedforward integer threshold gates, and $Q$ command maps, the compiler of \citet{paper4} supplies
+\begin{equation}
+ N=8n+4G+2Qn+2Q+5
+\label{eq:bridge}
+\end{equation}
+reciprocal hysterons. It maps every canonical input register pattern to the corresponding output and resets all physical helpers. Hence arbitrary command sequences follow by induction. Connections can be dense and finely tuned; the theorem is not a small-degree fabrication result.
+
+Our task is to construct one interpreter circuit whose inputs include the resident program. Once compiled, the physical coefficients depend on the capacity, not on the later values loaded into that program register.
+
+\section{A complete-table interpreter}
+Choose $m\ge2$ logical states and $q\ge1$ commands. Let
+\begin{equation}
+ k=\ceil{\log_2m},\qquad r=\ceil{\log_2q},\qquad
+ P=mqk,\qquad K=P+k+r.
+\end{equation}
+The persistent registers are the current state $X$ ($k$ bits), the command selector $A$ ($r$ bits), and program table $T$ ($P$ bits). A valid table stores a $k$-bit destination for every source and command. Unused binary state or command labels have a deterministic default output zero.
+
+Eight virtual instructions are fixed for every program:
+\begin{table}[ht]
+\centering
+\caption{Instructions for the fixed table interpreter. Unmentioned registers retain their values.}
+\begin{tabular}{clp{8.1cm}}\toprule
+Code & Instruction & Action\\\midrule
+000 & LOAD0 & Shift the program register; insert zero at its high end.\\
+001 & LOAD1 & Shift the program register; insert one at its high end.\\
+010 & CMD0 & Shift the command selector; insert zero.\\
+011 & CMD1 & Shift the command selector; insert one.\\
+100 & STATE0 & Shift the current-state register; insert zero.\\
+101 & STATE1 & Shift the current-state register; insert one.\\
+110 & STEP & Replace $X$ by $T[A,X]$, retaining $T$ and $A$.\\
+111 & RESET & Set $X,A$ to zero, retaining $T$.\\\bottomrule
+\end{tabular}
+\end{table}
+A zero-width command register, when $q=1$, is simply unaffected by command-shift instructions.
+
+\subsection{A fixed next-state circuit}
+For each command $s$ and state $i$, one threshold gate tests $X=i$ and $A=s$ using signed unit-weight literals. For each output bit, an AND gate combines that match with the corresponding program bit. One OR per output bit gathers the selected row. Two constant gates support shifts and resets. The gate count is
+\begin{equation}
+ G_0=(k+1)mq+k+2.
+\end{equation}
+For valid $X,A$, exactly one row matches; therefore the result is precisely $T[A,X]$. For invalid indices no row matches and the default zero is well-defined. All connections and cutoffs depend only on $m,q$, not on table contents. Malformed program bit strings still produce a total Boolean map, although they need not describe an $m$-state machine closed on the declared labels.
+
+\section{Two pulse symbols and internal instruction decoding}
+Three parser bits encode the empty prefix and the six nonempty prefixes of lengths one and two:
+\begin{equation}
+ 0:\varnothing,\quad1:0,\quad2:1,\quad3:00,\quad4:01,\quad5:10,\quad6:11.
+\end{equation}
+At prefix $p=0,1,2$, symbol $b$ preserves the data registers and changes the prefix to $2p+1+b$. At $p=3,4,5,6$, symbol $b$ executes opcode $2(p-3)+b$ and returns the parser to zero. Invalid parser value seven resets the parser while preserving the data. Thus each block of three symbols executes one virtual instruction when framing begins correctly.
+
+The generic wrapper adds $11K+12$ threshold gates: seven prefix tests, a final-prefix indicator and complement, held-data terms, selected instruction terms for both symbols, and parser-update gates. Its input register has $n=K+3$ bits and $Q=2$ elementary commands. Applying \eqref{eq:bridge} gives
+\begin{align}
+ N&=56K+4G_0+93\\
+  &=60mqk+4mq+60k+56r+101.
+ \label{eq:table-size}
+\end{align}
+All parser storage, program storage, logic, timers, and cleanup switches are included.
+
+\begin{theorem}[Fixed-parameter table programmability]
+For every capacity $(m,q)$, one reciprocal common-span device with two fixed pulse heights can be programmed to realize every labeled $m$-state $q$-command transition table. Program loading, state initialization, command selection, execution, and reset use only those pulse symbols. The physical parameters and state decoder do not change between programs. Hardware is bounded by \eqref{eq:table-size}.
+\end{theorem}
+\begin{proof}
+Transmit the $P$ table bits from least significant to most significant, each through LOAD0 or LOAD1. After $P$ shifts, the old program has been completely overwritten regardless of its initial contents. State and command registers are unaffected. The parser returns to empty after each instruction.
+
+Likewise, $k$ STATE instructions install any named state, and $r$ CMD instructions select any command. The fixed row-selection circuit proves that STEP performs its stored transition. RESET preserves the program. The physical compiler restores the canonical encoding after every elementary pulse, including intermediate parser states. Induction over pulses therefore establishes the entire protocol and arbitrary finite sequences of reprogramming and execution.
+\end{proof}
+The elementary-pulse counts are
+\begin{equation}
+\begin{array}{ll}
+\text{upload:}&3mqk,\\
+\text{state initialization:}&3k,\\
+\text{one selected command:}&3(r+1),\\
+\text{logical reset:}&3.
+\end{array}
+\end{equation}
+Pulse count is not individual switching work. A compiled elementary pulse can involve $O(N)$ sequential changes, so a complete upload can require $O(PN)$ flips.
+
+\section{An information lower bound for fixed platforms}
+\label{sec:lower}
+A universal stored-table device must remember which table is installed. That information cannot be hidden in a task-dependent decoder or an external controller.
+
+Assume a fixed decoder, program retention during execution, a program-independent protocol $\operatorname{INIT}(y)$ setting any named logical state without changing the program, and a program-independent protocol $\operatorname{RUN}(s)$ executing command $s$.
+
+\begin{theorem}[Program-and-state distinguishability]
+A fixed device supporting every $m$-state $q$-command table under this contract requires
+\begin{equation}
+ 2^N-1\ge m^{mq+1},\qquad
+ N\ge\ceil{\log_2(1+m^{mq+1})}.
+\label{eq:storage}
+\end{equation}
+Together with \eqref{eq:table-size}, its optimal hardware order is $\Theta(mq\log m)$.
+\end{theorem}
+\begin{proof}
+There are $m^{mq}$ tables. Select one ready configuration for every pair $(T,x)$ of installed table and current logical state. Different $x$ values require different configurations because decoding is fixed. If $T\ne U$ but the current state is the same, choose $y,s$ on which their tables differ. Applying the same $\operatorname{INIT}(y)$ and $\operatorname{RUN}(s)$ from identical physical configurations cannot produce different decoded answers. Thus these pairs also require different configurations, giving $m^{mq+1}$ distinct ready states.
+
+The all-ones physical configuration cannot be one of them. If unstable at baseline it is unavailable. If stable, it cannot change under a positive pulse: there is no empty switch to add, and its lower thresholds remain negative. Yet $\operatorname{INIT}(y)$ must change the decoded state for some $y\ne x$. Therefore only $2^N-1$ configurations are available, proving \eqref{eq:storage}. The construction gives the matching asymptotic order.
+\end{proof}
+For $m=2^k$, the lower bound is $mqk+k+1$. It is not an exact minimum for the particular interpreter. A platform that changes analog parameters between programs, changes its decoder, or receives externally computed answers violates the contract and must be counted differently.
+
+\begin{proposition}[Programming-channel lower bound]
+A fixed-length binary-symbol upload from a common starting configuration to all $m^{mq}$ programs needs at least $\ceil{mq\log_2m}$ pulses.
+\end{proposition}
+\begin{proof}
+There are only $2^L$ words of length $L$. Distinct programs must lead to distinguishable ready states, so $2^L\ge m^{mq}$.
+\end{proof}
+For variable length at most $L$, the count becomes $2^{L+1}-1$; a prefix-free convention restores the usual worst-case information bound. The three-pulse loader is within a constant factor of the binary information requirement. No claim of switching-energy optimality follows.
+
+The larger storage demand does not contradict compact task-specific hardware. A hardwired realization may place the program in its interactions. A fixed platform must place changing task identity in mutable configurations. Structured tasks can still have short programs, motivating the second architecture.
+
+\section{A resident compact-program interpreter}
+Choose $k$ state bits, $L$ NAND gate slots, and $q$ command output maps. Each gate stores two addresses of earlier nodes. Each command stores $k$ output-node addresses. Let
+\begin{equation}
+ V=k+L+2,\quad a=\ceil{\log_2V},\quad r=\ceil{\log_2q},\quad
+ t=\ceil{\log_2(L+k+1)},\quad P=(2L+qk)a.
+\end{equation}
+The $V$ work nodes hold inputs, two constants, and gate outputs. Gate $j$ may reference only indices below $k+2+j$. Programs using fewer slots pad with unused gates. Constants and program addresses are part of the finite internal representation, not external oracles.
+
+The persistent registers are state $X$, command $A$, program, work vector $W$, output buffer $Y$, program counter PC, and BUSY. Their total width is
+\begin{equation}
+ K=P+3k+L+r+t+3.
+\end{equation}
+The six loading instructions are unchanged. START and TICK replace STEP and RESET.
+
+START copies $X$ into the input work nodes, installs constants zero and one, clears gate nodes, output buffer, and PC, and sets BUSY. It preserves program, command, and current state. TICK is identity when idle. When busy it performs the following fixed rule:
+\begin{enumerate}
+\item For $\mathrm{PC}=j<L$, read gate $j$'s two addresses from program memory, fetch the two work bits, and write their NAND to node $k+2+j$.
+\item For $\mathrm{PC}=L+b$, $0\le b<k$, read the selected command's output address and place that work bit in $Y_b$.
+\item At $\mathrm{PC}=L+k$, copy all of $Y$ to $X$, clear BUSY, and reset PC.
+\end{enumerate}
+Nonfinal active ticks advance PC. Unused counter codes have defined behavior but are not reached under START followed by the prescribed execution sequence.
+
+\begin{theorem}[Internal program execution]
+After START and exactly $L+k+1$ TICK instructions, the state register equals the selected NAND program's output on the original state. The program is retained, and no external data-dependent decisions or intermediate answers are required.
+\end{theorem}
+\begin{proof}
+After START, the work inputs and constants are correct. Induct on the gate index. Each stored address refers only to an input, constant, or already evaluated gate. The fetched values are therefore correct and the new NAND result is correct. After all $L$ gates, every selected output address refers to an established value, so the next $k$ ticks assemble the desired output in $Y$. Only the final tick commits it to $X$, preventing premature overwriting of inputs. The program register is unchanged at every step. The outside driver merely supplies the same number of TICK instructions for all valid programs of this capacity.
+\end{proof}
+Work registers may retain values after completion, but START explicitly refreshes them. They are counted persistent state, not forgotten helper switches. The physical compiler's own helpers clear after every elementary pulse.
+
+\subsection{Explicit size and execution cost}
+A fixed threshold circuit decodes PC and command, multiplexes stored addresses and work values, performs selected writes, increments PC, and commits the output. Its gate count is
+\begin{equation}
+ G_0=P+6V+5L+8k+q(k+1)+7t+3a+9.
+\end{equation}
+The same parser wrapper and physical compiler give
+\begin{align}
+ N={}&60P+224k+100L+56r+84t+12a\nonumber\\
+    &+4q(k+1)+345
+     =O((L+qk)\log(k+L)).
+\end{align}
+The elementary-pulse counts are $3P$ for upload, $3k$ for state initialization, and
+\begin{equation}
+ 3(r+L+k+2)
+\end{equation}
+for selecting and executing a command. These are constructive upper bounds, not optimal overheads.
+
+Every finite Boolean map has a finite NAND description. Thus increasing the capacity covers arbitrary finite-state tasks. A fixed device does not have unlimited memory, and no smallest-program search is included. For structured families with $L=O(k)$ and fixed $q$, resident-program hardware is $O(k\log k)$ rather than proportional to an exponentially large transition table.
+
+\section{Uniform static tolerance and protocol limits}
+The compiled next-state circuit is correct on every register pattern, including every resident program. Its strict margin therefore supports a single numerical error bound for the whole capacity, rather than program-specific analog retuning.
+
+Let $D$ be a common denominator of all physical biases, edges, span, and the two heights. If nominal occupancy is at most $M$, independent static errors in these parameters of magnitude
+\begin{equation}
+ \eta=\frac{1}{4D(M+2)}
+\end{equation}
+preserve every strict guard. One threshold changes by at most $(M+2)\eta$ and a two-threshold comparison by at most twice that amount; induction gives the same canonical output after every pulse. The argument applies to arbitrary finite histories because no analog integration error accumulates in the idealized binary model \citep{paper5}.
+
+For the bounded-weight Boolean circuits used here, the compiler's parameter magnitudes and common denominator grow polynomially with circuit size. After span normalization, an inverse-polynomial sufficient static tolerance exists. This is not a size-independent manufacturing tolerance, and its explicit constants can be conservative.
+
+The guarantee does not correct dropped or misclassified pulse symbols. Three-symbol framing presumes correct alignment. It also does not provide recovery from arbitrary initial configurations, thermal-noise tolerance, fatigue resistance, or measured finite-speed performance. Repetition of a logical operation does not imply zero energy expenditure.
+
+\section{Reproducible examples}
+The table-platform demonstration uses one fixed 473-switch device for $m=q=2$. All sixteen possible programs are uploaded serially into that same device. Every state/command pair is executed, and parameter fingerprints confirm that no physical coefficient changes between programs. The logical interpreter is separately checked on all 729 three-state, two-command tables; these logical checks are not presented as physical trajectory replays.
+
+The compact interpreter is tested on valid resident NAND programs against direct logical evaluation, and a single physical processor is reprogrammed between distinct programs and executed from both input states. Exact event replay checks endpoints as well as local dynamic validity. A damaged device can follow a valid physical trajectory and still compute the wrong answer; endpoint comparison is therefore part of every functional check.
+
+The companion provides constructors, serializers, protocol generators, exact rational simulators, and the resource formulas. Its constants are intentionally transparent. A 473-switch realization of a two-state programmable capacity is not a claim of competitive processor density; it is a finite witness for a general fixed-parameter theorem.
+
+\section{Discussion and conclusion}
+The essential distinction is where the program resides. In a task-specific compiler, wiring and coefficients encode a chosen computation. In the architectures here, those quantities remain fixed and the program is loaded into state memory through a two-symbol scalar interface. The same internal decoder and readout convention serve all programs within capacity.
+
+The table platform achieves the correct asymptotic memory order for unrestricted resident transition tables and a constant-factor programming-channel cost. The compact interpreter exchanges table storage for internal execution steps when a short rule exists. Neither architecture makes exact program minimization easy or proves an advantage over electronic processors.
+
+These constructions establish a mathematical basis for reusable hysteretic computers. Multiple independent inputs, stable physical output interfaces, and directly coupled modules require additional contracts; those extensions are developed separately in \citet{paper8}. The stored-program result supplies the persistent programmable core on which such interfaces can operate.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

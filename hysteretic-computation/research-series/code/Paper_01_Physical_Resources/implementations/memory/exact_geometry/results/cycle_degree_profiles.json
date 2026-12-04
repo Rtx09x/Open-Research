@@ -1,0 +1,62 @@
+[
+  {
+    "name": "five_hysteron_three_body_decimal.json",
+    "n": 5,
+    "q": 10,
+    "degree": 1,
+    "common": false,
+    "status": "infeasible",
+    "file": "cycle_n5_q10_degree1_split.json",
+    "seconds": 0.3220008929999949
+  },
+  {
+    "name": "five_hysteron_three_body_decimal.json",
+    "n": 5,
+    "q": 10,
+    "degree": 2,
+    "common": false,
+    "status": "feasible",
+    "file": "cycle_n5_q10_degree2_split.json",
+    "seconds": 0.02957184599995344
+  },
+  {
+    "name": "six_hysteron_uniform_pairwise_decimal.json",
+    "n": 6,
+    "q": 10,
+    "degree": 1,
+    "common": false,
+    "status": "feasible",
+    "file": "cycle_n6_q10_degree1_split.json",
+    "seconds": 0.03230115600001682
+  },
+  {
+    "name": "capacity_n6_period_15.json",
+    "n": 6,
+    "q": 15,
+    "degree": 1,
+    "common": false,
+    "status": "feasible",
+    "file": "cycle_n6_q15_degree1_split.json",
+    "seconds": 0.03836979900006554
+  },
+  {
+    "name": "capacity_n7_period_35.json",
+    "n": 7,
+    "q": 35,
+    "degree": 1,
+    "common": false,
+    "status": "infeasible",
+    "file": "cycle_n7_q35_degree1_split.json",
+    "seconds": 0.09877779000009923
+  },
+  {
+    "name": "capacity_n7_period_35.json",
+    "n": 7,
+    "q": 35,
+    "degree": 2,
+    "common": false,
+    "status": "feasible",
+    "file": "cycle_n7_q35_degree2_split.json",
+    "seconds": 0.22548027799996362
+  }
+]

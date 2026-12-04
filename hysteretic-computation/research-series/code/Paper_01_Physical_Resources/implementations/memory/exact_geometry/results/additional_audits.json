@@ -1,0 +1,91 @@
+{
+  "preparation": [
+    {
+      "file": "six_hysteron_uniform_pairwise_decimal.json",
+      "baseline_stable_starts": 21,
+      "events": 370
+    },
+    {
+      "file": "five_hysteron_three_body_decimal.json",
+      "baseline_stable_starts": 16,
+      "events": 377
+    }
+  ],
+  "perturbations": {
+    "seed": 918261,
+    "models": [
+      {
+        "model": "six_hysteron_uniform_pairwise_decimal.json",
+        "trials": 200,
+        "rho_scaled": 246,
+        "scale": 100
+      },
+      {
+        "model": "five_hysteron_three_body_decimal.json",
+        "trials": 200,
+        "rho_scaled": 47,
+        "scale": 100
+      },
+      {
+        "model": "reset37_11bits_degree2.json",
+        "trials": 200,
+        "rho_scaled": 42,
+        "scale": 96
+      },
+      {
+        "model": "cycle_n7_q35_d2_c1_u1_p1_completed.json",
+        "trials": 200,
+        "rho_scaled": 509,
+        "scale": 640
+      }
+    ]
+  },
+  "unary_type_coverage_and_search": {
+    "exact_relabeling_orbits": [
+      {
+        "m": 1,
+        "types": 1,
+        "labelled_maps_covered": 1,
+        "labelled_maps_feasible": 1
+      },
+      {
+        "m": 2,
+        "types": 3,
+        "labelled_maps_covered": 4,
+        "labelled_maps_feasible": 3
+      },
+      {
+        "m": 3,
+        "types": 7,
+        "labelled_maps_covered": 27,
+        "labelled_maps_feasible": 18
+      },
+      {
+        "m": 4,
+        "types": 19,
+        "labelled_maps_covered": 256,
+        "labelled_maps_feasible": 163
+      },
+      {
+        "m": 5,
+        "types": 47,
+        "labelled_maps_covered": 3125,
+        "labelled_maps_feasible": 1950
+      },
+      {
+        "m": 6,
+        "types": 130,
+        "labelled_maps_covered": 46656,
+        "labelled_maps_feasible": 28821
+      },
+      {
+        "m": 7,
+        "types": 343,
+        "labelled_maps_covered": 823543,
+        "labelled_maps_feasible": 505876
+      }
+    ],
+    "different_search_comparisons": 550
+  },
+  "seconds": 3.120216600999811
+}

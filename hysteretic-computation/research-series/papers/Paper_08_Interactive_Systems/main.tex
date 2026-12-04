@@ -1,0 +1,197 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={A General Compiler for Interactive and Composable Hysteretic Systems},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{A General Compiler for Interactive and\\Composable Hysteretic Systems}
+\begin{abstract}
+A physical computation is not yet an interactive system: it must acquire inputs, preserve useful outputs during internal switching, and communicate without invalidating neighboring devices. We extend reciprocal hysteretic circuit compilation to finite-state multi-input, multi-output behavior with held external channels and fixed input transduction. A general circuit with $n$ persistent bits, $r$ input features, $G$ threshold gates, and $Q$ control commands yields a core with $(8+2Q)(n+r)+4G+2Q+9$ switches. Resident programs change behavior without altering the physical parameters. A separate readout construction adds one lower-span hysteron per output bit and prevents transient false outputs while accounting for reciprocal back-loading. For networks with separate local drive fields, quantitative interface budgets and an independent-set schedule guarantee correct concurrent operation and stable inactive modules. Finite buffering supports ordered delivery under hold-and-acknowledge protocols. An implemented resource-budget compiler distinguishes certified feasibility, proven lower-bound exclusions, and unsuccessful candidate search. The results provide explicit operating contracts for interactive physical systems; they do not assume arbitrary asynchronous input, atomic multibit output, or useful power actuation without additional models.
+\end{abstract}
+\noindent\textbf{Keywords:} programmable matter; multiport computation; physical interfaces; reciprocal communication; composition; resource budgets.
+
+\section{Introduction}
+The endpoint of a computational pulse can encode a correct answer while the device remains unsuitable as a controller. An input may change before it is read. A raw data rail may briefly activate during calculation even when its final logical value is zero. A receiving module can load the source that supplies its data. These are interface questions, and they do not disappear when the internal transition table is implemented correctly.
+
+Mechanical memory, reprogrammable logic, and embodied computation motivate systems that combine storage and calculation with sensing and action \citep{mei2021,mei2023,chen2025,yin2026}. A mathematical architecture for such systems needs explicit contracts at its boundaries. It must distinguish a held input from an arbitrary transient signal, a logical output bit from a power actuator, and a compatible interconnection from unrestricted plug-and-play wiring.
+
+We develop those contracts for reciprocal hysteretic computing cores. The construction builds on fixed-parameter circuit and stored-program architectures \citep{paper4,paper7}, but introduces new physical assumptions where necessary. Held input channels are external terms in the switching thresholds. Networked cores have separate local drive fields. Continuous held outputs use smaller-span switches isolated from the core drive. These are three related models, not one original model whose capabilities are silently enlarged.
+
+The design objective is feasibility under available resources rather than absolute minimum hardware. A compiler should return a verified design when it finds one, a mathematical exclusion when a lower bound applies, and an honest unresolved status otherwise. This distinction permits useful engineering without assuming an efficient universal optimizer \citep{paper6}.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{A permitted concurrent configuration. Two nonadjacent readers operate while a mutually connected source remains inactive. Interface coefficients are bounded by the source stability margin and receiver guard margins. Directly linked active modules are excluded by this scheduling contract.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Open computational cores}
+\label{sec:core}
+A core has binary switches $z_i$ and held external inputs $u_c\in[0,1]$:
+\begin{equation}
+ \ell_i(z,u)=a_i+\sum_{j\ne i}W_{ij}z_j+\sum_cB_{ic}u_c,
+ \qquad u_i(z,u)=\ell_i(z,u)+\Delta.
+\label{eq:open}
+\end{equation}
+The internal matrix $W$ is symmetric and has zero diagonal. The input-transduction matrix $B$ is fixed. Changing $u$ supplies data to an open system; it does not reprogram a coupling. Physical sensors and ideal input drivers are boundary specifications, and their energy or loading costs are not claimed to vanish.
+
+A control command is $h:0\to H_s\to0$. The vector $u$ is held throughout an elementary pulse. Core events are unique, interior, aligned, and followed by stable landings. Persistent logical bits include retained state, program storage, queues, and registered outputs. The decoder selects fixed persistent bits independently of the installed program.
+
+Let $x\in\bits^n$, $n\ge1$, be the persistent register. Input features are comparisons
+\begin{equation}
+ v_j=\mathbf1\{u_{c(j)}>\tau_j\},\qquad0<\tau_j<1,
+\end{equation}
+with equality excluded. Command $s$ computes a specified Boolean next-state map $F_s(x,v)$ through $G$ feedforward integer threshold gates. Arbitrary finite input and output alphabets can be encoded in bits; arbitrary finite maps admit a finite circuit description.
+
+\begin{theorem}[Multiport compiler]
+\label{thm:multiport}
+Every such specification has a reciprocal common-span core with
+\begin{equation}
+ N=(8+2Q)(n+r)+4G+2Q+9
+\label{eq:size}
+\end{equation}
+switches and $4r$ nonzero input-transduction entries before duplicate-source merging. Each command returns the core to the canonical encoding of $F_s(x,v)$, with all physical helpers reset. The physical parameters depend on the circuit and capacity, not on the runtime input values.
+\end{theorem}
+
+\subsection{Input capture by competing value pairs}
+Set $k=n+r$ and use the reciprocal compiler on $k$ apparent state bits. The first $n$ are persistent; the remaining $r$ are counted shadow registers whose canonical values are zero. Append a constant-zero gate and require every output to reset the shadows to zero.
+
+For feature $j$, replace the original shadow-read edges of its raw helper with fixed external coefficients. If $C_t$ is the helper's event center, choose $0<\eta_j\le\varepsilon$, where $\varepsilon$ is the compiler's weak logical scale. The two value-pairs then have first-member upper offsets
+\begin{equation}
+ C_t+\eta_j(u_{c(j)}-\tau_j),\qquad
+ C_t-\eta_j(u_{c(j)}-\tau_j).
+\end{equation}
+The correct value wins by a strict gap $2\eta_j|u_{c(j)}-\tau_j|$. Its first switch locks out the alternative and its second switch follows. Four old shadow-read edges are removed in both directions; retaining them would make the stored shadow value compete with the external input and invalidate the capture argument.
+
+The added terms are bounded by the weak logical scale, below the separation between source centers and cleanup stages. Later gates and output candidates are still off when the feature is sampled, so their return effects do not alter the decision. After capture, the ordinary reciprocal circuit proof applies to the selected value-pairs.
+
+Recompute
+\begin{equation}
+ L_{\mathrm{ext}}=\max_i\left(|a_i|+\sum_j|W_{ij}|+\sum_c|B_{ic}|\right)
+\end{equation}
+and increase the span to at least $4L_{\mathrm{ext}}+4$, shifting every peak by the same increase. Rising offsets and descending thresholds are unchanged, while opposite-direction stability strengthens. The shadow outputs return to zero; physical helpers clear; the persistent destination is canonical. Substituting $k=n+r$ and $G+1$ into the circuit compiler count proves \eqref{eq:size}. The full event inequalities are in Supplement Unit~1.
+
+\subsection{Finite analog sensing}
+Several features can share one analog channel. Thresholds $1/3$ and $2/3$, for example, distinguish three regions through the two comparison bits. This is finite-alphabet sensing, not unbounded-resolution analog computation.
+
+For a fixed starting state and command, a closed input box avoiding all decision thresholds can be certified exactly. If every vertex follows the same event sequence, then each guard on that sequence is affine in the held inputs. Strict positivity at all vertices implies positivity throughout the box. The smallest vertex margin is a uniform whole-box margin. This is stronger than testing a few interior samples, but does not permit the signal to move arbitrarily through the box during capture.
+
+Several sources can alternatively be serialized over one physical channel through a parser and input registers. Such a scheme requires framing and arbitration. If two source histories produce the same observable waveform but demand different responses, a deterministic device cannot recover the missing distinction. No unlimited collision-decoding claim follows from scalar programmability.
+
+\section{Reprogrammable input--output behavior}
+The interpreter of \citet{paper7} extends directly by including the input features in its table address and output bits in its persistent register. Program contents remain data, while the physical next-state circuit and transduction coefficients remain fixed.
+
+One demonstration has two input channels, two output bits, and one memory bit. The first installed program remembers whether either input has ever been high and separately reports whether both are high now. The second reports simultaneous high inputs and disagreement between the inputs. Both programs use the same input meanings and output locations. They are uploaded through the two-symbol pulse interface, not installed by changing the network parameters.
+
+The transparent table platform uses 1,781 core switches. Each program is checked from both logical memory states against all four input combinations, followed by continuing input sequences. These finite tests illustrate the general construction; they are not an exhaustive physical test of every program in that capacity.
+
+A compact resident-program variant separates capture from later calculation. START copies input features into work registers. Subsequent execution uses that snapshot, so external values may change between later pulses without changing the sampled computation. They still must remain steady during the capture pulse. A physical test changes the input after capture and verifies that the completed result uses the original sample. That test begins from a preloaded compact program; full pulse-driven uploads are demonstrated separately for the table architecture.
+
+\section{From pulse-boundary values to held physical outputs}
+\label{sec:outputs}
+The core represents each logical bit by two alternative data pairs. During computation, an absent rail may be filled before the undesired value is cleared. Reading a single value-one rail can therefore produce a false $0\to1\to0$ signal even when the logical output should stay zero. Correct endpoints alone do not prevent that glitch.
+
+We add one output hysteron per selected bit. It has local drive fixed at zero, a smaller span $J$, and two reciprocal edges to the core's first value rails. Thus the augmented system is heterogeneous-span, and output settling need not align with the direction of the core pulse. The core itself retains the original strict common-span contract.
+
+Let $z_0,z_1$ be the first rails for values zero and one, and set $r=z_1-z_0$. The core construction gives the sequence
+\begin{equation}
+ \text{old sign}\longrightarrow0\longrightarrow\text{new sign}.
+\end{equation}
+Attach an output $y$ with
+\begin{equation}
+ \ell_y=-J/2+Jz_0-Jz_1=-J/2-Jr,
+ \qquad u_y=\ell_y+J.
+\end{equation}
+At zero drive, $r=1$ forces $y=1$, $r=-1$ forces $y=0$, and $r=0$ permits either value, retaining the old output. The two edges are reciprocal, so the core receives offsets $+Jy$ and $-Jy$ on the two rails.
+
+\begin{theorem}[Bitwise held readout]
+\label{thm:output}
+Suppose the core has a uniform nominal guard margin $\gamma>0$ over its allowed input set. Choose $J=\gamma/16$. Then $o$ distinct registered output bits can be read continuously using $o$ additional hysterons and $2o$ reciprocal edges. Each output changes at most once during a core pulse and only to its intended final value. An unchanged logical output produces no spurious pulse. Additive output-threshold loading of magnitude less than $J/4$ is permitted.
+\end{theorem}
+\begin{proof}
+The three cases $r=-1,0,1$ have strict output stability margins at least $J/2$ before loading. A load smaller than $J/4$ preserves the forced-value and hold conditions.
+
+Distinct outputs touch disjoint core rail pairs. Each affected core threshold is displaced by at most $J$, regardless of the output's current value. Comparing the next event, another threshold, and the landing after output settling reduces a nominal guard by at most $2J<\gamma$. Induction therefore preserves the sequence of core switch identities. This justifies the assumed sign pattern without circularly assuming an undisturbed core. The output holds through the zero-sign phase and changes only when the final sign differs from its old value.
+\end{proof}
+For binary channels, a common denominator $D$ of core parameters gives the conservative margin $\gamma=1/D$. For analog input regions, use a certified whole-box margin instead. The output simulator recomputes unstable output events and the resulting core loading; it does not prescribe the desired output value.
+
+This is bitwise glitch freedom, not atomic commitment of a word. A transition from $00$ to $11$ can pass through $01$ or $10$ because the bits may commit at different times. An application requiring atomic action needs a valid/commit interval or interlock. Nor is the load bound a force, current, or power specification. A motor or mechanical actuator requires an additional energy and transduction model, and potentially amplification or isolation.
+
+\section{Reciprocal communication between modules}
+\label{sec:network}
+Each core now has its own local control field $h_M$. Spans can be made equal by increasing them to their maximum and shifting each core's peaks by the same local difference. Separate local drives are an explicit resource; this is not the previous one-global-wire model.
+
+A directed information link from bit $b$ of source $A$ to channel $c$ of receiver $B$ replaces each corresponding external term $B_{ic}u_c$ by a symmetric internal edge to the source's value-one rail. Four cross edges per comparison feature suffice. The assembled matrix is simulated as one physical network, including back-action; no external routine reads a source and writes its answer into the receiver.
+
+\subsection{Loading budgets}
+At a canonical boundary, let source rail $i$ have stability margin
+\begin{equation}
+ \beta_{A,b}=\min\{-(a_i+W_{i,\mathrm{mate}}),\ a_i+\Delta_A\}>0.
+\end{equation}
+If $L_{A,b}$ features read that rail, choose each sampling strength to satisfy
+\begin{equation}
+ \eta\le\min\left\{\varepsilon_B,\frac{\beta_{A,b}}{16L_{A,b}}\right\}.
+\end{equation}
+The total absolute back-load from all four edges per feature is at most $\beta_{A,b}/4$, even for arbitrary states of the receiver helpers. These coefficients are selected when the network is compiled, not retuned when its program changes.
+
+\begin{theorem}[Scheduled reciprocal composition]
+\label{thm:composition}
+Form an undirected conflict graph joining modules whenever a data link exists in either direction. Starting with all modules canonical, any independent set of that graph may execute local pulses concurrently while the other fields remain zero and external inputs are held. Each active core performs its specified transition from the inactive sources' stored values; every inactive core retains its state. The full network returns to a canonical configuration.
+\end{theorem}
+\begin{proof}
+An active core has no active linked neighbor. Each source it reads is inactive, and the total reader back-load is below the source's canonical stability margin, so the source remains fixed.
+
+Every outgoing link from an active core terminates in an inactive receiver's raw helper. Those helpers are off at a canonical boundary, so they exert no reverse load on the active source. Changing source rails cannot turn them on: the open-core span bound keeps their upper thresholds positive at local field zero for every channel value in $[0,1]$.
+
+Each active core therefore sees exactly the held-input model, with no extra load from inactive readers. Active cores have no direct links to one another. Their events commute even if they occur at the same global progress value, while local event uniqueness is preserved. The individual compiler theorem gives canonical endpoints. Induction proves every finite legal schedule, including schedules on cyclic link graphs.
+\end{proof}
+Shared inactive sources are allowed because the loading budget includes all readers. Linked modules must take separate turns. A greedy coloring supplies at most maximum-degree-plus-one phases; serial operation is always a legal fallback. This is a sufficient schedule, not an optimal scheduler or a bound on real elapsed time.
+
+Prebuilt modules can be connected when their fixed sampling strengths, margins, spans, drives, and readout conventions already meet this contract. The theorem does not certify arbitrary plug-and-play between unrelated fabricated devices. Directly linked simultaneous pulses, near-simultaneous analog arbitration, and unrestricted asynchronous timing remain outside the model.
+
+\subsection{One-global-drive alternative}
+When separate local drives are unavailable, combine the logical systems before physical compilation. Store each module state and register each inter-module signal, so every next state depends on the previous global state. This introduces an explicit one-step delay rather than an unresolved circular equation. State counts multiply but bit counts and circuit costs add, apart from interface logic. Acyclic combinational connections can instead be substituted in topological order. Arbitrary zero-delay feedback is not assigned an unspecified physical fixed point.
+
+\section{Independent sources and finite buffering}
+A finite system cannot absorb an unlimited input rate without loss. We therefore specify a hold-and-acknowledge protocol. Each producer presents a value and keeps it unchanged until the receiver acknowledges acceptance. The receiver stores accepted values in finite buffers and returns an acknowledgement bit. Queue occupancy, acknowledgements, and any arbitration state are included among the persistent bits.
+
+The next-state logic admits simultaneous acceptance from multiple sources when buffer space is available. An invariant records that each queue contains exactly the accepted but undelivered prefix of its source stream. An enqueue appends the held word once and changes its acknowledgement; a dequeue removes only the oldest stored word. Under source compliance, induction gives ordered delivery without duplication or loss of accepted items. When full, the device withholds acceptance rather than claiming infinite capacity.
+
+The physical example has two producers, each delivering 35 items. Twenty sampling steps accept both sources simultaneously. All accepted words are delivered in order. These are tests of the protocol implementation, not a claim to capture arbitrarily brief pulses that arrive during an unsampled interval. Supplement Unit~2 gives the finite-state rules and exact evidence.
+
+\section{Resource-budget compilation}
+\label{sec:budget}
+A useful design interface specifies desired behavior and available resources. The supplied compiler accepts a finite next-state specification and bounds on switch count, installed edges, and maximum connection degree. It forms candidate circuits, eliminates unused and duplicated logic, compiles the candidates, adds requested held outputs, and checks the resulting physical resource counts.
+
+The result has one of three meanings:
+\begin{table}[ht]
+\centering
+\caption{Compiler outcomes and their mathematical interpretation.}
+\begin{tabular}{lp{9cm}}\toprule
+Outcome & Meaning\\\midrule
+Certified feasible & A supplied design fits the modeled budget and its required behavior has a proof or exact certificate.\\
+No design found & The implemented candidate architectures do not fit; another architecture may exist.\\
+Proven impossible & A stated lower bound excludes every permitted implementation under the specified contract.\\\bottomrule
+\end{tabular}
+\end{table}
+This distinction is essential when exact minimization is expensive. The absence of a candidate is not evidence of impossibility.
+
+The included dedicated two-input, two-output controller fits a 250-switch budget with 97 core switches and two held outputs, for a total of 99. Every encoded state/input combination is checked. This is a fixed-task controller, not the 1,781-switch universally reprogrammable table platform; the two devices provide different capabilities. A separate 20-switch request returns no certified design found, not a universal exclusion.
+
+The compiler's physical budget does not yet include geometric layout, measured energy, actuator power, or material response time. Dense wiring and fine precision can dominate those omitted costs. The present implementation is a constructive mathematical design tool, not a manufacturing-ready optimizer.
+
+\section{Verification and operating boundaries}
+The companion contains the open-port compiler, resident-program interfaces, buffering logic, complete-network simulator, held-output constructor, and budget compiler. The combined verification suites execute 1,100 elementary or local pulses and 664,544 individual switching events. Network tests include 592 groups of simultaneous independent events. Selected trajectories are compared across three exact simulation implementations.
+
+The checks include continuous input sequences, unchanged-parameter program uploads, whole-box analog certificates, output false-pulse controls, bounded readout loads, shared-source concurrent readers, scheduled feedback, and rejection of unsupported adjacent overlap. Logical expected-state calculations are used only to check endpoints; they do not update physical inputs or replace the network dynamics.
+
+The theoretical guarantees remain tied to their interfaces. Inputs are held during sampling. Program frames are correctly transmitted. Connected modules satisfy their loading and scheduling budgets. Output bits are held individually but not atomically as a word. Initial canonical preparation is assumed. No material is fabricated here, and no speed or energy advantage over conventional electronics is established.
+
+\section{Conclusion}
+A reusable physical computing core needs more than a correct return map. The input mechanism must capture data without corrupting stored information; output interfaces must suppress transient internal signals; and reciprocal links must preserve both receiver operation and source stability. The constructions here address these requirements with explicit additional resources and proofs.
+
+The resulting architecture accepts finite multi-input data, executes fixed or resident-program logic, produces held binary outputs, and cooperates with compatible modules under a certified schedule. Its compiler follows a resource-budget objective rather than insisting on global minimum hardware. This provides a general mathematical route from desired interactive behavior to a physically specified hysteretic network, while keeping sensing, communication, concurrency, and actuation assumptions visible.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

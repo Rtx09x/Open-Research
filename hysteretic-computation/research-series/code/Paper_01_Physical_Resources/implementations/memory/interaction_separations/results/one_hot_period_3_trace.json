@@ -1,0 +1,79 @@
+{
+  "name": "one_hot_period_3",
+  "n": 3,
+  "period": 3,
+  "degree": 1,
+  "trace": [
+    {
+      "digit": 0,
+      "low_mask": 1,
+      "peak_mask": 3,
+      "next_low_mask": 2,
+      "up": {
+        "from_mask": 1,
+        "to_mask": 3,
+        "hysteron": 2,
+        "field": "201/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 3,
+        "to_mask": 2,
+        "hysteron": 1,
+        "field": "201/100",
+        "direction": "down"
+      },
+      "minimum_margin": "49/50"
+    },
+    {
+      "digit": 1,
+      "low_mask": 2,
+      "peak_mask": 6,
+      "next_low_mask": 4,
+      "up": {
+        "from_mask": 2,
+        "to_mask": 6,
+        "hysteron": 3,
+        "field": "403/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 6,
+        "to_mask": 4,
+        "hysteron": 2,
+        "field": "101/50",
+        "direction": "down"
+      },
+      "minimum_margin": "97/100"
+    },
+    {
+      "digit": 2,
+      "low_mask": 4,
+      "peak_mask": 5,
+      "next_low_mask": 1,
+      "up": {
+        "from_mask": 4,
+        "to_mask": 5,
+        "hysteron": 1,
+        "field": "401/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 5,
+        "to_mask": 1,
+        "hysteron": 3,
+        "field": "203/100",
+        "direction": "down"
+      },
+      "minimum_margin": "99/100"
+    }
+  ],
+  "minimum_trace_margin": "97/100",
+  "effective_threshold_and_endpoint_error_bound_strict": "97/200",
+  "number_trace_inequalities_checked": 63,
+  "configurations_audited": 8,
+  "global_min_up": "401/100",
+  "global_max_down": "203/100",
+  "global_band_gap": "99/50",
+  "all_checks_passed": true
+}

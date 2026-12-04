@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "conjunction_leg_checks": 55808,
+  "strict_devices": 40,
+  "removed_bits": 640,
+  "omitted_events": 2232,
+  "sharper_rule_removed_bits": 712,
+  "sharper_rule_omitted_events": 3984
+}

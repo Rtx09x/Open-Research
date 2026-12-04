@@ -1,0 +1,280 @@
+{
+  "kind": "explicit_polynomial",
+  "n": 11,
+  "scale": 96,
+  "low": 0,
+  "highs": [
+    288
+  ],
+  "up": [
+    [
+      {
+        "mask": 0,
+        "coefficient": 193
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 194
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 195
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 196
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 197
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 198
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 487
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 488
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 489
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 490
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 491
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ]
+  ],
+  "down": [
+    [
+      {
+        "mask": 0,
+        "coefficient": -383
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -382
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -381
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -380
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -379
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -378
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -89
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -88
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -87
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -86
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -85
+      },
+      {
+        "mask": 63,
+        "coefficient": 192
+      }
+    ]
+  ],
+  "codes": [
+    63,
+    62,
+    61,
+    59,
+    55,
+    47,
+    31,
+    126,
+    125,
+    123,
+    119,
+    111,
+    95,
+    190,
+    189,
+    187,
+    183,
+    175,
+    159,
+    318,
+    317,
+    315,
+    311,
+    303,
+    287,
+    574,
+    573,
+    571,
+    567,
+    559,
+    543,
+    1086,
+    1085,
+    1083,
+    1079,
+    1071,
+    1055
+  ],
+  "f": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "resource_certificate": {
+    "m": 37,
+    "n": 11,
+    "degree": 6,
+    "terms": 5,
+    "k": 6,
+    "row_sizes": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "uniform_span_scaled": 576,
+  "global_band_guarantee": true,
+  "global_avalanche_free_guarantee": true
+}

@@ -1,0 +1,253 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={Programming Hysteretic Matter with Scalar Waveforms: Realizability and Resource Frontiers},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{Programming Hysteretic Matter with Scalar Waveforms:\\Realizability and Resource Frontiers}
+\begin{abstract}
+A scalar driving signal can specify a computation through its sequence of reversals, not only through its maximum amplitude. We characterize the finite-state maps realizable by finite families of prescribed piecewise-monotone waveforms in a quasistatic hysteron model. A deterministic quotient of the command-prefix automaton gives a necessary and sufficient compatibility test. A compatible quotient with $V$ vertices admits a strict common-span realization with $2V$ unrestricted-threshold hysterons, or a directed pairwise realization with $V+10p$ hysterons when the designated levels form $p$ adjacent bands. We develop exact finite synthesis procedures, resource-preserving compression bounds, and a separate theory for independent switches. Unbounded realizability depends on the ordered waveform words, whereas minimum resources can depend on the numerical amplitudes. For rational levels, resource regions are piecewise constant on a finite rational hyperplane arrangement. Uncertain levels, quantized amplitudes, and an explicit slew-and-settling clock lead to further exact tradeoffs, including a precision--time frontier with an unattained infimum. These results distinguish waveform compatibility, physical realizability, and resource optimization within one signal-driven design framework.
+\end{abstract}
+\noindent\textbf{Keywords:} hysteresis; scalar waveforms; finite-state synthesis; exact optimization; input precision; quasistatic computation.
+
+\section{Introduction}
+The input to a physical computer is not merely a symbolic label. It is a physical signal, and the path taken by that signal can carry computational information. In a hysteretic system, increasing the drive to a level, reversing it, and returning to a baseline may produce a different operation from a signal with the same extrema in a different order. This dependence on history makes waveforms a design resource rather than an incidental implementation detail.
+
+Interacting hysterons provide a tractable setting for this question. Mechanical realizations exhibit sequential information processing, while transition-graph methods relate desired switching pathways to inequalities on interaction parameters \citep{liu2024,liu2024correction,teunisse2025}. These developments motivate a more specific inverse problem: given the waveforms themselves and a desired transition table, can one construct a single network that implements every command, with one persistent encoding and no external state-dependent control?
+
+The difficulty is not exhausted by assigning each command a plausible path. Different commands can share an initial segment. If those segments reach the same physical configuration, their common continuation must have the same result. Such compatibility constraints can propagate through prescribed endpoints and across several commands. A design procedure must detect these implications before choosing an encoding or numerical thresholds.
+
+We first resolve this logical obstruction by a finite quotient construction. We then realize the resulting quotient physically, showing that compatibility is sufficient when the number of hysterons is unrestricted. This separates two questions that are often conflated. The ordered waveform words determine whether any implementation exists; the actual numerical levels can determine how many resources a smallest implementation needs.
+
+The remainder develops this distinction into an exact synthesis theory. Independent switches admit a particularly explicit response-profile description. Interacting devices admit finite feasibility tests and resource frontiers. Finally, uncertainty and timing expose why arbitrarily precise signal specifications cannot be treated as a free computational resource. The switching-limited geometry of individual pulses is developed separately in \citet{paper1}; here the command can contain an arbitrary finite number of reversals.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{A pair of positive waveforms shares its initial ascent. The lower command reverses at $H_1$; the higher command continues to $H_2$. A realizability construction must respect this shared physical prefix rather than independently specifying incompatible paths. The horizontal coordinate orders the waveform; it is not a measured time axis.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Physical model and command normalization}
+\label{sec:model}
+A configuration is a subset $S\subseteq[n]$, or equivalently a binary vector. For each switch $i$ and environment $S\setminus\{i\}$, write $L_i(S)$ and $U_i(S)$ for its lower and upper switching thresholds. The thresholds do not depend on the switch's own state. Unless an interaction restriction is imposed, these are arbitrary functions of the other bits, with a common span
+\begin{equation}
+ U_i(S)-L_i(S)=\Delta>0.
+\end{equation}
+An off switch turns on when an increasing drive reaches its upper threshold; an on switch turns off when a decreasing drive reaches its lower threshold. At every selected event there is a unique winner, and the post-event configuration is stable. All events lie strictly inside the relevant physical leg. Endpoint stability is also strict. Thus rises add bits and falls delete bits, without simultaneous or reversing events.
+
+The directed pairwise subclass has
+\begin{equation}
+ L_i(x)=a_i+\sum_{j\ne i}W_{ij}x_j,
+\label{eq:pairwise}
+\end{equation}
+where $W$ need not be symmetric. Reciprocal restrictions are not silently included in the constructions below. Polynomial threshold functions give intermediate interaction classes; their degree and number of nonconstant terms are counted separately.
+
+A logical machine consists of a finite set $X$ of $m$ states and maps $f_w:X\to X$, one for each waveform $w$. An injective encoding $\phi:X\to\bits^n$ must be stable at the common baseline, which we take to be zero. Every command starts at $\phi(x)$ and returns to $\phi(f_w(x))$.
+
+Let $h_0<\cdots<h_p$ be the distinct reversal levels and zero. Delete constant legs and subdivide every monotone leg at each designated intermediate level. A crossing from $h_r$ to $h_s$, $|r-s|=1$, is assigned the letter $(r,s)$. A waveform becomes a finite word in these directed crossings. Repetition and signed levels are allowed. This normalization preserves quasistatic evolution: subdividing a monotone ramp does not add a physical operation.
+
+\begin{example}[A shared-prefix obstruction]
+Let $P=(0,1,0)$ and $Q=(0,-1,0)$. Suppose $P$ resets two logical states to the same state, while the command $PQ$ is required to preserve their distinction. This is impossible. The two executions have already merged after $P$, and the same suffix $Q$ cannot recover the lost distinction. The conclusion does not require $Q$ itself to be an independently available command.
+\end{example}
+
+\section{A complete compatibility criterion}
+\label{sec:quotient}
+For every logical state $x$, create a root $b_x$ and the prefix trie of all normalized command words. Each vertex has a layer equal to the drive level reached by its prefix. Identify the endpoint of the word $w$ from $b_x$ with $b_{f_w(x)}$. Then repeatedly identify equal-label successors of equivalent vertices. No identification changes a layer. The procedure terminates because it starts with at most
+\begin{equation}
+ V_0=m\left(1+\sum_w |w|\right)
+\end{equation}
+vertices and only merges classes. Write $V$ for the number of classes in the resulting partial deterministic automaton.
+
+\begin{theorem}[Waveform realizability]
+\label{thm:waveform}
+A finite prescribed waveform table has a strict common-span realization with unrestricted other-bit threshold functions if and only if the quotient construction keeps the $m$ roots distinct. Every compatible quotient with $V$ vertices has such a realization on at most $2V$ hysterons. The prescribed numerical reversal levels can be retained exactly.
+\end{theorem}
+\begin{proof}
+Necessity follows from determinism. Assign to a prefix vertex the physical configuration reached by executing that prefix from its root. Prescribed endpoints must agree, and equal configurations subjected to the same directed crossing have equal successors. Every quotient identification is therefore compulsory in any realization. Distinct logical roots cannot be identified by an injective encoding.
+
+For sufficiency, orient every adjacent-level edge from its lower endpoint to its higher endpoint, independently of its actual direction of traversal. The resulting graph is acyclic. Let $u\preceq v$ denote its reflexive reachability relation and introduce two physical coordinates $v^+,v^-$ for each quotient vertex. Encode a vertex by
+\begin{equation}
+ E_v=\{u^+,u^-:u\preceq v\}.
+\end{equation}
+Adjacent vertices $x,y$, with $y$ at the higher level, satisfy $E_x\subseteq E_y$. Both coordinates of $y$ are absent from $E_x$, and $E_y$ has no other marker at its own highest layer.
+
+For an upward transition $x\to y$, add $y^+$ first, the remaining missing coordinates in a fixed order, and $y^-$ last. For a downward transition $y\to x$, remove $y^+$ first, the remaining coordinates outside $E_x$ in a fixed order, and $y^-$ last. An interior path configuration has exactly one marker at its highest occupied layer. That marker distinguishes its high endpoint and whether it belongs to a rising or falling path. Rising paths to different endpoints cannot intersect; rising paths to the same endpoint have identical remaining suffixes after any intersection. A high vertex has at most one falling successor in each band, by quotient determinism. No cube edge is selected both for a rise and for a fall.
+
+It remains to realize these paths numerically. In band $(h_r,h_{r+1})$, let $c_r=(h_r+h_{r+1})/2$ and $n=2V$. On a rising edge leaving $S$, assign
+\begin{equation}
+ U_e=c_r+(h_{r+1}-c_r)\frac{|S|+1}{n+2}.
+\end{equation}
+On a falling edge leaving $T$, assign
+\begin{equation}
+ L_e=h_r+(c_r-h_r)\frac{|T|+1}{n+2}.
+\end{equation}
+Choose $\Delta>h_p-h_0$. A rising edge then has its lower threshold below the whole drive range, and a falling edge has its upper threshold above it. On unused edges choose $L_e\in(h_p-\Delta,h_0)$. Increasing support size orders the rising events strictly; decreasing support size orders the falling events strictly. The phase markers ensure consistency of the assigned edges. Endpoint triggers lie in the adjacent half-bands, so each arrival is stable. Concatenation realizes every normalized command and returns to the required baseline.
+\end{proof}
+
+This proof uses numerical freedom in threshold tables, not an uncounted external controller. The input sequence is fixed by the chosen command and does not inspect the current logical state. The common span may be large, but it is the same for every edge and switch.
+
+\begin{corollary}
+Unbounded realizability depends only on the normalized ordered crossing words and the prescribed logical maps. It is unchanged by replacing the numerical levels with another assignment preserving their weak order. This invariance does not extend to minimum hardware.
+\end{corollary}
+
+\section{Realization with pairwise interactions}
+The threshold-table construction proves sufficiency but may have a large interaction description. A second construction realizes the same quotient using directed pairwise terms.
+
+\begin{theorem}[Pairwise band compiler]
+\label{thm:band}
+A compatible quotient with $V$ vertices over $p$ adjacent level bands admits a strict directed pairwise realization on at most $V+10p$ switches, with the prescribed reversal levels and a common positive span.
+\end{theorem}
+The construction uses one data coordinate per quotient vertex and five clock pairs in each band. At a designated level, data coordinates in lower layers are filled, one coordinate represents the current vertex, and higher layers are empty. A band transition selects the destination before clearing the old layer. The auxiliary clocks restore their canonical band states at the appropriate endpoint, so adjacent crossings can be concatenated.
+
+The clock ordering is an essential part of the proof. In coordinates normalized to a unit band, the five pairs have the following intended event levels. Within each entry, the two numbers refer to the first and second switch of that pair, not necessarily their chronological order on both branches.
+\begin{table}[ht]
+\centering
+\caption{A strict band schedule. All values are interior to the band.}
+\begin{tabular}{lcc}\toprule
+Clock pair & Rising levels & Falling levels\\\midrule
+Pilot & $0.50,\ 0.96$ & $0.49,\ 0.04$\\
+High-layer write & $0.74,\ 0.78$ & $0.46,\ 0.45$\\
+Low-layer fill & $0.86,\ 0.90$ & $0.42,\ 0.41$\\
+Low-layer prune & $0.53,\ 0.54$ & $0.35,\ 0.32$\\
+High-layer clear & $0.56,\ 0.57$ & $0.20,\ 0.16$\\\bottomrule
+\end{tabular}
+\end{table}
+For a pair $(r,s)$ with desired rising levels $u_1,u_2$ and falling levels $d_1,d_2$, the upper thresholds
+\begin{equation}
+ U_r(s)=u_1+(d_1+\Delta-u_1)s,\qquad
+ U_s(r)=d_2+\Delta+(u_2-d_2-\Delta)r
+\end{equation}
+produce the four events. The inequalities $d_1<u_2$ and $d_2<u_1$ prevent immediate reversals. The listed schedule satisfies these inequalities and separates the data operations. Signed pairwise terms implement destination selection and compensate for different numbers of predecessors. The full parameter assignment and the branch-by-branch proof are given in Supplement Unit~6. In particular, the low-layer prune precedes high-layer clearing on descent; changing that order invalidates the construction.
+
+For ordinary positive pulse alphabets, a simpler directed construction uses $m(q+2)$ switches and at most $2s+1$ changes on each half of command $s$, with freely chosen ordered heights. Supplement Unit~2 gives its parameters and exact feasibility formulation. Neither construction imposes reciprocity or a fixed incoming degree; those are distinct problems \citep{paper3,paper4}.
+
+\section{Exact synthesis and finite resource frontiers}
+\label{sec:synthesis}
+The existence constructions supply a finite ceiling for switch minimization. At a fixed size, choose an injective encoding and monotone switching paths for every source and leg. Each leg contains at most $n$ events. The numerical requirements are linear in threshold-table entries, or in the coefficients of a specified polynomial interaction model. They include baseline stability, the next-event winner, event ordering, peak stability, post-event stability, and the required endpoint. Omitting any one of these conditions changes the feasibility problem.
+
+\begin{theorem}[Exact rational synthesis]
+For rational prescribed levels and a fixed finite interaction-feature family, realizability at a fixed switch count is a finite disjunction of rational strict linear feasibility problems. If an instance is feasible, a rational witness exists. Searching sizes through the ceiling in Theorem~\ref{thm:waveform} or \ref{thm:band}, as appropriate to the interaction class, returns the exact minimum.
+\end{theorem}
+\begin{proof}
+There are finitely many encodings and monotone traces. Once they are fixed, every required comparison is affine in the unknown parameters. Introduce a common slack $\delta$, retain $\delta>0$, and impose each strict guard with margin at least $\delta$. A feasible open rational polyhedron contains a rational point; standard exact linear feasibility therefore decides each branch. Every physical realization induces one of the enumerated branches, and every feasible branch reproduces its specified events by induction. The explicit upper construction guarantees termination of the outer search.
+\end{proof}
+
+For freely designed ordered pulses and unrestricted threshold functions, the same logic can be expressed without numerical optimization. A family of subsets of the logical states determines the physical bits. It must separate every pair of logical states. The required switching comparisons form a directed graph; a consistent strict assignment exists exactly when that graph is acyclic after mandatory identifications. Assigning thresholds in a topological order realizes the selected encoding. This gives an exact combinatorial minimum characterization, rather than a claim that a small closed formula exists for every table; Supplement Unit~1 supplies the complete statement.
+
+A switch ceiling alone does not automatically bound a joint resource frontier. A design with more switches may use fewer interaction terms or fewer events. To control those possibilities, we use resource-preserving projection.
+
+\begin{proposition}[Two compression mechanisms]
+For prescribed finite waveform tables, the following reductions give finite ceilings under the stated resource restrictions.
+\begin{enumerate}
+\item With $h$ nonconstant directed interaction monomials, a trace-preserving construction uses at most $(m+2)h+m-1$ switches without increasing interaction degree or term count.
+\item With a finite cap on every commanded trajectory's event count, retain all switches that change in any such trajectory. Discarded coordinates are constant on each weak component of the logical graph. A finite component-label register can reproduce their values, preserving the selected traces and activity caps in the unrestricted-threshold model.
+\end{enumerate}
+\end{proposition}
+The first construction retains the nonautonomous targets, compresses repeated autonomous factors according to their sampled profiles, and adds a state-separating family. The second uses even-parity component labels so that each label bit's environment determines its required value. Detailed bounds for each resource convention are in Supplement Units~3 and~7. These transformations do not generally preserve reciprocity, coefficient bounds, or every partially specified activity cap.
+
+Combining a reference construction with these reductions bounds every nondominated design in the four coordinates: switches, maximum activity, interaction degree, and number of directed terms. Enumeration within those ceilings produces the complete finite frontier. This is an exact algorithm; no efficient running-time claim follows from finiteness.
+
+\section{Independent switches: a separate exact theory}
+\label{sec:independent}
+Independent hysterons are simple enough to permit more explicit characterizations. Their restrictions are also instructive: adding more independent storage cannot reproduce every coupled computation.
+
+\subsection{Ordered positive pulses}
+A positive excursion either retains a baseline bit or sets it permanently to a value compatible with the baseline. A larger excursion subsumes the effect of a smaller one. Consequently, for heights ordered by $s\le t$,
+\begin{equation}
+ f_s\circ f_t=f_t\circ f_s=f_t.
+\label{eq:absorption}
+\end{equation}
+Conversely, every finite family obeying this absorption law can be realized by independent switches when the common span is freely chosen.
+
+Let $X_0=X$ and $X_s=f_s(X)$. Define $M_s$ to be the maximum size of a fiber of $f_s:X_{s-1}\to X_s$. Then
+\begin{equation}
+ \Nmin=\ceil{\log_2|X_q|}+\sum_{s=1}^q\ceil{\log_2 M_s}.
+\label{eq:independent-min}
+\end{equation}
+A block of switches assigned to stage $s$ distinguishes its largest fiber before that stage erases the distinction; terminal label bits distinguish the final fixed states. Disjoint activation bands make the blocks independent. Necessity follows because only the block overwritten at stage $s$ can distinguish members of such a fiber while remaining consistent with earlier and later absorption. Supplement Unit~4 proves the exact count and the associated hardware--activity frontier.
+
+\subsection{Signed waveform profiles}
+For a fixed independent hysteron and a fixed command, the baseline action is one of three maps: HOLD, SET, or RESET. Its event count on each leg is also determined by the starting bit. Varying its lower threshold and span partitions parameter space into finitely many response cells.
+
+Within a common-span regime, a candidate coordinate is a binary function $b:X\to\bits$ satisfying the command constraints. For HOLD, $b(f_w(x))=b(x)$; for SET or RESET, every image state has the forced bit. These constraints reduce to equality classes and forced values. A coordinate is useful precisely when it separates some logical state pair.
+
+\begin{theorem}[Independent waveform synthesis]
+For each admissible common-span regime, the minimum number of independent switches is the minimum cardinality of a collection of valid response profiles separating all unordered pairs of logical states. The overall minimum is the least of these values over the span regimes. Feasibility can be tested in polynomial time in the explicit response-profile construction, and a feasible table has a separating realization with at most $m-1$ switches.
+\end{theorem}
+\begin{proof}
+Every valid physical coordinate induces a response cell and a compatible bit profile. Injectivity of the full encoding is equivalent to coverage of every pair by at least one separating coordinate. Conversely, representatives of profiles in a common span regime can be placed independently and realize their required maps; joint separation gives an injective encoding. To test feasibility, compute whether the family of all valid profiles separates every pair. Starting from one undifferentiated class, each useful coordinate increases the number of distinguished classes. At most $m-1$ selected coordinates suffice. This greedy feasibility witness need not be a minimum cover.
+\end{proof}
+
+Activity constraints can be retained through multivariate generating polynomials and partition-lattice inclusion--exclusion. For a partition $\pi$ of the logical states, let $W_\pi(\mathbf z)$ count valid single-coordinate profiles constant on each block, weighted by their per-leg activity. Then
+\begin{equation}
+ P_n(\mathbf z)=\sum_\pi \mu(\hat0,\pi)W_\pi(\mathbf z)^n,\qquad
+ \mu(\hat0,\pi)=\prod_{B\in\pi}(-1)^{|B|-1}(|B|-1)!.
+\end{equation}
+The coefficients count injective $n$-coordinate realizations by their activity vectors. A positive coefficient within the prescribed caps is an exact feasibility certificate. Supplement Units~10--12 derive the polynomial, the pair-cover formulation, and the strongly connected case, where feasible common-span independent machines require exactly $m-1$ switches.
+
+The common span matters. For four states indexed by two independent bits, require a positive command to set the second bit, a negative command to reset it, and both commands to preserve the first bit. The varying coordinate requires a span smaller than the total positive-to-negative excursion, while a retained coordinate requires a larger span. No number of independent common-span switches resolves this incompatibility. Interaction freedom and span freedom are therefore different resources.
+
+\section{Amplitude geometry and uncertain signals}
+Theorem~\ref{thm:waveform} makes unbounded feasibility invariant under order-preserving changes of the levels. Minimum resources need not share that invariance. At a fixed encoding and trace, eliminating the physical parameters from the strict feasibility inequalities leaves linear conditions on the designated amplitudes. Finite enumeration of resource-bounded traces therefore produces a finite rational hyperplane arrangement.
+
+\begin{theorem}[Amplitude-dependent resource regions]
+For a fixed finite waveform skeleton and the directed resource models above, the exact finite resource frontier is constant on each cell of a finite rational hyperplane arrangement in amplitude space, including the appropriate lower-dimensional boundary cells. Numerical amplitude ratios can change the frontier even when the order of all reversal levels is unchanged.
+\end{theorem}
+The four-state example in Supplement Units~8--9 makes the distinction explicit: one amplitude region permits two independent switches, whereas another requires three switches and two directed interaction terms. The logical maps and ordered waveforms are unchanged.
+
+Now suppose the drive levels range over a connected uncertainty box. A device with strict operation at every point cannot change its event sequence within that box: changing the winner, event count, or endpoint requires crossing an equality or stability boundary. For a fixed trace, each guard is affine in the uncertain levels, so its worst value over a box occurs at a vertex. A common device is certified by the corresponding worst-case inequalities, rather than by solving separate exact-level problems and selecting unrelated devices.
+
+This distinction has a physical cost. There are intervals for which each individual level has a two-switch realization but no single two-switch device works throughout the interval; a three-switch common design is required. Supplement Unit~13 gives the exact robust collar criterion and construction.
+
+\subsection{Exact data versus successive approximations}
+The rational synthesis theorem assumes the numerical inputs are supplied exactly. It does not extend to arbitrary computable real levels presented only by increasingly accurate approximations.
+
+\begin{proposition}[Representation obstruction]
+There is no total algorithm deciding realizability for every finite waveform given by computable Cauchy names. Even when every instance is realizable, there is no total algorithm returning its exact minimum switch count from such names.
+\end{proposition}
+\begin{proof}
+For a program $e$, define $a_e=0$ if it never halts, and $a_e=2^{-(T+1)}$ if it halts after $T$ steps. This real has a uniform computable Cauchy name. A two-state reset driven by $(0,a_e,0)$ is impossible at $a_e=0$ and realizable by one switch at $a_e>0$, so a total feasibility decision would decide halting.
+
+For the promised-realizable version, require $P=(0,1,0)$ to act as identity and $Q_a=(0,1+a,0,1/2,0)$ to reset two states. When $a>0$, a single bit with upper threshold $1+a/2$ and negative lower threshold suffices. When $a=0$, the short final excursion must perform the reset while the longer excursion preserves both baselines. Its intermediate peak must strictly contain both baseline supports, and the longer rise must strictly extend that peak; at least three bits are necessary. A three-bit construction with disjoint selected rising and falling edges attains the bound. Supplement Unit~14 supplies its thresholds. An exact-minimum algorithm would distinguish $a_e=0$ from $a_e>0$.
+\end{proof}
+The obstruction is not undecidability for rational numbers supplied as fractions. It concerns the representation of those numbers: even a rational value can be given by a Cauchy name that does not reveal whether it equals a boundary.
+
+\section{Precision and an explicit computational clock}
+Quasistatic switching does not define a measured wall-clock time. To discuss timing, we introduce a separate engineering clock: drive slew speed $v>0$ and settling delay $\tau>0$ per individual event. A trajectory with variation $\operatorname{Var}(w)$ and $F$ events has
+\begin{equation}
+ T=\frac{\operatorname{Var}(w)}{v}+\tau F.
+\label{eq:clock}
+\end{equation}
+This is a specified model, not a universal law of material kinetics. For fixed waveforms, a deadline imposes an integer event cap, and the exact synthesis procedure can optimize time together with hardware, degree, terms, and input precision.
+
+For freely chosen positive peaks normalized by $H_{\max}=1$, a $b$-bit dyadic alphabet lies on multiples of $2^{-b}$. Distinct commands require enough distinct levels. Strict feasibility gives a finite precision cutoff for a fixed finite witness, but a joint precision--time frontier can remain infinite.
+
+\begin{theorem}[An infinite precision--time frontier]
+In the normalized slew-and-settling model specified in Supplement Units~16--18, a 32-state reset/identity task with at most seven switches has best time
+\begin{equation}
+ T_b=6+2^{1-b}.
+\end{equation}
+The infimum is $6$ and is not attained at finite input precision. If switching-event levels are also required on the dyadic grid, the corresponding optimum is $6+14\,2^{-b}$ for $b\ge4$.
+\end{theorem}
+The two formulas use different quantization contracts and must not be interchanged. The proof combines a minimum event count with a strictly positive spacing cost. As that spacing shrinks, time approaches its infimum without reaching it. Exact integer-grid witnesses attain each finite-$b$ bound.
+
+A smaller example attains several minima simultaneously: a three-state counter/reset machine has three switches, per-leg activity two, incoming degree one, three directed interaction terms, one dyadic input bit, and clocked time six. This is not evidence that every resource frontier has a simultaneous minimizer; it is an exact example in the stated clock. Supplement Unit~19 contains the witness and independent lower bounds.
+
+\section{Algorithms, examples, and scope}
+The companion contains quotient construction, unrestricted and pairwise realization, exact event replay, amplitude-region tests, independent-profile enumeration, and clocked resource queries. Event replay recomputes the next threshold from the current configuration and checks the endpoint as well as local stability. Solver discovery and certificate checking are separate operations. A timeout is not an exclusion, and a candidate that follows a valid trajectory is not correct unless it reaches the required logical target.
+
+The supplied examples include shared-prefix contradictions, signed waveforms, amplitude-sensitive minima, independent-span obstructions, uncertain-level common designs, the infinite precision--time family, and the simultaneous counter/reset optimum. They are selected to distinguish the mathematical contracts, rather than to imply manufacturing performance.
+
+The strict aligned model excludes reversing avalanches. Supplement Unit~23 treats a separate deterministic relaxation convention: at fixed hardware, finite configuration/event descriptions yield an exact decision procedure, with repeated configurations identifying nonterminating relaxation. This extension does not establish correctness for arbitrary physical races or finite response delays.
+
+\section{Discussion and conclusion}
+The main result is a separation between command compatibility and implementation cost. A finite quotient determines whether the requested waveform histories are logically compatible. Explicit hysteretic constructions show that compatibility is sufficient under unrestricted hardware. Resource limits then introduce numerical geometry, interaction constraints, and precision costs that are absent from the abstract quotient.
+
+This framework extends transition-path inverse design \citep{teunisse2025,muhaxheri2025} by optimizing over physical encodings and by treating the full scalar waveform as part of the specification. It does not replace the need to realize threshold functions in an actual material. Directed pairwise universality, reciprocal realizability, sparse connectivity, and measured kinetics remain distinct layers of the physical problem.
+
+The resulting synthesis methods are exact but potentially expensive. Their value is that feasible designs, impossibility results, and unresolved searches have different mathematical meanings. A waveform is not merely a clock for the machine: its ordered history, numerical amplitudes, and precision jointly determine the available computation.
+
+\declarations
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

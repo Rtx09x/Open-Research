@@ -1,0 +1,11 @@
+{
+  "compiler": "reciprocal acyclic unary",
+  "exhaustive_through_m": 5,
+  "amplitude_regimes_per_map": 2,
+  "cases": 2891,
+  "pulses": 14160,
+  "events": 37492,
+  "rejected_nonfixed_cycle_maps": 1972,
+  "seconds": 1.796827705999931,
+  "arithmetic": "exact integers after rational scaling"
+}

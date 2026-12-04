@@ -1,0 +1,261 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={The Computational Complexity of Hysteretic State-Machine Synthesis},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{The Computational Complexity of\\Hysteretic State-Machine Synthesis}
+\begin{abstract}
+General constructions establish that finite-state computations admit hysteretic realizations, but they do not determine whether minimum hardware can be found efficiently. We study exact and approximate synthesis in a strict reciprocal pairwise model with arbitrary encodings and freely designed command heights. For compactly described tasks, attaining the bare storage minimum is coNP-complete on a CNF-controlled permutation family; a polynomial-time exact optimizer or a fully polynomial approximation scheme would imply $\mathrm P=\mathrm{NP}$. For complete transition tables, the budget decision problem lies in NP. Assuming one-way functions exist, no randomized polynomial-time algorithm can universally approximate the minimum within $m^{1/3-\epsilon}$ for any fixed $0<\epsilon<1/3$, even for two commands with one prescribed full cycle. With a fixed menu of at least 24 nonzero interaction strengths, the excluded exponent improves to $1/2-\epsilon$. The proof combines physical behavior counting, cycle-anchored encodings, and pseudorandom functions without exponentially expanding the reduction input. We also give command-independent parameter-cell enumeration and exact small-device certificates. The results separate constructibility, efficient verification, exact optimization, and conditional limits on universally guaranteed approximation.
+\end{abstract}
+\noindent\textbf{Keywords:} physical synthesis; exact minimization; circuit complexity; pseudorandomness; approximation; hysteretic machines.
+
+\section{Introduction}
+A construction and an optimizer answer different questions. A construction produces a physical network that performs a specified computation. An exact optimizer must additionally establish that every smaller permitted network fails, including networks with different state encodings, wiring, auxiliary switches, and numerical parameters. This second requirement can be substantially more difficult even when the first is routine.
+
+Hysteretic synthesis supplies a concrete setting in which to study this distinction. Desired transition graphs can be translated into threshold inequalities \citep{teunisse2025}, and reciprocal compilers produce a realization of every finite transition table with polynomially many switches \citep{paper4}. Once a rational device is supplied, its strict pulse trajectories can be replayed efficiently. None of these facts implies a universally efficient method for finding the smallest realization.
+
+The input representation is decisive. A transition table explicitly lists every source and command. A compact rule may describe exponentially many states. A hardness proof for compact descriptions cannot be transferred to full tables by calling their exponential expansion efficient. We therefore treat the two representations separately.
+
+For compact rules, a temporary-workspace obstruction gives a direct reduction from CNF unsatisfiability. For full tables, we use a different route: small pseudorandom descriptions have small physical implementations, whereas almost all random tables do not. A universally accurate optimizer would distinguish the two. The use of pseudorandomness in minimization follows an established complexity-theoretic strategy \citep{kabanets2000}; the model-specific ingredients are the physical compiler, the behavior count, and the treatment of free encodings.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{Structure of the explicit-table reduction. The full table has polynomial size in the security parameter. The circuit compiler produces small devices for short keyed rules, while the behavior count forces larger devices for almost all random tables. A universally efficient optimizer would distinguish the two distributions, contrary to the stated one-way-function assumption.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{The synthesis problem}
+A device has binary switches $x\in\bits^N$ and thresholds
+\begin{equation}
+ \ell_i(x)=a_i+\sum_{j\ne i}W_{ij}x_j,\qquad
+ u_i(x)=\ell_i(x)+\Delta,
+\end{equation}
+with symmetric zero-diagonal $W$ and common span $\Delta>0$. A command is $0\to H_s\to0$. Events are strictly ordered, interior, aligned with the driving direction, and followed by stable configurations. A full pulse returns every helper to the chosen logical encoding. Signed dense interactions and arbitrary rational precision are allowed.
+
+For a complete table $T=(f_1,\ldots,f_q)$ on $m$ distinct states, let $\mu(T)$ be its minimum number of switches. Define
+\begin{equation}
+ \textsc{Hysteretic-Size}(T,N)\iff\mu(T)\le N.
+\end{equation}
+The physical code is part of the unknown solution. Logical states are not merged on the grounds that a separate language-recognition criterion considers them equivalent. This is therefore not ordinary minimization of an automaton's logical state set.
+
+The complete table has length $\Theta(mq\log m)$ under standard binary encoding. A compact input instead supplies a circuit computing the transitions on all declared $k$-bit states. The budget is binary. A general reciprocal construction gives the ceiling $U(m,q)=mq+3m+2q+2$ for explicit inputs \citep{paper4}; a budget at least this ceiling is immediately feasible.
+
+Unless explicitly restricted, command labels are free to choose their positive heights without a predetermined amplitude ordering. A prescribed ordering or a prescribed numerical list defines a different problem.
+
+\section{Temporary configurations and compact-input hardness}
+\label{sec:succinct}
+A positive pulse cannot implement an arbitrary permutation while occupying every available configuration as stable memory. This observation supplies a sharp one-bit distinction.
+
+\begin{lemma}[Saturated memory]
+If every configuration of an $N$-switch device is stable at zero, every positive-pulse return map is inclusion-increasing. Any such return map that is a permutation of the full cube is identity.
+\end{lemma}
+\begin{proof}
+For every switch environment, baseline stability of both possible values implies $\ell_i<0<\ell_i+\Delta$. No switch can turn off at a positive field. A pulse therefore only adds bits. An inclusion-increasing permutation of a finite cube preserves the sum of all occupancies; each inclusion must consequently be equality.
+\end{proof}
+The lemma permits arbitrary encodings because an injective encoding of $2^N$ logical states into $N$ bits fills the whole cube. It does not rely on a designated all-zero code or a particular transition layout.
+
+Let $\varphi$ be a CNF formula on $n\ge1$ variables. Define a unary task on all $2^{n+1}$ states by
+\begin{equation}
+ F_\varphi(x,b)=(x,b\oplus\varphi(x)).
+\label{eq:cnf}
+\end{equation}
+This is always a permutation. If $\varphi$ is unsatisfiable, it is identity, implementable with exactly $n+1$ independent stable bits. If $\varphi$ is satisfiable, it exchanges at least one pair, so the saturated-memory lemma forces at least $n+2$ physical switches. The task is still realizable by the general circuit compiler.
+
+\begin{theorem}[Compact storage-minimum decision]
+On the family \eqref{eq:cnf}, deciding whether $\mu(F_\varphi)=n+1$ is coNP-complete. A polynomial-time exact optimizer for arbitrary compactly described tasks would imply $\mathrm P=\mathrm{NP}$.
+\end{theorem}
+\begin{proof}
+The equality holds exactly when $\varphi$ is unsatisfiable. The map from $\varphi$ to its controlled-flip circuit is polynomial, and the restricted language is exactly CNF-UNSAT under this representation. A polynomial exact optimizer would decide it, hence also SAT by complementing the answer.
+\end{proof}
+
+\begin{corollary}
+A fully polynomial-time approximation scheme for compact-input minimum synthesis would imply $\mathrm P=\mathrm{NP}$.
+\end{corollary}
+\begin{proof}
+Request relative error $\epsilon=1/[2(n+1)]$. In the identity case a guaranteed feasible answer costs less than $n+2$ and hence at most $n+1$. In the nonidentity case every feasible design costs at least $n+2$. The inverse accuracy is only linear in the input length, so an FPTAS would decide the same language in polynomial time.
+\end{proof}
+This argument does not exclude every constant-factor approximation. It also does not establish ordinary NP-hardness for explicit tables: writing the full table of \eqref{eq:cnf} takes exponential space in $n$.
+
+The more general workspace inequality in Supplement Unit~1 counts logical baselines together with certain necessary peak configurations. For a permutation, its nonfixed states already give a nonempty extra set and therefore the one-switch gap above. Its role here is structural rather than a large asymptotic hardware lower bound.
+
+\section{Polynomial certificates for explicit tables}
+\label{sec:np}
+Unrestricted real parameters might appear to prevent finite complexity classification. Strict operation avoids that problem.
+
+\begin{proposition}
+\textsc{Hysteretic-Size} belongs to NP for complete transition tables. For a fixed finite-menu variant, the same certificate argument proves NP membership when the budget is polynomially bounded in the input length, or when a polynomial universal construction exists within that menu class. In particular, it applies to two commands and a fixed menu of at least 24 nonzero strengths.
+\end{proposition}
+\begin{proof}
+If $N\ge U(m,q)$, a general construction answers yes. Otherwise $N$ is polynomial in the table length. A witness specifies the $m$ distinct codes, a sequence of at most $N$ additions and $N$ deletions for each source/command pair, and the numerical parameters with span normalized to one.
+
+For fixed discrete choices, all event and stability requirements are rational linear equalities and strict inequalities. Their number, dimension, and coefficient lengths are polynomial in $m,q,N$. Introduce a common margin $0<\delta\le1$ and maximize it. A strictly feasible system has positive optimum and a basic rational solution of polynomial bit length by determinant bounds. Thus a short rational witness exists whenever a real one does.
+
+A verifier replays each pulse by exact arithmetic, checks every winner and stable landing, and compares the final mask to the required code. At most $2N$ events occur per pulse. The total bit complexity is polynomial. For a finite menu, the witness additionally specifies each edge's label and the shared numerical values. The unrestricted ceiling must not be used for a menu that cannot realize that construction. A unary-encoded or polynomially bounded budget supplies the required witness-size bound directly; for two commands and a menu of at least 24 strengths, the bounded-weight Boolean circuit compiler supplies a polynomial ceiling inside the restricted class.
+\end{proof}
+
+The budget question is monotone under padding by inactive switches. Binary search below $U$ obtains the exact count with $O(\log U)$ NP queries. General bounded-witness self-reduction then recovers a design. Thus the exact count lies in $\mathrm{FP}^{\mathrm{NP}}$. The witness-prefix queries are general NP queries; this is not a claim that the unaugmented budget oracle alone automatically reconstructs every witness.
+
+Efficient verification of a proposed design is also not efficient verification of its minimality. Excluding every smaller code and trajectory can require much more evidence than replaying one successful device.
+
+\section{A counting lemma with unrestricted encodings}
+\label{sec:count}
+For $m=2^k$, consider two-command tables
+\begin{equation}
+ T_g=(C,g),\qquad C(i)=i+1\pmod m,
+\end{equation}
+where $g:[m]\to[m]$ is arbitrary. All logical states are reachable from zero under $C$.
+
+An $n$-switch reciprocal device with two heights has $P_n=n(n+1)/2+3$ real parameters. Its $S_n=n2^n+3$ named thresholds and endpoints generate at most $D_n=\binom{S_n}{2}$ comparison hyperplanes. All sign strata together number at most
+\begin{equation}
+ A_n=\sum_{j=0}^{\min(P_n,D_n)}2^j\binom{D_n}{j}.
+\end{equation}
+Each stratum determines both partial return maps, including invalid starting masks. Given one such behavior and the code of logical zero, the full-cycle command forces all other codes. There are at most $2^n$ anchor choices. Consequently, the number of tables $T_g$ realizable with at most $N$ switches is bounded by
+\begin{equation}
+ M(N)=\sum_{n=1}^N2^nA_n\le2^{32N^3}.
+\label{eq:count}
+\end{equation}
+The displayed constant is a conservative uniform bound; the asymptotic content is cubic.
+
+For a uniformly random map $g$, the table has $mk$ independent bits, so
+\begin{equation}
+ \Pr[\mu(T_g)\le N]\le\min\{1,2^{32N^3-mk}\}.
+\label{eq:random}
+\end{equation}
+This count allows all encodings, all symmetric wiring, every counted helper, and arbitrary numerical precision. The cycle anchor is what prevents an independent encoding choice for every logical state from invalidating the count. Full details and exact finite checks are in Supplement Unit~2; the corresponding general capacity theory is developed in \citet{paper5}.
+
+\section{Conditional hardness for complete tables}
+\label{sec:prf}
+We state the cryptographic premise explicitly. Assume a pseudorandom-function family
+\begin{equation}
+ F_{\lambda,K}:\bits^\lambda\to\bits^\lambda
+\end{equation}
+that is efficiently computable and secure against probabilistic polynomial-time oracle distinguishers. The secret key $K$ is uniform, and security means that no such distinguisher separates this oracle from a uniformly random function with nonnegligible advantage in the security parameter $\lambda$. The existence of one-way functions implies such pseudorandom functions through established constructions \citep{hill1999,ggm1986}.
+
+The principle behind the reduction is that a pseudorandom table has a short hidden computational description, whereas almost every truly random table requires much more hardware. The optimizer receives neither the key nor the description. It receives only the full table.
+
+\begin{theorem}[Explicit-table approximation barrier]
+\label{thm:hardness}
+Assuming one-way functions exist, for every fixed $0<\epsilon<1/3$ there is no randomized polynomial-time algorithm that, on every explicit table $T_g$, with probability at least $2/3$ returns a number $v$ satisfying
+\begin{equation}
+ \mu(T_g)\le v\le m^{1/3-\epsilon}\mu(T_g).
+\end{equation}
+In particular, universally polynomial-time exact optimization and universally guaranteed constant-factor approximation are excluded under this assumption.
+\end{theorem}
+\begin{proof}
+Suppose such an algorithm $A$ exists. Fix a constant $a$ to be chosen below and set
+\begin{equation}
+ k=\ceil{a\log_2\lambda},\qquad m=2^k.
+\end{equation}
+For sufficiently large $\lambda$, $k\le\lambda$ and $\lambda^a\le m<2\lambda^a$. Query the oracle at every input $0^{\lambda-k}\|x$, $x\in\bits^k$, and retain the first $k$ output bits. These queries produce the complete table of a map $g_O:[m]\to[m]$. Add the explicit cycle column to form $T_{g_O}$.
+
+The table has $O(mk)$ bits and is produced in polynomial time in $\lambda$, because $a$ is a fixed constant. This is the essential input-size accounting: no exponential expansion in the security parameter is hidden in the reduction.
+
+If the oracle is random, $g_O$ is a uniform map. If it is $F_{\lambda,K}$, hardwiring the key, padding inputs, and truncating outputs yields a Boolean circuit of size at most $C\lambda^c$ for fixed $C,c$. The reciprocal circuit compiler adds only linear overhead and a polynomial-size cycle circuit, so, for sufficiently large $\lambda$,
+\begin{equation}
+ \mu(T_{g_O})\le\lambda^{c+1}.
+\end{equation}
+Choose $a>4(c+1)/\epsilon$. Then the pseudorandom case has $\mu\le m^{\epsilon/4}$, and a successful approximation returns
+\begin{equation}
+ v\le m^{1/3-3\epsilon/4}.
+\end{equation}
+Use threshold $t=\floor{m^{1/3-\epsilon/2}}$ and accept the pseudorandom hypothesis when $v\le t$. In that case the acceptance probability is at least $2/3$.
+
+For a random oracle, \eqref{eq:random} gives
+\begin{equation}
+ \Pr[\mu\le t]\le2^{32m^{1-3\epsilon/2}-mk},
+\end{equation}
+which is negligible in $\lambda$. On every remaining random table, a successful output of $A$ exceeds $t$. Random acceptance is therefore at most $1/3$ plus a negligible term. This gives a polynomial-time oracle distinguisher with advantage at least $1/3$ minus a negligible term, contradicting security.
+
+All threshold comparisons can be performed by exact integer-root operations after replacing an irrational exponent by a weaker rational one if necessary. The distinguisher is uniform and polynomial-time in $\lambda$.
+\end{proof}
+
+The theorem is not ordinary NP-hardness of the full-table problem and does not prove $\mathrm P\ne\mathrm{NP}$. Its conclusion is a logical implication from the one-way-function assumption. Conversely, an optimizer violating the theorem would rule out that assumption; the theorem alone does not say such an optimizer would prove $\mathrm P=\mathrm{NP}$.
+
+The relationship to circuit minimization \citep{kabanets2000} is conceptual but not a size-preserving reduction through our reverse compiler. That compiler has cubic overhead. The present argument instead counts physical behaviors directly and uses only the forward implication that a short Boolean circuit has a short physical realization.
+
+\section{Fixed strength menus and the approximation exponent}
+A menu restriction changes the behavior count from cubic to quadratic order in the number of switches. To apply the pseudorandomness argument inside this restricted class, the small secret-key designs must obey the same restriction.
+
+\begin{lemma}[Boolean-circuit palette]
+For ordinary Boolean gates with integer weights of magnitude at most two, the reciprocal compiler uses at most 24 distinct nonzero interaction strengths, independently of circuit size. Biases may be individually chosen, and the shared menu values may depend on the compiled circuit.
+\end{lemma}
+The count separates weak logical weights, within-pair interactions, alternative-value locks, data protection, clock couplings, and marker values. Only finitely many formulas occur for bounded-weight Boolean gates. Supplement Unit~3 lists them and proves the 24-value bound. A fixed number of strengths is not fixed manufacturing precision.
+
+For fixed $K\ge24$, the number of anchored tables realizable with $N$ switches and a $K$-value menu is at most $2^{C_KN^2}$. Repeating Theorem~\ref{thm:hardness} with exponent two rather than three gives the following result.
+
+\begin{theorem}[Fixed-menu approximation barrier]
+Under the one-way-function assumption, for every fixed $K\ge24$ and $0<\epsilon<1/2$, no randomized polynomial-time algorithm universally guarantees
+\begin{equation}
+ \mu_K(T)\le v\le m^{1/2-\epsilon}\mu_K(T)
+\end{equation}
+with success probability at least $2/3$, even for the two-command anchored family.
+\end{theorem}
+A compact table compiler using at most eighteen nonzero strengths constructs every two-command table with $O(\sqrt{m\log m})$ switches. Since every implementation needs at least $\ceil{\log_2m}$ switches, this is an $O(\sqrt{m/\log m})$ approximation. Its exponent $1/2$ cannot be improved by a fixed positive amount under the assumption. Constants and logarithmic factors are not determined by this comparison.
+
+This is a universal worst-case limitation, not a prohibition on effective special-purpose design. Counters, resets, or application families with compact known rules can still have efficient exact or constant-factor constructions.
+
+\section{Exact synthesis without enumerating all command-height combinations}
+\label{sec:atlas}
+The hardness result does not make exact synthesis meaningless. A reusable finite classification can remove redundant numerical searches and expose tractable small cases.
+
+At budget $N$, use only intrinsic parameters
+\begin{equation}
+ \theta=(a_i,W_{ij},\Delta),\qquad d=N(N+1)/2+1.
+\end{equation}
+List all lower and upper thresholds and zero. Their comparisons define at most $D=2^{O(N)}$ hyperplanes. Enumerating feasible open cells with $\Delta>0$ takes $2^{O(N^3)}$ time by incremental rational feasibility. Open cells suffice for existence of an encoded strict task: its finitely many strict operating guards survive a small generic perturbation, even if unvisited degeneracies disappear.
+
+For each rational cell representative, order its positive threshold values and sample one height from every open interval, including one above the largest threshold. Simulate each sample from every physical mask, recording a return value or invalid marker. This yields at most $L\le N2^N+1$ partial return maps. Within the same parameter cell and height interval, every comparison remains unchanged, so the catalogue is complete for that cell.
+
+Now fix an encoding $e$. Command $f_s$ is supported exactly when one catalogue map $P$ satisfies
+\begin{equation}
+ P(e(i))=e(f_s(i))\quad\text{for all }i.
+\end{equation}
+Test this independently for each command. There is no need to enumerate $L^q$ joint choices. Several labels may use different rational heights in the same open interval; placing $q$ such heights costs only $O(\log q)$ additional bits. This argument assumes free assignment of labels to heights. A predetermined label ordering requires an additional ordered-interval compatibility check, and prescribed numerical heights require a different test.
+
+\begin{theorem}[Command-independent exact enumeration]
+Explicit-table budget feasibility is decidable in
+\begin{equation}
+ 2^{O(N^3+Nm)}\poly(mq).
+\end{equation}
+If one designated command is a full cycle on all $m$ logical states, the bound improves to
+\begin{equation}
+ 2^{O(N^3)}\poly(mq).
+\end{equation}
+An explicit encoding and rational device can be returned.
+\end{theorem}
+\begin{proof}
+The parameter atlas costs $2^{O(N^3)}$. In the general case enumerate at most $2^{Nm}$ injective codes and test catalogue membership for each command. For a full cycle, choose its catalogue map and the code of one logical state; repeated application forces every other code. Reject invalid steps, early collisions, or failure to close after exactly $m$ steps. There are only $L2^N=2^{O(N)}$ such choices. The remaining commands are checked independently.
+\end{proof}
+
+More generally, for a fixed physical behavior, codes for a set of $r$ logical reachability roots force the rest of the encoding. There are at most $2^{Nr}$ seeds. This propagation is a useful exact-search principle, not a new physical assumption. If a separate construction supplies a ceiling $N=O(\log m)$ and a full-cycle anchor exists, the resulting exact optimization is quasipolynomial, $2^{O((\log m)^3)}\poly(mq)$, rather than polynomial.
+
+\section{Constraint synthesis and exact evidence}
+The companion implements both a free-encoding constraint formulation and complete small intrinsic atlases. The constraints choose topology, rational parameters, heights, codes, and event order together. The numerical part is linear once the discrete choices are fixed. A positive result is a device that can be replayed by an exact event checker.
+
+For the atlas, numerical linear programming may propose branches or dual vectors, but the delivered checker reconstructs every split and verifies each rational representative or exact nonnegative contradiction. The complete one-switch atlas has three open cells. The two-switch atlas has 432 cells and a 4,531-node certificate tree.
+
+\begin{table}[ht]
+\centering
+\caption{Complete small-device classification with free command-label assignment to heights.}
+\begin{tabular}{rrrr}\toprule
+Switches & Logical states & Two-command tables & Realizable tables\\\midrule
+1&2&16&7\\2&2&16&7\\2&3&729&52\\2&4&65,536&337\\\bottomrule
+\end{tabular}
+\end{table}
+These finite counts are complete within the stated model. They are not evidence that a large atlas will be practical. Changing the contract to a fixed ordering of labeled heights can change the counts; free-height and ordered-height tests must not be conflated.
+
+For robust synthesis with a fixed library of permitted features, selecting a minimum feature set can encode Set Cover. Supplement Unit~7 gives that scoped reduction and its exact symbolic controls. It does not imply unrestricted NP-hardness when arbitrary encodings and interaction features are allowed.
+
+An exact simulator verifies a supplied design, not all possible smaller designs. Likewise, a solver timeout is unresolved, and an unsupported numerical infeasibility message is not a mathematical exclusion. The supplied small atlas certificates do prove exhaustive exclusion because their branching coverage and dual identities are checked.
+
+\section{Discussion and conclusion}
+The results distinguish several answers to the same informal request for a ``small machine.'' A general compiler can construct a working design. A rational witness can be checked efficiently against a complete table. A finite search can determine the exact minimum. None of these guarantees that the minimum can always be found efficiently.
+
+For compact descriptions, even attaining the storage minimum captures a coNP-complete decision. For explicit tables, the decision problem is in NP, while pseudorandomness supplies conditional barriers to exact and approximate optimization. No ordinary NP-hardness proof for the unrestricted explicit-table problem is asserted here, and no unconditional superpolynomial lower bound follows.
+
+The practical implication is not to abandon synthesis but to distinguish universal guarantees from structure-dependent success. Exact small-device catalogues, known compact logical rules, architectural lower bounds, and resource-budget compilers remain useful. The mathematical boundary is that one polynomial-time optimizer cannot promise near-minimal physical hardware for every table under the stated cryptographic assumption.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

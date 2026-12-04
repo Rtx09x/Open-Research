@@ -1,0 +1,23 @@
+[
+  {
+    "case": "all adjacent map pairs with 1\u20133 states per level",
+    "tables": 900,
+    "transitions": 5196,
+    "events": 67078,
+    "minimum_integer_margin": 1
+  },
+  {
+    "case": "deterministic random nonuniform multilevel cases",
+    "tables": 40,
+    "transitions": 828,
+    "events": 11002,
+    "minimum_integer_margin": 266
+  },
+  {
+    "case": "wide/narrow, singleton, merging, bidirectional, and full indegree controls",
+    "tables": 4,
+    "transitions": 53,
+    "events": 798,
+    "minimum_integer_margin": 7
+  }
+]

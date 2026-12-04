@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth,font=\small,bit/.style={circle,draw,minimum size=6mm,inner sep=0pt}]
+\node at (1.6,1.2) {Acyclic dependency};
+\foreach \i in {0,...,3} {\node[bit] (a\i) at (\i,0.35) {$x_{\i}$};}
+\foreach \i/\j in {0/1,1/2,2/3} {\draw[->] (a\i)--(a\j);}
+\node[align=center] at (1.5,-0.5) {Repeated command words settle\\within a depth bound.};
+\node at (6.5,1.2) {Feedback component};
+\foreach \i/\a in {0/90,1/0,2/-90,3/180} {\node[bit] (b\i) at ({6.5+0.75*cos(\a)},{0.1+0.75*sin(\a)}) {$y_{\i}$};}
+\foreach \i/\j in {0/1,1/2,2/3,3/0} {\draw[->] (b\i)--(b\j);}
+\end{tikzpicture}

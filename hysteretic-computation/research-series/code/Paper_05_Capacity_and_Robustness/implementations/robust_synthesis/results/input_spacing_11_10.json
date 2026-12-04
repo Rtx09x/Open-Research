@@ -1,0 +1,38 @@
+{
+  "problem": {
+    "table": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        "11/10",
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "bias_error": "1/10"
+  },
+  "result": {
+    "status": "unsat",
+    "model": null,
+    "reason": null,
+    "n": 1,
+    "build_seconds": 0.00040622399956191657,
+    "total_seconds": 0.026127416999770503,
+    "formula_bytes": 12502
+  }
+}

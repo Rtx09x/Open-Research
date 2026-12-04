@@ -1,0 +1,9 @@
+{
+  "compiler": "reciprocal unary, constructive all-size working theorem",
+  "exhaustive_through_m": 5,
+  "cases": 3438,
+  "pulses": 16919,
+  "events": 87766,
+  "seconds": 7.479568293000739,
+  "arithmetic": "exact integers after rational scaling"
+}

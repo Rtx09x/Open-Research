@@ -1,0 +1,9 @@
+{
+  "devices": 216,
+  "nonempty_invariant_tasks": 200,
+  "logical_states": 858,
+  "workspace_targets": 19,
+  "nontrivial_tasks": 6,
+  "valid_pulses": 1870,
+  "status": "PASS"
+}
