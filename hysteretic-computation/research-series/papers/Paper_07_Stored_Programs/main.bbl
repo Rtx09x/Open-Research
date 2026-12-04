@@ -1,0 +1,53 @@
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Mei et~al.(2021)Mei, Meng, Zhao, and Chen]{mei2021}
+Tie Mei, Zhiqiang Meng, Kejie Zhao, and Chang~Qing Chen.
+\newblock A mechanical metamaterial with reprogrammable logical functions.
+\newblock \emph{Nature Communications}, 12:\penalty0 7234, 2021.
+\newblock \doi{10.1038/s41467-021-27608-7}.
+
+\bibitem[Mei and Chen(2023)]{mei2023}
+Tie Mei and Chang~Qing Chen.
+\newblock In-memory mechanical computing.
+\newblock \emph{Nature Communications}, 14:\penalty0 5204, 2023.
+\newblock \doi{10.1038/s41467-023-40989-1}.
+
+\bibitem[Chen et~al.(2025)Chen, Tan, and Yan]{chen2025}
+Yinghua Chen, Ting Tan, and Zhimiao Yan.
+\newblock General-purpose mechanical computing enabled by origami circuit
+  reconfiguration with robotic addressing and activation.
+\newblock \emph{Nature Communications}, 16:\penalty0 10483, 2025.
+\newblock \doi{10.1038/s41467-025-65464-x}.
+
+\bibitem[Yin et~al.(2026)Yin, Mei, and Chen]{yin2026}
+Siyu Yin, Tie Mei, and Chang~Qing Chen.
+\newblock Mechanical metamaterials with reprogrammable sequential deformation
+  for analog-to-digital encoding and computing.
+\newblock \emph{Advanced Materials}, 38\penalty0 (55):\penalty0 e74376, 2026.
+\newblock \doi{10.1002/adma.74376}.
+
+\bibitem[Tiwari(2026{\natexlab{a}})]{paper4}
+Rudra Tiwari.
+\newblock Universal reciprocal hysteretic computation.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{a}}.
+
+\bibitem[Tiwari(2026{\natexlab{b}})]{paper5}
+Rudra Tiwari.
+\newblock Information capacity, precision and robustness in hysteretic
+  computing networks.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{b}}.
+
+\bibitem[Tiwari(2026{\natexlab{c}})]{paper8}
+Rudra Tiwari.
+\newblock A general compiler for interactive and composable hysteretic systems.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{c}}.
+
+\end{thebibliography}

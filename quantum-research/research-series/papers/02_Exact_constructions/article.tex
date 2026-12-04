@@ -1,0 +1,253 @@
+\section{Introduction}\label{introduction}
+
+Wide spacing ensures that a low-weight error cannot connect occupied excitation levels. This principle underlies the GNU and reflected constructions \cite{gnu,aab}. Reducing that spacing saves particles, but introduces cross terms. On an alternating grid the surviving cross terms lie along a path: one may prescribe edge phases and then integrate them to obtain the codeword phases. The difficulty is to make the same phases cancel all moments simultaneously.
+
+\begin{figure}[ht]\centering\begin{tikzpicture}[x=.9cm,y=.63cm]
+\foreach \i in {0,...,7}{\pgfmathtruncatemacro{\y}{mod(\i,2)}\draw[gray!35] (\i,-.32)--(\i,1.34);\fill (\i,\y) circle(2.3pt);}
+\draw[blue!55!black,thick] (0,0)--(1,1)--(2,0)--(3,1)--(4,0)--(5,1)--(6,0)--(7,1);
+\node[left] at(-.15,0){$0_L$};\node[left] at(-.15,1){$1_L$};\node[below] at(0,-.32){$0$};\node[below] at(1,-.32){$g$};\node[below] at(7,-.32){$7g$};\end{tikzpicture}
+\caption{An eight-row alternating grid. At positive shifts below $2g$ only adjacent rows can contribute. Edge phase differences on this path lift to vertex phases without a cycle constraint.}\end{figure}
+\section{A uniform symmetric quantum code from weighted phase interpolation}\label{a-uniform-symmetric-quantum-code-from-weighted-phase-interpolation}
+
+For every integer \(t\ge 10\), subject to the strict contour inequalities and finite phase certificates specified below, a two-dimensional subspace of \(\operatorname{Sym}^n(\mathbb C^2)\) has distance exactly \(2t+1\) and corrects arbitrary errors on any \(t\) qubits at length \[
+   n=(2t+1)(2t-\lfloor t/18\rfloor).
+\] Consequently \(\limsup_{t\to\infty}n_{\min}(t)/t^2\le 35/9\). A separate binomial comparison improves the asymptotic bound to \(\sqrt{15}\). At \(t=4800\) the explicit length here is \(89\,615\,734\). Global optimality remains open. The construction used \(\lfloor t/80\rfloor\) for \(t\ge4800\). The improvements here come from weighted cardinal interpolation on the two phase grids, a contour bound for these polynomials, and certified phase constructions at finite lengths.
+
+For a small-radius view of the onset, at \(t=9\) the odd grid has a term with 51.1047\% of the sum of magnitudes, so no phases can make that sum zero. At \(t=10\) the largest shares are 48.6702\% on the even grid and 40.5695\% on the odd grid. Since \(d=0\) here, closing the two ordinary polygons is necessary and sufficient. At larger slack, the higher polynomial moments in the proof below must close simultaneously.
+
+\subsection{Reduction to scalar phase moments}\label{reduction-to-scalar-phase-moments}
+
+Put \(m=2t+1,\ d=\lfloor t/18\rfloor,\ g=2t-d,\ n=gm\). Logical state \(e=0,1\) uses the normalized Dicke vectors of weights \(gi\), for \(0\le i\le m\) with \(i\equiv e\bmod 2\). Give them amplitudes \(\sqrt{\binom mi/2^{m-1}}\zeta_i\) with unit complex \(\zeta_i\). Put \(x_i=(i-t)/t\). It suffices to find, independently on each parity, unit complex numbers \(\eta_i=\zeta_i\overline{\zeta_{i+1}}\) for \(0\le i\le2t\) such that \[
+       \sum_{i\equiv e(2)} a_i\eta_i P(x_i)=0
+       \qquad(\deg P\le d).
+\] Indeed, in the partition into \(k=2t\) and \(n-k\) qubits, the diagonal difference of the reduced states vanishes by taking the \(m\)-th alternating binomial difference of polynomials of degree \(k<m\). Distinct weights in the same logical state are separated by \(2g>k\). The remaining cross terms only join adjacent weights \(w=gi,w+g\). Up to a nonzero row constant, their coefficient is \[
+ A_i (w)_{\underline a}(n-w-g)_{\underline{d-a}},\quad 0\le a\le d,\quad
+ A_i^2=\frac{\binom mi\binom m{i+1}}{2^{2m-2}}
+                 (n-gi)_{\underline g}(gi+g)_{\underline g}.
+\] This follows by inserting the Dicke Schmidt coefficients \(\sqrt{\binom ka\binom{n-k}{w-a}/\binom nw}\). Here \(a_i=A_i/A_t\). The two parities cover both orientations. The phase equations force equal reduced states and vanishing cross terms on every \(2t\)-subset by permutation invariance. This implies the Knill--Laflamme conditions. Every choice of edge phases lifts to vertex phases recursively along the path.
+
+The distance has a matching upper bound for every solution of the phase equations. Measure \(Z^{\otimes m}\) on any \(m=2t+1\) physical qubits. In a weight-\(w\) Dicke state its expectation is \(q_m(w)=\sum_{j=0}^m(-2)^j\binom mj(w)_{\underline j}/(n)_{\underline j}\), by expanding the product of the \(m\) single-site observables \(1-2|1\rangle\langle1|\). This operator is diagonal. The expectation difference between the even and odd logical words is the alternating binomial difference of \(q_m(gi)\) divided by \(2^{m-1}\). Its leading coefficient gives the exact difference \[
+       \frac{2g^m}{\binom nm}>0 .
+\] Thus some observable on \(2t+1\) sites distinguishes the codewords.
+
+The factorials give \(a_i=a(i-t)\) with the analytic continuation below. In the analytic estimates assume \(t\ge1400\). \[
+ a(z)=\prod_{\nu=1}^{\infty}\left(1-\frac{z^2}{(t+\nu)^2}\right)
+      \prod_{v=1}^{g-1}\left(1-\frac{z^2}{(t+v/g)^2}\right)^{1/2}.
+\] The first product equals \(\binom{2t}{i}/\binom{2t}{t}\) at \(z=i-t\), by telescoping. Take the square roots positive at zero and continue into the rectangle below, where all factors have positive real part. Write \(S=\sum_b\lambda_b/b^2\) for these denominators and powers (\(1\) or \(1/2\)). Integral comparison gives \[
+ \frac{1.9}{t}\le\frac1{t+1}+\frac{g-1}{2(t+1)^2}\le S\le\frac{2}{t}.
+\] For \(|x|\le1\), \(a(tx)\le e^{-1.9t x^2}\). For \(|x|<1\), \(a(tx)^{-1}\le\exp(2t x^2/(1-x^2))\). These follow from the logarithm bounds for \(1-u\).
+
+\subsection{Two grids and the initial residual}\label{two-grids-and-the-initial-residual}
+
+For a fixed parity take \(\eta_i^0=\exp(3\pi\mathrm{i}(i-e)/8)\). Choose an integer \(s\) so that \(|e+8s+4d+2-t|\le4\). The \(2d+2\) anchors \(i_k=e+8s+4k,\ 0\le k\le 2d+1\), have phases \((-1)^s(-\mathrm{i})^k\). Even and odd \(k\) give two grids of \(d+1\) nodes. Their centers in unscaled \(i-t\) coordinates are within six of zero. On either grid, write its normalized nodes as \(x_j=[8(j-d/2)+c]/t,\ |c|\le6\), and let \(L_j\) be its real cardinal polynomial, \(L_j(x_k)=\delta_{jk}\). Put \(b_j=2^{-d}\binom dj\).
+
+The mean \(\mu\) of the \(d\) nodes other than \(x_j\) satisfies \(|\mu|\le10/t\), because deleting a node shifts the mean by at most \(4/t\). The variance of these remaining nodes about their mean is at most \(V=(16/3)(d+1)(d+2)/t^2\). Indeed the sum of their squared deviations from the full grid's center is bounded by the full grid sum and their own mean minimizes that sum. For \(z=x+\mathrm{i}y\), apply the geometric-mean bound to the \(d\) squared distances in the numerator. The absolute denominator is \((8/t)^d j!(d-j)!\), so \(d!\ge (d/\mathrm e)^d\) gives \[
+ \frac{|L_j(z)|}{b_j}\le
+    \left[\frac{\mathrm e t}{4d}\sqrt{(x-\mu)^2+y^2+V}\right]^d. \tag{1}
+\]
+
+Use a contour in the original lattice coordinate \(w\) with horizontal sides at \(|\Im w|=0.29t\). Its vertical sides bisect successive parity nodes one unit before the first and after the last lattice points in \([0.6t,1.4t]\). Write \(z=(w-t)/t=x+\mathrm{i}y\). Throughout the rectangle \(|x|\le0.401\), and on vertical sides \(|x|\ge0.399\). For each product denominator put \(u=tx/b,v=ty/b\). The identity \[
+ |1-(u+\mathrm{i}v)^2|^2=(1+v^2)^2-2u^2(1-v^2)+u^4
+\] and \(\log(1-z)\le-z\) yield \(\log|1-(u+\mathrm{i}v)^2|\le v^2-u^2(1-v^2-u^2/2)/(1+v^2)^2\). Summing, and using \(1.9(1-0.29^2-0.401^2/2)/(1+0.29^2)^2>4/3\), proves \[
+ \log |a(tz)|\le 2t y^2-(4/3)t x^2. \tag{2}
+\]
+
+The meromorphic kernel \[
+ K_e(w)=\frac{\pi}{2}\frac{\exp(-\pi\mathrm{i}(w-e)/8)}{\sin(\pi(w-e)/2)}
+\] has residue \(\eta_i^0\) at \(i=e+2j\). Its modulus is at most \((3\pi/2)e^{-3\pi t|y|/8}\) on horizontals and \(\pi e^{-3\pi t|y|/8}\) on verticals, by the sinh and cosh bounds respectively. Integrate \(a(w-t)L_j(z)K_e(w)/b_j\).
+
+Define \(T=1400,\ U=1/18,\ D=U-1/T,\ E=\mathrm e/(4D),\ V_0=(16/3)(U+1/T)(U+2/T),\ C=0.29^2+V_0+2(10/T)^2\). We have \(D\le d/t\le U\) and \(V\le V_0\). On the horizontals, \((x-\mu)^2\le 2x^2+2(10/T)^2\) and \(\log(C+2x^2)\le\log C+2x^2/C\). The coefficient of \(x^2\) after (1)--(2) is at most \(-4/3+U/C<0\). The exponent per \(t\), apart from the prefactor on the kernel, is at most \[
+ 2(0.29)^2-3\pi(0.29)/8+U\log(E\sqrt C)<-0.097.
+\] On the verticals, \(2y^2-3\pi |y|/8\le0\). The exponent per \(t\) is at most \[
+ -(4/3)(0.399)^2+U\log\!\left(E\sqrt{(0.401+10/T)^2+0.29^2+V_0}\right)<-0.097.
+\] The omitted lattice nodes have \(|x|\ge0.399\) and \(|x|\le1\). Their exponent per \(t\) is at most \[
+ -1.9(0.399)^2+U\log\!\left(E\sqrt{(1+10/T)^2+V_0}\right)<-0.097.
+\] The three logarithms multiplied by \(U\) are positive. The total horizontal length is at most \(1.604t\), the vertical length \(1.16t\), and there are at most \(2t\) omitted nodes. Including \(1/(2\pi)\) in the integral, the sum of the prefactors is less than \(4t\). Thus on either grid, for each cardinal polynomial, \[
+ \frac{\left|\sum_{i\equiv e(2)}a_i\eta_i^0 L_j(x_i)\right|}{b_j}
+       \le 4t\,e^{-0.097t}. \tag{3}
+\]
+
+\subsection{A contraction on the signed sine amplitudes}\label{a-contraction-on-the-signed-sine-amplitudes}
+
+The point mass \(b_j\) of a fair binomial is at most \(\exp[-2(j-d/2)^2/d]\). This follows by bounding the corresponding tail through its exponential moment using \(\cosh v\le e^{v^2/2}\), and optimizing. Set \(A=4U+6/T\). For \(h=|j-d/2|\) this gives \[
+ \log(b_j/a_{i_j})\le \frac{2(8h+6)^2}{t(1-A^2)}-\frac{2h^2}{d}.
+\] The quadratic is convex since \(64d/t>1-A^2\). On \([0,d/2]\) its maximum is at an endpoint. At zero, the bound divided by \(t\) is at most \(72/[T^2(1-A^2)]\). At \(d/2\) it is at most \(2A^2/(1-A^2)-D/2\). Both are below \(0.081\). Hence \[
+        \max_j b_j/a_{i_j}\le e^{0.081t}. \tag{4}
+\]
+
+Evaluating cardinal polynomials on the opposite grid costs only a polynomial factor in the weighted norm. If \(x'_j\) is its \(j\)-th node, the grids differ by a half step, \(\delta=\pm1/2\). Then \[
+ |L_i(x'_j)|\, b_j/b_i
+  =\frac{\prod_{k=0}^d|j+\delta-k|}
+         {j!(d-j)!\,|j+\delta-i|}\le 2(d+1).
+\] For \(\delta=1/2\) the factors on the two sides of \(j\) have products bounded by \((j+1)!\) and \((d-j)!\). Reflection gives the other sign. Every weighted row sum is at most \(2(d+1)^2\).
+
+The anchors initially on the imaginary axis supply independent signed real increments \(y_j\). Anchors initially on the real axis supply signed imaginary increments. In each case \(y_j=\pm a_{i_j}\sin\theta_j\), where \(\theta_j\) is a small phase rotation. The perpendicular increment is \[
+       R_j(y_j)=\pm a_{i_j}\!\left(\sqrt{1-(y_j/a_{i_j})^2}-1\right).
+\] Use \(\|y\|=\max_j |y_j|/b_j\) over both grids. Write \(R\) for an upper bound on the initial weighted residual, \(D_a\) for an upper bound on \(\max_j b_j/a_{i_j}\), and \(\Lambda\) for the weighted row norm between opposite grids. Set \(\rho=2R\). Whenever \(2RD_a<1/2\), then \(|y_j|/a_{i_j}\le\rho D_a<1/2\) on the box, so \(|R'_j|\le2\rho D_a\). Test real moments in the cardinal basis of the real-increment grid and imaginary moments in the other grid's basis. Each equation becomes \(y_i+f_i^0+\sum_j L_i(x'_j)R_j(y_j)=0\), with \(j\) on the opposite grid. The two polynomial bases each span all real polynomials of degree at most \(d\).
+
+Move the final two terms to the right to obtain the fixed-point map. Its image of zero has norm at most \(\rho/2\). Its Lipschitz constant on the box is at most \(4\Lambda R D_a\). If this is less than \(1/2\), the map preserves the closed box and is a contraction. The case of exactly zero initial residual requires no correction. For all \(t\ge1400\), equations (3)--(4) and the row-sum bound give \[
+ 2RD_a\le8t e^{-0.016t}<1/2,\qquad
+ 4\Lambda R D_a\le32t(Ut+1)^2e^{-0.016t}<1/2.
+\] Check both bounds at \(T\); their logarithmic derivatives are negative thereafter. The fixed point gives genuine unit phases solving the moments. Apply this on both parity classes and integrate all edge phases along the support path.
+
+\subsection{The finite interval and the onset}\label{the-finite-interval-and-the-onset}
+
+For each \(203\le t\le1399\), the finite checker tests the same two inequalities with outward-rounded Arb arithmetic. Their strict satisfaction is sufficient. It evaluates \(D_a\) from the physical factorials and \(\Lambda\) by summing the half-step matrix entries. For \(R\), it first tries (1)--(2) using the actual \(t,d\), \(X=0.4+1/t\) on horizontal sides, \(X_{\min}=0.4-1/t\) on vertical sides, and \(tS\ge t/(t+1)+(g-1)t/[2(t+1)^2]\). If these bounds are too loose, it directly sums every weighted cardinal moment, using the exact eight-periodic real and imaginary coefficients and outward-rounded physical weights. The strict comparisons are made on intervals; the decimals are displays. The finite interval is covered by the executable checks with the option requiring every integer to pass. A strict interval certificate, not a floating-point estimate, is required.
+
+For every \(10\le t\le202\), the independent finite phase checker builds the integer edge weights from the physical falling factorials. Each parity must satisfy a polygon condition or a positive-semidefinite unit-diagonal construction. In the latter, the projection \(Q\) onto the complement of the weighted degree-\(d\) polynomials provides the candidate \(Q\operatorname{diag}(\lambda)Q\). The checker certifies either a strict diagonal-leverage bound guaranteeing positive \(\lambda\), or strictly positive entries of the solution to \((Q\circ Q)\lambda=\mathbf1\). Reflection identifies equal entries in this system. The barycentric and univariate-factorization argument in the binomial comparison, section 1 turns this matrix into scalar phases. In the polygon cases the unit directions are obtained by closing a polygon with the prescribed side lengths; symmetric pairs remove the odd moment when \(d=1\). The supplied finite phase programs evaluate both parities at every integer in the range.
+
+At \(t=1,\ldots,9\), \(d=0\), and the longest central-parity side exceeds the sum of the others in the ordinary phase polygon. This makes moment cancellation impossible on the specified alternating support and weights at those nine radii. Other code families remain available. Thus 10 is the first radius of the stated construction, with its polygon certificate supplied explicitly.
+
+\section{A shorter asymptotic construction by changing the row populations}\label{a-shorter-asymptotic-construction-by-changing-the-row-populations}
+
+The strict contour inequalities and finite-onset estimates below imply that, for every integer \(t\ge70{,}000{,}000\), an exact permutation-symmetric logical qubit corrects \(t\) arbitrary errors on at most \(3.64684t^2\) physical qubits. This improves the previous coefficient \(3.647\). A small positive fraction of extra occupied rows permits a population polynomial whose complex zeros reduce the interpolation data near the imaginary crossing of the contour.
+
+\subsection{Parameters and physical equations}\label{parameters-and-physical-equations}
+
+All decimal parameters below are exact rationals. Put
+
+\[
+ \beta=0.00015,\qquad
+ a=\frac{3.64684}{2}(1-\beta)^2,\qquad h=0.32204,
+\] \[
+ \begin{split}
+ (r_1,r_2,r_3)&=(0.0004484,0.0005893,0.0002736),\\
+ (\ell_1,\ell_2,\ell_3)&=(0.0018854,0.0040257,0.0006642),\\
+ c&=4-2a-4\beta+2\sum_j r_j+0.000001,\qquad
+ z_j=(c-\ell_j)^2 .
+ \end{split}
+\]
+
+For a given \(t\), set \(R=\lfloor\beta t/(1-\beta)\rfloor\), \(M=t+R\), and take the largest odd integer \(g\le a(M-\tfrac12)\). The occupied Dicke rows are \(gi\), \(0\le i\le2M+1\), and physical length is \(n=(2M+1)g\). Put logical word \(e\) on the rows of index \(i\equiv e\pmod2\), with probabilities proportional to
+
+\[
+ p_i=\binom{2M+1}{i}\left[
+      \left(\frac{i-M-\tfrac12}{M}\right)^2+h^2
+      \right]^R .
+\]
+
+The alternating binomial finite difference gives equal normalized moments through degree \(2t\): the population factor has degree \(2R\), and \(2t+2R=2M\). Degree \(2t+1\) is the first failed diagonal moment, since the degree-\((2M+1)\) alternating difference then has nonzero leading term. The length satisfies
+
+\[
+ n\le a(2M+1)(M-\tfrac12)<2aM^2\le 3.64684t^2 .
+\]
+
+At the stated onset the inequalities \(t<g\le2t\) hold. Only adjacent rows contribute to the detectable off-diagonal equations. On their starting parity \(e\), the phases must annihilate degree \(d=2t-g\) on \(L_e=M+1-e\) adjacent edges. In the centered coordinate \(w=(i-M)/M\), division by squared barycentric weights gives the even data \(\widetilde F_{M,e}(w^2)\), up to a common positive constant, where
+
+\[
+ \begin{split}
+ \widetilde F_{M,e}(y)&=F_{M,e}(y)
+      \left[(y+h^2+\delta^2)^2-4\delta^2 y\right]^R,
+      \qquad \delta=\frac1{2M},\\
+ F_{M,e}(y)&=\prod_{j\ge0}
+     \left(1-\frac{y}{[1+(1+e+2j)/M]^2}\right)^2
+     \prod_{v=1}^{g-1}
+     \left(1-\frac{y}{[1+v/(gM)]^2}\right).
+ \end{split}
+ \tag{1}
+\]
+
+In fact the two new edge population factors have product \([((w-\delta)^2+h^2)((w+\delta)^2+h^2)]^R\). The available degree in \(y=w^2\) is \(s_e=L_e-d-2=g-M-e-1+2R\). As on the minimal grid, a real polynomial \(Q_e(y)\) of degree at most \(s_e\), nonnegative for \(y\ge0\) and agreeing with (1) on the squared physical nodes, suffices. Factor \(Q_e(w^2)\) as a complex polynomial times its conjugate on the real line. The resulting modulus and the signed barycentric weights give the phase moments. Both edge parities lift together to physical phases because the occupied adjacent edges form a path.
+
+\subsection{The interpolation polynomial}\label{the-interpolation-polynomial}
+
+For each parity choose a monic nodal polynomial \(\Omega_e(y)\). Give the distinct physical squared nodes multiplicity one for \(|w|\le c\) and two for \(|w|>c\), and multiply by
+
+\[
+ \prod_{j=1}^3 (y-z_j)^{2\lfloor r_j M/2\rfloor}.
+\]
+
+If a root coincides with a physical node, add the multiplicities. The degree divided by \(M\) tends to \(1-c/2+\sum_j r_j\), which is \(0.0000005\) below the available slope \(a-1+2\beta\). Thus \(\deg\Omega_e\le s_e\) eventually on both parities. The desired polynomial is
+
+\[
+ Q_e(y)=H_e(y)+\exp(1.023926M)\Omega_e(y),
+\]
+
+where \(H_e\) is the Hermite interpolant to the entire function \(\widetilde F_{M,e}\) at all roots of \(\Omega_e\), matching the derivatives through their multiplicities. Its degree is strictly below \(\deg\Omega_e\).
+
+\subsection{Potential separation and finite-grid convergence}\label{potential-separation-and-finite-grid-convergence}
+
+The polynomial-to-data log ratio per \(M\), in the upper half of the \(w\) plane, is compared with
+
+\[
+ \begin{split}
+ D(w)={}&2J_1(w)-\tfrac12J_c(w)-2+c+\tfrac{\pi}{2}\operatorname{Im}w
+           -a\log|1-w^2|\\
+       &+\sum_j r_j\log|w^2-z_j|-2\beta\log|w^2+h^2|,\\
+ J_l(w)={}&\operatorname{Re}\big[(l+w)\log(l+w)+(l-w)\log(l-w)\big].
+ \end{split}
+ \tag{2}
+\]
+
+Use principal logarithms with their limits from \(\operatorname{Im}w>0\). The two contour paths in the \(w\) plane go from \(-L\) up to \(-L+ih\), across to \(L+ih\), and down to \(L\), with \(L=1.01\) and \(L=1.03\). Squaring each path gives a closed contour. Interval arithmetic certifies \(D<-1.023932\) throughout the real core \(0\le w\le c\), and \(D>-1.023920\) along both contours. The core check replaces each dummy-root term by \(r_j\log\max(10^{-8},|w^2-z_j|)\). The contour check replaces its last term by \(-2\beta\log\max(0.001,|w^2+h^2|)\), which also gives a finite lower bound at \(w=ih\).
+
+Here are the one-sided convergence details for transferring the strict margins to the finite interpolation problem. For the physical nodal factors and \(F_{M,e}\), simple and double node counts are uniform Riemann sums away from their singularities, with \(g/M\to a\). On the core, the physical nodal term only needs an upper bound. Clip the log singularities at a fixed scale, take the uniform Riemann limit and then let the clipping scale tend to zero. The integral clipping excess is uniformly small since each nodal log splits into \(\log|u-w|\) and \(\log|u+w|\). The physical data product converges uniformly in log on the core. On the contour each nodal factor is bounded away from zero, while \(F_{M,e}\) needs only its upper bound. Clip the logarithms of its infinite factors on any fixed bounded domain of \(u\) and bound the remaining tail uniformly by \(O(1/u)\) after integration. The same uniform small clipping excess applies since \(|u\pm w|\ge |u\pm\operatorname{Re}w|\). The finite factors' denominators approach 1 uniformly and the contours stay separated from \(w=\pm1\). These are the Riemann estimates underlying the unmodified potential in (2).
+
+For the three dummy-root terms on the core, replacing the exact logs by the stated clipped logs works even at coincidences and gives uniform convergence with the floored multiplicities. On the contours their exact logs converge uniformly. For the population factor, \((w\pm\delta)^2+h^2\to w^2+h^2\) uniformly on the compact paths. The clipped logarithm of the absolute value is continuous there, and the finite product log is bounded above by the clipped limit plus \(o(1)\). On the real core the absolute value stays bounded away from zero and no clipping is needed. These observations give, uniformly on the indicated sets,
+
+\[
+ \begin{split}
+  M^{-1}\log|\Omega_e(w^2)/\widetilde F_{M,e}(w^2)|
+        &\le -1.023932+o(1)\quad(0\le w\le c),\\
+  M^{-1}\log|\widetilde F_{M,e}(w^2)/\Omega_e(w^2)|
+        &\le 1.023920+o(1)\quad(w\text{ on either path}).
+ \end{split}
+ \tag{3}
+\]
+
+\subsection{Nonnegativity on the half-line}\label{nonnegativity-on-the-half-line}
+
+The contour remainder formula gives \((\widetilde F-H)/\Omega\) inside the contour and \(-H/\Omega\) outside, in both cases as the same Cauchy integral of \(\widetilde F/(\Omega(\zeta)(\zeta-y))\), with the parity subscript omitted. Use the larger contour for \(0\le y\le1.02^2\) and the smaller contour for \(y\ge1.02^2\). Each range stays a fixed positive distance from the specified contour, so (3) bounds the two ratios by \(\exp(1.023923M)\) uniformly for large \(M\). The corrected polynomial is positive on the core by the first bound in (3). For \(y\ge1.02^2\) it is positive since \(\Omega(y)>0\) and the correction dominates the exterior integral.
+
+On \(c^2\le y\le1.02^2\) every simple root of \(\Omega\) is at or below \(c^2\), so \(\Omega(y)\ge0\). One has
+
+\[
+ Q(y)\ge \widetilde F(y)+
+ \big[\exp(1.023926M)-\exp(1.023923M)\big]\Omega(y).
+\]
+
+The population factor in (1) is positive for every real \(y\) because its base is \((y+h^2-\delta^2)^2+4h^2\delta^2\). The infinite factors in (1) are squared. As \(g\) is odd, a negative value can occur only for \((1+1/(gM))^2<y<(1+1/M)^2\). In that interval the finite factors each have absolute value at most \(3/M\) eventually, and the infinite-product factors are at most one. The population term changes the resulting estimate by only \(\exp(O(M))\), so \(|\widetilde F(y)|\le (3/M)^{g-1}\exp(O(M))\). The nodal polynomial on this interval is bounded below by \(\exp[-O(M)]M^{-O(1)}\). In detail, a physical root at 1 contributes at least \((2/(gM))^2\); other physical factors are at least \(1-j/M\) for the corresponding \(w=j/M\). Their product is at least \((M!/M^M)^2\), since each physical multiplicity is at most two. The dummy-root factors cost at most another fixed exponential rate because each has distance at least \(1-c^2\). Thus the correction dominates throughout the negative interval as well. This proves \(Q\ge0\) on the full half-line for both parities, completing the exact code construction.
+
+\subsection{Explicit onset}\label{explicit-onset}
+
+The finite estimates for the earlier Hermite contour apply to the unchanged nodal and physical factors in (1). In this construction \(0<aM-(g-1)<4\), \(c<0.36\), and the contour satisfies \(|w|^2<6/5\), \(2|w|^2/h<8\), and \(|1-w^2|>1/50\). Thus the unmodified finite-grid error is at most \(15\log(2M)+6\) in the upper bound on the core log ratio and \(116+4\log(5M)\) in the upper bound on the contour log ratio. The dummy factors add \(6|\log(10^{-8})|\) to the core error and 18 to the contour error. For the latter bound, each \(|w^2-z_j|\) lies between \(\exp(-3)\) and \(\exp(3)\) on the contours.
+
+The population factor contributes at most one more unit to the core error and 15 more units to the contour error. The derivative of \(\log(x^2+h^2)\) on the real line has modulus at most \(1/h\), and \(w^2+h^2<1\) on the core. Therefore
+
+\[
+ R\sum_{\pm}\log((w\pm\delta)^2+h^2)
+ \ge 2\beta M\log(w^2+h^2)-\beta/h .
+\]
+
+For the contour, put \(X=\max(0.001,|w^2+h^2|)\). The discrepancy between \((w\pm\delta)^2+h^2\) and \(w^2+h^2\) is at most \(1.2/M\). Since \(0\le\beta M-R<1\), \(X\ge0.001\), and \(|\log X|<7\),
+
+\[
+ R\sum_{\pm}\log|(w\pm\delta)^2+h^2|
+ \le 2\beta M\log X+14+\frac{2\beta(1.2)}{0.001}
+ <2\beta M\log X+15 .
+\]
+
+This bound applies uniformly when the limiting population factor vanishes.
+
+The smaller contour stays over \(1/50\) away from the exterior range \(y\ge1.02^2\), and the larger contour stays over \(1/50\) away from the interior range \(0\le y\le1.02^2\). Each contour in \(y\) has length below six, so its Cauchy factor is below 60. Put \(\lambda=\exp(1.023926M)\). The following strict bounds suffice to make the contour remainder coefficient smaller than \(\lambda/2\) and to ensure \(2\lambda|\Omega/\widetilde F|<1\) on the core:
+
+\[
+ \begin{aligned}
+ 0.000006M&>15\log(2M)+6+6|\log(10^{-8})|+1+\log2,\\
+ 0.000006M&>116+4\log(5M)+18+15+\log120.
+ \end{aligned}
+\]
+
+The calculation checks both at \(M=70{,}000{,}000\) and verifies that their differences increase thereafter. For the degree, the number of distinct physical squared nodes at parity \(e\) is at most \((M+2-e)/2\) and at least \((cM-1)/2\) are simple. Thus the degree of \(\Omega_e\) is at most \((1-c/2+\sum_jr_j)M+5/2-e\). The bound \(R>\beta M-1\) and the finite gap rounding give \(s_e>(a-1+2\beta)M-6-e\). The slope difference \(0.0000005\) clears the total constant \(8.5\) at the same onset.
+
+Finally, on the negative interval each real population factor before raising to the power \(R\) is below two, and \(4^R\le e^M\). There \(g-1\ge M\) and \(\log(3/M)<-5\), so \(|\widetilde F|<e^{-4M}\). The factor \((1-c^2)^{M\sum_j r_j}\) for the dummy roots exceeds \(e^{-M}\), and \(M>4\log M\). Consequently \(\Omega\ge M^{-4}e^{-3M}>e^{-4M}\) there. Since \(\lambda/2>1\), the correction dominates. All premises hold throughout \(M\ge70{,}000{,}000\), as checked by the same calculation. Since \(M\ge t\), the stated bound covers every integer \(t\) from that onset. At each smaller radius use the ordinary binomial grid with spacing \(2t+1\).
+
+\section{Finite length and the meaning of the leading coefficient}\label{finite-length-and-the-meaning-of-the-leading-coefficient}
+
+The coefficient \(3.64684\) has a stated finite onset; applying it at smaller \(t\) is unjustified. For example, at \(t=1000\) a separate finite Hermite calculation with \(g=1829\) and \(m=2001\), subject to its strict contour inequalities, yields distance 2001 on \(3{,}659{,}829\) qubits. The Hermite nodes have degrees 828 and 827 in the respective parity problems. The supplementary finite contour calculation uses the physical factorial product rather than its limiting log potential.
+
+At \(t=20\) a smaller certificate provides a control on a different length scale. Set \(g=39\), \(m=41\) and \(n=1599\). For starting index \(i\) let \(x_i=i-20\) and \(w_i=\binom{41}i\binom{41}{i+1}\binom{39(41-i)}{39}\binom{39(i+1)}{39}\). Each parity needs both its constant and first moments to vanish. On even starts, reflected phases collapse the first moment and the remaining polygon closes. For odd starts let \(s_j=\sum_iw_i x_i^j\). Project off the columns \(\sqrt{w_i}\) and \(x_i\sqrt{w_i}\): \(P_{ij}=\delta_{ij}-\sqrt{w_iw_j}(1/s_0+x_ix_j/s_2)\). The entrywise square is rational. The exact checker solves \((P\circ P)u=\mathbf1\) with \(u>0\) by reflection and reduction to the two unknowns \(\sum w_i u_i\) and \(\sum w_ix_i^2u_i\). Then \(P\operatorname{diag}(u)P\) has diagonal one and lies in the required moment kernel. A real Gram factorization and Lagrange interpolation give real polynomials whose sum of squares has the prescribed edge data after division by the squared barycentric weights. Since a real nonnegative univariate polynomial is an absolute square of a single complex polynomial of half the degree, this yields unit scalar phases rather than merely vector-valued phases. The first failed diagonal moment has degree 41, giving the asserted exact distance.
+
+\section{Discussion}\label{discussion}
+
+A finite construction and an asymptotic coefficient are distinct guarantees. The strongest asymptotic onset cannot be extrapolated down to moderate radii.

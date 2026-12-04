@@ -1,0 +1,1229 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational coefficient algebra; no solver or finite-parameter sampling",
+  "general_unary": {
+    "basis": [
+      "d>0",
+      "Delta-2d>=0",
+      "H-Delta-8d>=0"
+    ],
+    "margin": "at least d",
+    "guard_count": 103,
+    "rows": [
+      {
+        "guard": "start:0",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "start:1",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "start:2",
+        "coefficients": [
+          "63",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "start:3",
+        "coefficients": [
+          "63",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "start:4",
+        "coefficients": [
+          "3",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "3",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "7",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "60",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "60",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "55",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "69",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "5",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "16",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "5",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "2",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "11",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "30",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "44",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "62",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "1",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "1",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "15",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "13",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "107",
+          "5",
+          "4"
+        ]
+      },
+      {
+        "guard": "endpoint:0",
+        "coefficients": [
+          "2",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:1",
+        "coefficients": [
+          "16",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:2",
+        "coefficients": [
+          "14",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:3",
+        "coefficients": [
+          "3",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:4",
+        "coefficients": [
+          "108",
+          "5",
+          "5"
+        ]
+      },
+      {
+        "guard": "start:0",
+        "coefficients": [
+          "2",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:1",
+        "coefficients": [
+          "16",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:2",
+        "coefficients": [
+          "14",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:3",
+        "coefficients": [
+          "3",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:4",
+        "coefficients": [
+          "108",
+          "5",
+          "5"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "2",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "8",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "14",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "12",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "106",
+          "4",
+          "4"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "42",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "31",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "63",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "38",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "27",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "59",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "16",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "68",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "57",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "66",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "55",
+          "2",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "61",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "61",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "11",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:3",
+        "coefficients": [
+          "11",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:4",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:0",
+        "coefficients": [
+          "63",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "endpoint:1",
+        "coefficients": [
+          "63",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "guard": "endpoint:2",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:3",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:4",
+        "coefficients": [
+          "4",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "outside data throughout",
+        "coefficients": [
+          "53",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "guard": "other nonfixed tag while selected tag on",
+        "coefficients": [
+          "112",
+          "5",
+          "4"
+        ]
+      },
+      {
+        "guard": "other fixed tag while selected tag on",
+        "coefficients": [
+          "211",
+          "9",
+          "8"
+        ]
+      },
+      {
+        "guard": "initial tag choice separation",
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "next tag after helper erasure",
+        "coefficients": [
+          "1",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed start:0",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed start:1",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed start:2",
+        "coefficients": [
+          "3",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed chronology",
+        "coefficients": [
+          "3",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed interior event",
+        "coefficients": [
+          "7",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "guard": "fixed landing:0",
+        "coefficients": [
+          "131",
+          "6",
+          "5"
+        ]
+      },
+      {
+        "guard": "fixed landing:1",
+        "coefficients": [
+          "131",
+          "6",
+          "5"
+        ]
+      },
+      {
+        "guard": "fixed landing:2",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:0",
+        "coefficients": [
+          "138",
+          "6",
+          "6"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:1",
+        "coefficients": [
+          "138",
+          "6",
+          "6"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:2",
+        "coefficients": [
+          "9",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "fixed start:0",
+        "coefficients": [
+          "138",
+          "6",
+          "6"
+        ]
+      },
+      {
+        "guard": "fixed start:1",
+        "coefficients": [
+          "138",
+          "6",
+          "6"
+        ]
+      },
+      {
+        "guard": "fixed start:2",
+        "coefficients": [
+          "9",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "fixed chronology",
+        "coefficients": [
+          "9",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "guard": "fixed interior event",
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed unique winner",
+        "coefficients": [
+          "129",
+          "5",
+          "5"
+        ]
+      },
+      {
+        "guard": "fixed unique winner",
+        "coefficients": [
+          "129",
+          "5",
+          "5"
+        ]
+      },
+      {
+        "guard": "fixed landing:0",
+        "coefficients": [
+          "10",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed landing:1",
+        "coefficients": [
+          "10",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed landing:2",
+        "coefficients": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:0",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:1",
+        "coefficients": [
+          "9",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "fixed endpoint:2",
+        "coefficients": [
+          "3",
+          "1",
+          "0"
+        ]
+      }
+    ]
+  },
+  "acyclic": {
+    "basis": [
+      "H>0",
+      "-a_source-H>=0",
+      "Delta-H>=0",
+      "P+a_target-Delta-4H>=0"
+    ],
+    "margin": "at least H/8",
+    "guard_count": 42,
+    "rows": [
+      {
+        "guard": "start:0",
+        "coefficients": [
+          "1",
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "start:1",
+        "coefficients": [
+          "6",
+          "0",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:2",
+        "coefficients": [
+          "1/4",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "1/4",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "3/4",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "23/4",
+          "0",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "59/8",
+          "1",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "1",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "1/4",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "1/4",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "1",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "27/4",
+          "0",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:0",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:1",
+        "coefficients": [
+          "5/4",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:2",
+        "coefficients": [
+          "7",
+          "0",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "guard": "start:0",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "start:1",
+        "coefficients": [
+          "5/4",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "start:2",
+        "coefficients": [
+          "7",
+          "0",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "1/2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "3/4",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "13/2",
+          "0",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "1",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "67/8",
+          "1",
+          "4",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "3/8",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "chronology",
+        "coefficients": [
+          "3/8",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "interior event",
+        "coefficients": [
+          "1/8",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "unique winner",
+        "coefficients": [
+          "8",
+          "1",
+          "4",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:0",
+        "coefficients": [
+          "15/2",
+          "0",
+          "4",
+          "1"
+        ]
+      },
+      {
+        "guard": "landing:1",
+        "coefficients": [
+          "11/4",
+          "1",
+          "2",
+          "0"
+        ]
+      },
+      {
+        "guard": "landing:2",
+        "coefficients": [
+          "1",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:0",
+        "coefficients": [
+          "61/8",
+          "0",
+          "4",
+          "1"
+        ]
+      },
+      {
+        "guard": "endpoint:1",
+        "coefficients": [
+          "21/8",
+          "1",
+          "2",
+          "0"
+        ]
+      },
+      {
+        "guard": "endpoint:2",
+        "coefficients": [
+          "9/8",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "outside data off",
+        "coefficients": [
+          "5",
+          "0",
+          "2",
+          "0"
+        ]
+      },
+      {
+        "guard": "unselected tags with selected tag",
+        "coefficients": [
+          "3",
+          "0",
+          "2",
+          "0"
+        ]
+      },
+      {
+        "guard": "initial incoming tag off",
+        "coefficients": [
+          "1/8",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "initial unrelated tag off",
+        "coefficients": [
+          "15/4",
+          "0",
+          "1",
+          "0"
+        ]
+      },
+      {
+        "guard": "next outgoing tag after reset",
+        "coefficients": [
+          "1/8",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "guard": "occupied fixed point",
+        "coefficients": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

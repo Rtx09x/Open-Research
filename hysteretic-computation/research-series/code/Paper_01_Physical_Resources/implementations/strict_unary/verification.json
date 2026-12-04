@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exhaustive_maps_through_states": 5,
+  "devices": 3437,
+  "pulses": 17187,
+  "events": 30254,
+  "strict_events": true,
+  "max_half_pulse_flips": 2
+}

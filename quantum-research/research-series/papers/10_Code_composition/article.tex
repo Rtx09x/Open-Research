@@ -1,0 +1,70 @@
+\section{Introduction}\label{introduction}
+
+Multiplying inner and outer distances forgets which logical directions are cheapest. The symmetric mode embedding of Zhang and Chen \cite{zc} makes that information recoverable: disjoint alphabets identify the groups in a normalized occupation state without assigning them to labelled particles. We compute the image of the entire weight filtration and give a finite example where the direction-sensitive calculation improves on the ordinary product bound.
+
+\section{The physical operator filtration}\label{the-physical-operator-filtration}
+
+For each outer site let \(V_j:\mathbb C^{K_j}\to\mathrm{Sym}^{n_j}\mathbb C^{q_j}\) be an inner encoder. Write \(\mathcal F_j(k)\) for the complex linear span of its compressions of operators on at most \(k\) sites, with \(\mathcal F_j(0)=\mathbb CI\). These are nested operator spaces, not necessarily algebras. Assign disjoint physical alphabets to the groups and take \(N=\sum_j n_j\) particles of dimension \(q=\sum_j q_j\). Map each tensor product of normalized inner occupation states to the normalized symmetric state with their concatenated occupation list. Distinct lists remain orthogonal. This is the occupation embedding of \cite{zc} with varying group sizes.
+
+\textbf{Theorem 1.} Before outer compression the complete space accessible at weight \(w\) is
+
+\[\mathcal F(w)=\sum_{\sum_j k_j\le w}\bigotimes_j\mathcal F_j(k_j),\qquad 0\le k_j\le n_j.\]
+
+For an outer isometry \(U\), the distance is the smallest \(w\) for which \(U^*\mathcal F(w)U\) is not scalar.
+
+\textbf{Proof.} Expand physical operators into elementary matrix units on distinct specified sites. A unit changing a group's occupation total has zero compression between fixed-occupation states. Otherwise its input and output strings have a common count \(k_j\) in each alphabet. In the Schmidt expansion the probability of each specified ordered allocation is \(\prod_j(n_j)_{\underline{k_j}}/(N)_{\underline{\sum k_j}}\), where the falling factorial counts sampling without replacement. This factor does not depend on the internal levels. The remaining matrix element factors groupwise into the inner compression of a \(k_j\)-site matrix unit. Different orders of the group labels give the same product by symmetry. Conversely, every product of the inner units can be accessed by using the same ordered group allocation at input and output, with the strictly positive coefficient just calculated. Linear combinations prove equality, and final compression gives the Knill--Laflamme distance criterion \cite{kl}. \(\square\)
+
+\section{Matching the outer code to the inner directions}\label{matching-the-outer-code-to-the-inner-directions}
+
+Suppose the inner logical spaces are qubits and every \(\mathcal F_j(k)\) is spanned by a subset of \(I,X,Y,Z\). Define \(c_j(P)=\min\{k:P\in\mathcal F_j(k)\}\). For a stabilizer outer code with stabilizer \(S\), phases suppressed,
+
+\[d=\min_{p\in N(S)\setminus S}\sum_j c_j(p_j).\]
+
+Anticommuting Paulis compress to zero, a stabilizer compresses to a scalar and the other normalizer elements act nontrivially. The tensor-product Pauli basis is independent, so the first nonscalar weight is the stated minimum. An arbitrary operator space cannot be replaced by independent Pauli costs unless the alignment condition is verified.
+
+\section{A 23-particle distance-seven encoding}\label{a-23-particle-distance-seven-encoding}
+
+Use four length-four inner codes with logical words \((D_0^4+D_4^4)/\sqrt2\) and \(D_2^4\). On the fifth site use the seven-qubit symmetric pair \cite{aab} with coefficients proportional to \((3,0,0,0,0,1,0,0)\) and \((0,0,1,0,0,0,0,-3)\): multiply each entry at \(w\) by \(\sqrt{\binom7w/30}\) for its normalized Dicke amplitude. The outer generators are \(XZZXI,IXZZX,XIXZZ,ZXIXZ\) of the five-qubit perfect code \cite{five}. A logical quarter turn about \(Z\) on sites two and three exchanges the \(X,Y\) costs.
+
+\begin{longtable}[]{@{}lrrrr@{}}
+\toprule\noalign{}
+Ingredient & Identity & \(X\) & \(Z\) & \(Y\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Four sites, unrotated & 0 & 2 & 2 & 3 \\
+Four sites, rotated & 0 & 3 & 2 & 2 \\
+Seven sites & 0 & 3 & 3 & 3 \\
+\end{longtable}
+
+For the exact calculation put \(q_{a,w}=\langle D_w^n|a_L\rangle/\sqrt{\binom nw}\). At weight \(k\) the matrices with entries \(\sum_l\binom{n-k}l\bar q_{a,i+l}q_{b,j+l}\) span the accessible space, since the omitted factors are positive and depend only on the matrix-unit indices \(i,j\). Exact ranks give the table, including the Pauli-alignment check. Of \(4^5\) possible outer Paulis, 48 remain after excluding the stabilizer and testing commutation. Their weighted counts at weights 7, 9, 11 and 13 are 24, 6, 6 and 12. Thus the distance is exactly seven. Ordinary distance multiplication yields only \(2\times3=6\) here. The total particle number \(4\cdot4+7=23\) comes with ten internal levels per particle: this result does not improve a two-level qubit minimum.
+
+\section{Matrix-unit proof in occupation coordinates}
+For a $q$-level symmetric occupation state $|\nu\rangle$, $\sum_a\nu_a=N$, the Schmidt expansion across $w$ labelled sites and the remaining sites is
+\[
+ |\nu\rangle=\sum_{\alpha\le\nu,\ |\alpha|=w}
+ \sqrt{\frac{\prod_a\binom{\nu_a}{\alpha_a}}{\binom Nw}}
+ |\alpha\rangle|\nu-\alpha\rangle.
+\]
+Equivalently, use ordered strings $\mathbf a$ on the first $w$ sites with occupation $\alpha$. The coefficient of each ordered string is $\sqrt{\prod_a(\nu_a)_{\underline{\alpha_a}}/(N)_{\underline w}}$. A matrix unit $|\mathbf b\rangle\langle\mathbf a|$ therefore connects occupation states only if their residual occupation lists match. Let $\alpha_j,\beta_j$ denote the restrictions of the two occupation lists to alphabet $j$. In the embedded code each group total is fixed at $n_j$, so residual matching forces $|\alpha_j|=|\beta_j|=k_j$ separately. Its coefficient factors as
+\[
+ \frac{\prod_j(n_j)_{\underline{k_j}}}{(N)_{\underline w}}
+ \prod_j\sqrt{\frac{\prod_{a\in j}(\nu_a)_{\underline{\alpha_a}}(\nu'_a)_{\underline{\beta_a}}}{(n_j)_{\underline{k_j}}^2}} .
+\]
+The product is precisely the matrix-unit coefficient of the tensor of inner compressions; the prefactor depends only on the chosen groups and weight. For $k_j\le n_j$ it is nonzero. This establishes both inclusion directions of Theorem 1 directly and explains why a change of group occupation never contributes a hidden logical direction.
+
+If inner distance $d_j$ is defined by the first nonscalar filtration level, every tensor term of total cost $w$ has nonscalar factors only on a subset $S$ with $\sum_{j\in S}d_j\le w$. If the outer code detects fewer than $D$ affected groups, a sufficient distance is therefore the sum of the $D$ smallest $d_j$. The weighted Pauli formula can strictly improve this sufficient distance: an outer logical observable might require directions of higher inner cost.
+
+For the four-qubit ingredient, the compressed weight-zero and weight-one spaces are scalar. At weight two the diagonal population test distinguishes the words and the shift-two transition has equal real cross coefficients. These span $I,Z,X$ and no $Y$. At weight three the shift-two transitions can be tested against an additional excitation factor, separating the two cross entries. This yields $Y$ and hence the full logical matrix space. The seven-qubit ingredient detects weight two. Its weight-three matrix units distinguish the diagonal populations and expose both independent cross directions; thus all three Pauli costs are three.
+
+To reproduce the outer enumeration, represent a Pauli by binary pairs $(x,z)\in\mathbb F_2^{10}$. The four stabilizer generators span a four-dimensional isotropic space $S$, and the commuting space $S^\perp$ has dimension six. Its 64 Paulis include 16 stabilizers. Each of the 48 nontrivial normalizer elements has cost obtained by summing the five individual Pauli costs in the table. Checking the four symplectic products and excluding membership of $S$ yields the exact histogram
+\begin{center}\begin{tabular}{rrrrr}\toprule
+Cost & 7 & 9 & 11 & 13\\\midrule
+Count & 24 & 6 & 6 & 12\\\bottomrule
+\end{tabular}\end{center}
+The minimum is achieved, so distance seven is exact, not only a sufficient lower estimate. The supplied symbolic program checks the filtration ranks and all 1024 Pauli strings.
+
+\section{Discussion}\label{discussion}
+
+At ten internal levels, the particle count cannot be compared directly with a two-level-qubit minimum.

@@ -1,0 +1,675 @@
+{
+  "name": "capacity_n7_period_35",
+  "n": 7,
+  "degree": 3,
+  "low": "0",
+  "high": "41",
+  "a": [
+    "4001/100",
+    "2001/50",
+    "4003/100",
+    "1001/25",
+    "801/20",
+    "2003/50",
+    "4007/100"
+  ],
+  "b": [
+    "-199/100",
+    "-99/50",
+    "-197/100",
+    "-49/25",
+    "-39/20",
+    "-97/50",
+    "-193/100"
+  ],
+  "terms": [
+    [
+      {
+        "mask": 14,
+        "coefficient": "4"
+      },
+      {
+        "mask": 22,
+        "coefficient": "2"
+      },
+      {
+        "mask": 38,
+        "coefficient": "2"
+      },
+      {
+        "mask": 70,
+        "coefficient": "2"
+      },
+      {
+        "mask": 26,
+        "coefficient": "2"
+      },
+      {
+        "mask": 42,
+        "coefficient": "2"
+      },
+      {
+        "mask": 74,
+        "coefficient": "2"
+      },
+      {
+        "mask": 50,
+        "coefficient": "0"
+      },
+      {
+        "mask": 82,
+        "coefficient": "4"
+      },
+      {
+        "mask": 98,
+        "coefficient": "0"
+      },
+      {
+        "mask": 28,
+        "coefficient": "4"
+      },
+      {
+        "mask": 44,
+        "coefficient": "0"
+      },
+      {
+        "mask": 76,
+        "coefficient": "0"
+      },
+      {
+        "mask": 52,
+        "coefficient": "0"
+      },
+      {
+        "mask": 84,
+        "coefficient": "4"
+      },
+      {
+        "mask": 100,
+        "coefficient": "2"
+      },
+      {
+        "mask": 56,
+        "coefficient": "2"
+      },
+      {
+        "mask": 88,
+        "coefficient": "2"
+      },
+      {
+        "mask": 104,
+        "coefficient": "4"
+      },
+      {
+        "mask": 112,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 13,
+        "coefficient": "0"
+      },
+      {
+        "mask": 21,
+        "coefficient": "4"
+      },
+      {
+        "mask": 37,
+        "coefficient": "4"
+      },
+      {
+        "mask": 69,
+        "coefficient": "2"
+      },
+      {
+        "mask": 25,
+        "coefficient": "0"
+      },
+      {
+        "mask": 41,
+        "coefficient": "0"
+      },
+      {
+        "mask": 73,
+        "coefficient": "4"
+      },
+      {
+        "mask": 49,
+        "coefficient": "2"
+      },
+      {
+        "mask": 81,
+        "coefficient": "2"
+      },
+      {
+        "mask": 97,
+        "coefficient": "2"
+      },
+      {
+        "mask": 28,
+        "coefficient": "2"
+      },
+      {
+        "mask": 44,
+        "coefficient": "4"
+      },
+      {
+        "mask": 76,
+        "coefficient": "4"
+      },
+      {
+        "mask": 52,
+        "coefficient": "2"
+      },
+      {
+        "mask": 84,
+        "coefficient": "2"
+      },
+      {
+        "mask": 100,
+        "coefficient": "0"
+      },
+      {
+        "mask": 56,
+        "coefficient": "2"
+      },
+      {
+        "mask": 88,
+        "coefficient": "0"
+      },
+      {
+        "mask": 104,
+        "coefficient": "2"
+      },
+      {
+        "mask": 112,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 11,
+        "coefficient": "2"
+      },
+      {
+        "mask": 19,
+        "coefficient": "2"
+      },
+      {
+        "mask": 35,
+        "coefficient": "0"
+      },
+      {
+        "mask": 67,
+        "coefficient": "0"
+      },
+      {
+        "mask": 25,
+        "coefficient": "2"
+      },
+      {
+        "mask": 41,
+        "coefficient": "2"
+      },
+      {
+        "mask": 73,
+        "coefficient": "2"
+      },
+      {
+        "mask": 49,
+        "coefficient": "4"
+      },
+      {
+        "mask": 81,
+        "coefficient": "2"
+      },
+      {
+        "mask": 97,
+        "coefficient": "4"
+      },
+      {
+        "mask": 26,
+        "coefficient": "4"
+      },
+      {
+        "mask": 42,
+        "coefficient": "0"
+      },
+      {
+        "mask": 74,
+        "coefficient": "2"
+      },
+      {
+        "mask": 50,
+        "coefficient": "2"
+      },
+      {
+        "mask": 82,
+        "coefficient": "2"
+      },
+      {
+        "mask": 98,
+        "coefficient": "2"
+      },
+      {
+        "mask": 56,
+        "coefficient": "4"
+      },
+      {
+        "mask": 88,
+        "coefficient": "4"
+      },
+      {
+        "mask": 104,
+        "coefficient": "0"
+      },
+      {
+        "mask": 112,
+        "coefficient": "0"
+      }
+    ],
+    [
+      {
+        "mask": 7,
+        "coefficient": "2"
+      },
+      {
+        "mask": 19,
+        "coefficient": "2"
+      },
+      {
+        "mask": 35,
+        "coefficient": "4"
+      },
+      {
+        "mask": 67,
+        "coefficient": "2"
+      },
+      {
+        "mask": 21,
+        "coefficient": "0"
+      },
+      {
+        "mask": 37,
+        "coefficient": "2"
+      },
+      {
+        "mask": 69,
+        "coefficient": "4"
+      },
+      {
+        "mask": 49,
+        "coefficient": "0"
+      },
+      {
+        "mask": 81,
+        "coefficient": "0"
+      },
+      {
+        "mask": 97,
+        "coefficient": "2"
+      },
+      {
+        "mask": 22,
+        "coefficient": "2"
+      },
+      {
+        "mask": 38,
+        "coefficient": "2"
+      },
+      {
+        "mask": 70,
+        "coefficient": "0"
+      },
+      {
+        "mask": 50,
+        "coefficient": "4"
+      },
+      {
+        "mask": 82,
+        "coefficient": "2"
+      },
+      {
+        "mask": 98,
+        "coefficient": "2"
+      },
+      {
+        "mask": 52,
+        "coefficient": "2"
+      },
+      {
+        "mask": 84,
+        "coefficient": "0"
+      },
+      {
+        "mask": 100,
+        "coefficient": "4"
+      },
+      {
+        "mask": 112,
+        "coefficient": "4"
+      }
+    ],
+    [
+      {
+        "mask": 7,
+        "coefficient": "0"
+      },
+      {
+        "mask": 11,
+        "coefficient": "4"
+      },
+      {
+        "mask": 35,
+        "coefficient": "2"
+      },
+      {
+        "mask": 67,
+        "coefficient": "2"
+      },
+      {
+        "mask": 13,
+        "coefficient": "2"
+      },
+      {
+        "mask": 37,
+        "coefficient": "2"
+      },
+      {
+        "mask": 69,
+        "coefficient": "0"
+      },
+      {
+        "mask": 41,
+        "coefficient": "4"
+      },
+      {
+        "mask": 73,
+        "coefficient": "2"
+      },
+      {
+        "mask": 97,
+        "coefficient": "0"
+      },
+      {
+        "mask": 14,
+        "coefficient": "0"
+      },
+      {
+        "mask": 38,
+        "coefficient": "0"
+      },
+      {
+        "mask": 70,
+        "coefficient": "4"
+      },
+      {
+        "mask": 42,
+        "coefficient": "2"
+      },
+      {
+        "mask": 74,
+        "coefficient": "4"
+      },
+      {
+        "mask": 98,
+        "coefficient": "4"
+      },
+      {
+        "mask": 44,
+        "coefficient": "2"
+      },
+      {
+        "mask": 76,
+        "coefficient": "2"
+      },
+      {
+        "mask": 100,
+        "coefficient": "2"
+      },
+      {
+        "mask": 104,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 7,
+        "coefficient": "2"
+      },
+      {
+        "mask": 11,
+        "coefficient": "2"
+      },
+      {
+        "mask": 19,
+        "coefficient": "4"
+      },
+      {
+        "mask": 67,
+        "coefficient": "4"
+      },
+      {
+        "mask": 13,
+        "coefficient": "4"
+      },
+      {
+        "mask": 21,
+        "coefficient": "2"
+      },
+      {
+        "mask": 69,
+        "coefficient": "2"
+      },
+      {
+        "mask": 25,
+        "coefficient": "2"
+      },
+      {
+        "mask": 73,
+        "coefficient": "0"
+      },
+      {
+        "mask": 81,
+        "coefficient": "4"
+      },
+      {
+        "mask": 14,
+        "coefficient": "2"
+      },
+      {
+        "mask": 22,
+        "coefficient": "4"
+      },
+      {
+        "mask": 70,
+        "coefficient": "2"
+      },
+      {
+        "mask": 26,
+        "coefficient": "0"
+      },
+      {
+        "mask": 74,
+        "coefficient": "0"
+      },
+      {
+        "mask": 82,
+        "coefficient": "0"
+      },
+      {
+        "mask": 28,
+        "coefficient": "0"
+      },
+      {
+        "mask": 76,
+        "coefficient": "2"
+      },
+      {
+        "mask": 84,
+        "coefficient": "2"
+      },
+      {
+        "mask": 88,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 7,
+        "coefficient": "4"
+      },
+      {
+        "mask": 11,
+        "coefficient": "0"
+      },
+      {
+        "mask": 19,
+        "coefficient": "0"
+      },
+      {
+        "mask": 35,
+        "coefficient": "2"
+      },
+      {
+        "mask": 13,
+        "coefficient": "2"
+      },
+      {
+        "mask": 21,
+        "coefficient": "2"
+      },
+      {
+        "mask": 37,
+        "coefficient": "0"
+      },
+      {
+        "mask": 25,
+        "coefficient": "4"
+      },
+      {
+        "mask": 41,
+        "coefficient": "2"
+      },
+      {
+        "mask": 49,
+        "coefficient": "2"
+      },
+      {
+        "mask": 14,
+        "coefficient": "2"
+      },
+      {
+        "mask": 22,
+        "coefficient": "0"
+      },
+      {
+        "mask": 38,
+        "coefficient": "4"
+      },
+      {
+        "mask": 26,
+        "coefficient": "2"
+      },
+      {
+        "mask": 42,
+        "coefficient": "4"
+      },
+      {
+        "mask": 50,
+        "coefficient": "2"
+      },
+      {
+        "mask": 28,
+        "coefficient": "2"
+      },
+      {
+        "mask": 44,
+        "coefficient": "2"
+      },
+      {
+        "mask": 52,
+        "coefficient": "4"
+      },
+      {
+        "mask": 56,
+        "coefficient": "0"
+      }
+    ]
+  ],
+  "path": [
+    7,
+    23,
+    21,
+    29,
+    28,
+    60,
+    56,
+    120,
+    112,
+    116,
+    52,
+    53,
+    49,
+    57,
+    41,
+    43,
+    35,
+    39,
+    37,
+    101,
+    97,
+    113,
+    81,
+    89,
+    25,
+    27,
+    11,
+    75,
+    73,
+    105,
+    104,
+    108,
+    100,
+    102,
+    38,
+    54,
+    22,
+    86,
+    70,
+    78,
+    76,
+    77,
+    69,
+    85,
+    84,
+    92,
+    88,
+    90,
+    74,
+    106,
+    42,
+    46,
+    44,
+    45,
+    13,
+    15,
+    14,
+    30,
+    26,
+    58,
+    50,
+    51,
+    19,
+    83,
+    82,
+    114,
+    98,
+    99,
+    67,
+    71
+  ],
+  "convention": "plus-sign polynomial shifts; degree k uses up to k+1-body effects",
+  "initialization": "Prepare path[0] at low; reset is not part of the target FSM."
+}

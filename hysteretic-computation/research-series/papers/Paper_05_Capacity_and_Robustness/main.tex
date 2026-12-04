@@ -1,0 +1,268 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={Information Capacity, Precision and Robustness in Hysteretic Computing Networks},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{Information Capacity, Precision and Robustness\\in Hysteretic Computing Networks}
+\begin{abstract}
+Physical computation can be encoded in the numerical interactions of a network as well as in its instantaneous state. We quantify this distinction for strict pairwise hysteretic machines. Parameter-space counting gives general hardware lower bounds that remain valid under arbitrary state encodings, while reciprocal circuit compilation supplies complementary upper bounds. For fixed command alphabets and a sufficiently large fixed menu of interaction strengths, the worst-case switch requirement is $\Theta(\sqrt{m\log m})$. With independently chosen strengths, the known bounds lie between $\Omega((m\log m)^{1/3})$ and $O(\sqrt m)$. We prove that the logarithm of the number of labeled two-command physical behaviors is $\Theta(N^3)$ and give an explicit family separating unrestricted interactions from fixed strength menus. Robust rounding converts finite-choice bounds into necessary hardware--precision laws. For a linear-hardware implementation of the explicit family, the worst-case logarithmic range-to-error requirement is $\Theta(k)$. Exact guard inequalities provide sufficient and necessary conditions for specified static uncertainty boxes, and trace-tube bounds extend selected guarantees to bounded time-varying parameter displacements. These results identify where hardware savings reappear as numerical precision, wiring, or reliability costs.
+\end{abstract}
+\noindent\textbf{Keywords:} physical information capacity; numerical precision; robust computation; resource tradeoffs; hysteretic networks.
+
+\section{Introduction}
+A network of $N$ binary components stores at most $N$ bits at an instant. This elementary statement does not bound the complexity of the instruction set encoded in its wiring and interaction coefficients. A carefully chosen network can perform a complicated transformation of a relatively small state register. Conversely, requiring that transformation to remain correct under parameter errors can substantially reduce the usable design freedom.
+
+The distinction is familiar in threshold-network complexity \citep{horne1993,lupanov1973}, but hysteretic dynamics impose additional constraints: threshold crossings occur along physical trajectories, inputs are scalar pulses, return influences may be mutual, and the next command must start from a stable reusable code. Resource bounds must therefore count physical behaviors rather than raw parameter vectors alone. They must also allow the state encoding to change between designs; a lower bound proved only for a compact predetermined register does not automatically apply to an arbitrary physical code.
+
+We develop three complementary descriptions. First, a finite arrangement of threshold-comparison hyperplanes bounds the number of different behaviors realizable with a given hardware budget. Second, explicit reciprocal constructions show how much of that capacity can actually be used. Third, robustness constraints convert numerical design freedom into a measurable range-to-error requirement. Exact guard analysis then supplies constructive tolerance guarantees and clarifies why independently reliable modules need not remain reliable when combined.
+
+The forward and reverse physical-circuit compilers are established in \citet{paper4}. We use them as mathematical constructions, not as assumptions that physical and circuit minima coincide. Exact optimization complexity is treated in \citet{paper6}; here the central question is the resource cost of the designs themselves.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{A physical transition map depends on both the current binary state and the installed numerical design. Cubic behavioral description capacity does not create additional live memory bits. Finite-strength and robustness restrictions constrain the installed-parameter contribution.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Model and the resources being counted}
+The principal model has binary state $x\in\bits^N$,
+\begin{equation}
+ \ell_i(x)=a_i+\sum_{j\ne i}W_{ij}x_j,\qquad
+ u_i(x)=\ell_i(x)+\Delta,
+\end{equation}
+with common span $\Delta>0$, no self-coupling, and commands $0\to H_s\to0$. The reciprocal case has $W=W^\mathsf T$. Events are unique, strictly interior, aligned with the driving direction, and followed by stable landings. A logical encoding is injective and includes all helpers.
+
+We distinguish four numerical restrictions. A \emph{prescribed alphabet} of $L$ strengths is one fixed list from which each edge value is chosen. A \emph{menu of size $K$} permits the values themselves to be selected anew for each device, but reuses at most $K$ nonzero strengths across that device. A \emph{bit-precision bound} restricts a numerical representation. A \emph{robustness bound} requires the computation to survive all disturbances in a specified uncertainty set. These restrictions are related, but none should be substituted for another without an argument.
+
+A behavior is a partial return map on physical configurations, with an invalid symbol assigned when the strict pulse contract fails. Instruction-set capacity counts distinguishable choices of such maps at design time. It is not additional live memory.
+
+\section{Counting physical behaviors without fixing the logical code}
+\label{sec:count}
+For a reciprocal $N$-switch device with two pulses, there are
+\begin{equation}
+ P=\frac{N(N+1)}2+3
+\end{equation}
+real parameters: biases, undirected edges, span, and two heights. The named lower and upper thresholds at every other-bit environment, together with zero and the peaks, give at most
+\begin{equation}
+ S=N2^N+3
+\end{equation}
+affine forms. Their pairwise comparisons are determined by at most $D=\binom S2$ hyperplanes.
+
+All choices made during a strict pulse are determined by these comparisons, including comparisons between thresholds before and after an event. To count partial behaviors, lower-dimensional sign strata must also be included: equality can change which starting configurations are invalid. The total number of faces of $D$ hyperplanes in dimension $P$ is at most
+\begin{equation}
+ \sum_{j=0}^P2^j\binom Dj\le(P+1)(2D)^P.
+\label{eq:arrangement}
+\end{equation}
+Adding one hyperplane yields the recurrence $F(D,P)\le F(D-1,P)+2F(D-1,P-1)$, which proves the bound by induction. Since $\log D=O(N)$ and $P=O(N^2)$, the logarithm of the behavior count is $O(N^3)$.
+
+A direct count of logical encodings would be much larger and can obscure the result. We instead use a family whose first command is the prescribed labeled cycle
+\begin{equation}
+ C:i\mapsto i+1\pmod m,
+\end{equation}
+while the other $q-1$ maps are arbitrary. There are $m^{m(q-1)}$ such tables. Once a physical behavior and the code of logical state zero are chosen, repeated application of $C$ determines every other code. Thus one physical behavior represents at most $2^N$ members of this labeled family.
+
+\begin{theorem}[General pairwise lower bound]
+For fixed $q\ge2$, the worst-case minimum hardware for arbitrary $m$-state tables satisfies
+\begin{equation}
+ W(m,q)=\Omega_q((m\log m)^{1/3})
+\end{equation}
+in both the reciprocal and directed pairwise models. Storage and command-stage lower bounds apply in addition.
+\end{theorem}
+\begin{proof}
+The family contains $m^{m(q-1)}$ tables, while devices of size at most $N$ support at most $2^{O_q(N^3)}$ anchored tables by \eqref{eq:arrangement}. Summing over smaller sizes changes only lower-order factors. Comparing logarithms gives $N^3=\Omega_q(m\log m)$. Directed interactions increase parameter dimension only by a constant factor at fixed $q$.
+\end{proof}
+The fixed-cycle argument permits arbitrary encodings, arbitrary helpers, and arbitrary numerical precision. It is not a restriction to binary labels chosen in advance.
+
+\section{Upper bounds and fixed-menu optimal growth}
+A feedforward threshold circuit with $k$ input bits, $G$ gates, and $q$ next-state outputs of $k$ bits has a reciprocal physical implementation with
+\begin{equation}
+ N=8k+4G+2qk+2q+5.
+\label{eq:bridge}
+\end{equation}
+This compiler includes source capture, output selection, and complete cleanup \citep{paper4}.
+
+The classical threshold-network synthesis result attributed to Lupanov and stated by Horne and Hush gives, for $x$ inputs and $y$ outputs in the positive-denominator regime,
+\begin{equation}
+ G=O\!\left(\sqrt{\frac{y2^x}{x-\log_2y}}\right)
+.
+\end{equation}This is the classical circuit bound \citep{lupanov1973,horne1993}.
+Choose $k=\ceil{\log_2m}$, extend the logical maps to all $2^k$ bit strings, and combine their outputs into a $k$-input, $qk$-output Boolean map. For fixed $q$, the denominator is at least $k/2$ for sufficiently large $k$. Applying \eqref{eq:bridge} yields
+\begin{equation}
+ \Omega_q((m\log m)^{1/3})\le W(m,q)\le O_q(\sqrt m).
+\label{eq:gap}
+\end{equation}
+The upper bound is a physical consequence of an established circuit theorem. It is not a new abstract square-root circuit result, a finite numerical switch guarantee with extracted constants, or a matching lower bound. The supplied software implements the physical compiler, not a size-optimal arbitrary-truth-table front end.
+
+Restricting the number of different interaction strengths gives a matching growth law.
+\begin{theorem}[Fixed-menu worst-case hardware]
+For fixed $q\ge2$ and a fixed nonzero strength-menu bound $K\ge2q+14$, the worst-case switch count is
+\begin{equation}
+ W_K(m,q)=\Theta_{q,K}(\sqrt{m\log m}).
+\end{equation}
+The menu values may be chosen separately for each design. For $q=2$, the construction uses at most eighteen nonzero strengths.
+\end{theorem}
+For the lower bound, choose one of $K+1$ edge labels, including absence, on every edge. With that pattern fixed, only $N+K+q+1$ continuous variables remain. The arrangement count therefore has logarithm $O_{q,K}(N^2)$, including the edge-label choices. The anchored table family again requires $\Omega(m\log m)$ bits of behavior, giving the lower bound.
+
+For the upper bound, split the binary source address into two banks and select destination bits through a balanced candidate library. The construction uses
+\begin{equation}
+ N\le4k+a+\ceil{m/a}+2aqk+2q+2,
+\end{equation}
+where $a$ is a power of two. Choosing $a$ near $\sqrt{m/(qk)}$ gives the upper order; the explicit coefficient formulas use the stated fixed menu. Supplement Unit~1 gives the parameter count and the distinct treatment of growing command alphabets. In particular, a row-bit construction gives $O(q)$ hardware when $q$ dominates $m\log m$; fixed-$q$ formulas cannot simply be extrapolated into that regime.
+
+\section{Finite numerical choice and robust rounding}
+Suppose every undirected edge weight is chosen from one prescribed alphabet of $L$ numbers, while biases, span, and peaks remain arbitrary real values. Put
+\begin{equation}
+ E=\frac{N(N-1)}2,\qquad P_0=N+q+1,\qquad
+ S=N2^N+q+1,\qquad D=\binom S2.
+\end{equation}
+There are at most $L^E$ edge assignments. For any assignment, a finite valid strict implementation has a generic representative preserving its operating inequalities, so at most $(P_0+1)D^{P_0}$ open parameter cells are needed when counting implemented logical tasks.
+
+\begin{theorem}[Finite-choice capacity]
+Universality over the anchored $m$-state family requires
+\begin{equation}
+ m(q-1)\log_2m\le N+E\log_2L+\log_2(P_0+1)+P_0\log_2D.
+\label{eq:finite}
+\end{equation}
+For fixed $q$, this implies
+\begin{equation}
+ N^2(1+\log_2L)=\Omega_q(m\log m).
+\end{equation}
+\end{theorem}
+\begin{proof}
+Multiply the number of edge assignments, continuous parameter cells, and possible anchor codes. This bounds the number of labeled tasks representable at size $N$. Comparing with $m^{m(q-1)}$ gives \eqref{eq:finite}. Identically equal affine forms may be omitted, and perturbing irrelevant degeneracies does not change a finite strict implementation.
+\end{proof}
+
+Now assume $|W_{ij}|\le R$ and correctness with the same encoding is preserved under every independent symmetric edge error of magnitude at most $\epsilon$, including nominally zero edges. Round the matrix to a fixed grid of spacing $\epsilon$. Every edge changes by at most $\epsilon/2$; the rounded device therefore implements the same task. A grid with at most $\ceil{2R/\epsilon}+1$ values suffices, with a harmless boundary extension.
+
+\begin{corollary}[Hardware--robustness law]
+Under the stated static-error contract,
+\begin{equation}
+ N^2\left[1+\log_2(1+R/\epsilon)\right]
+   =\Omega_q(m\log m).
+\label{eq:robustcount}
+\end{equation}
+A universal family with $N\le C\sqrt m$ must have a range-to-error ratio growing at least polynomially in $m$.
+\end{corollary}
+This is a necessary worst-case law. It does not assert sufficiency at every precision, nor does it apply unchanged to average stochastic noise. It also does not contradict logarithmic-size counters: those are a highly structured subset of all tables.
+
+\section{Cubic instruction-set capacity is attained}
+\label{sec:capacity}
+The cubic exponent in the unrestricted behavior count is not merely an artifact of a loose upper bound.
+
+Let $k=2r$ and write the state as $(u,z)$ with $u,z\in\bits^r$, interpreting $z$ as an integer. Choose a $k\times r$ array $A$ whose entries lie in $\{0,\ldots,2^r-1\}$. Define two commands: increment modulo $2^k$, and
+\begin{equation}
+ (g_A(u,z))_b=\mathbf1\left\{\sum_{i=1}^r A_{bi}u_i\ge z\right\},
+ \qquad b=1,\ldots,k.
+\end{equation}
+There are exactly $2^{kr^2}=2^{k^3/4}$ distinct labeled tasks. Setting $u=e_i$ and varying $z$ recovers each $A_{bi}$ as the largest accepted $z$, so different arrays really give different maps.
+
+Each query output is one threshold gate. Increment needs $2k-1$ gates, so the combined circuit has $G=3k-1$. The physical bridge gives
+\begin{equation}
+ N=24k+5,
+ \qquad A_{\max}=12k+7,
+ \qquad M_{\max}=14k+7,
+\end{equation}
+where $A_{\max}$ is the maximum per-leg activity and $M_{\max}$ the maximum occupied-switch count.
+
+\begin{theorem}[Exact order of behavior capacity]
+Let $B_N$ be the number of distinct labeled pairs of partial strict return maps realizable by reciprocal $N$-switch devices with freely chosen parameters and heights. Then
+\begin{equation}
+ \log_2 B_N=\Theta(N^3).
+\end{equation}
+\end{theorem}
+\begin{proof}
+The upper bound is \eqref{eq:arrangement}. The explicit family gives $2^{k^3/4}$ distinguishable behaviors on $24k+5$ switches with a common canonical encoding. For arbitrary larger $N$, choose the largest admissible even $k$ and pad with permanently off zero-coupled switches. This yields $2^{\Omega(N^3)}$ behaviors.
+\end{proof}
+A physical device still has only $N$ live binary coordinates. The theorem counts the possible instruction sets chosen by changing its design. It also does not show that every arbitrary table can be implemented with cube-root hardware: the explicit family covers only a special collection on $2^k$ logical states.
+
+\subsection{A hardware--precision separation}
+The same family produces a sharper tradeoff than counting all tables. Since the increment command anchors every state code, finite-choice counting gives
+\begin{equation}
+ N^2(1+\log_2L)=\Omega(k^3).
+\end{equation}
+A fixed adaptive menu of $K$ strengths therefore forces $\Omega_K(k^{3/2})$ switches for some family members, whereas arbitrary strengths permit $O(k)$.
+
+Under bounded static edge errors, rounding gives
+\begin{equation}
+ N^2\left[1+\log_2(1+R/\epsilon)\right]=\Omega(k^3).
+\end{equation}
+At a linear hardware budget $N\le Ck$, the worst-case logarithmic precision cost is $\Omega_C(k)$.
+
+This order is attainable. The gate coefficients in the family have $O(k)$ bits. For the explicit compiler, all normalized physical parameters have a common denominator bounded by $\poly(k)2^{k/2}$ and normalized row sums below $1/4$. Every positive guard is therefore at least $2^{-O(k)}$. With occupancy $14k+7$, the guard bound in Section~\ref{sec:guards} gives tolerance $2^{-O(k)}$. Thus, for a sufficiently large fixed linear hardware budget, the worst-case logarithmic range-to-error requirement is $\Theta(k)$. Supplement Unit~3 records the common-denominator calculation; bounding denominators individually would not be sufficient.
+
+This is a matching precision exponent for an explicit family, not a complete Pareto surface for every computation.
+
+\section{Storage is not temporary working space}
+A valid physical transition can require configurations that are not available as baseline codes. Let $C$ be the set of encoded baselines, and consider a positive pulse. If its peak equals a baseline that is stable at zero, the descending leg cannot leave that configuration without encountering a positive lower threshold, contradicting that baseline stability. Thus a changed transition sometimes requires a peak outside $C$.
+
+\begin{proposition}[Saturated-storage obstruction]
+A nonidentity permutation on $2^k$ logical states cannot be realized by exactly $k$ switches in the positive-pulse model.
+\end{proposition}
+\begin{proof}
+An injective encoding into $k$ bits uses every physical configuration. For a permutation command, distinct sources must have distinct peaks, since the deterministic descending map would otherwise merge their outputs. There are $2^k$ sources and only $2^k$ configurations, so every peak is a baseline code. A peak stable at zero cannot change on descent, and therefore the peak equals its output code. The rising path is inclusion-monotone, so $\phi(x)\subseteq\phi(f(x))$ for every source. Summing occupancies over the permutation gives equality, forcing every inclusion to be equality. The command is identity, a contradiction.
+\end{proof}
+The argument is stronger than merely observing that the all-ones configuration is fixed. A nonidentity permutation can contain fixed points; the proof must exclude the whole saturated permutation, not just a full cycle. Supplement Unit~4 develops the corresponding peak-workspace bounds.
+
+For increment and reset on $2^k$ states, a $2k$-gate threshold circuit gives $20k+9$ switches. The increment command requires at least $k+1$, so this family has exact logarithmic growth and an explicit approximation factor below twenty. The 32-bit instance uses 649 switches. Its compact rule, not its enormous table size, explains the hardware economy.
+
+\section{Exact guard margins and static uncertainty}
+\label{sec:guards}
+For a specified code and trace, collect every required strict comparison into affine guards
+\begin{equation}
+ g_r(\theta)>0,
+\end{equation}
+where $\theta$ contains biases, couplings, span, and input levels. The guards include uniqueness, event order, post-event stability, and endpoints. Let the uncertainty set be a box $|\delta_j|\le\epsilon_j$. Then
+\begin{equation}
+ \min_{\delta}g_r(\theta+\delta)
+ =g_r(\theta)-\sum_j|c_{rj}|\epsilon_j,
+\end{equation}
+where $c_{rj}$ is the coefficient of parameter $j$ in the guard.
+
+\begin{theorem}[Exact robust trace test]
+The specified strict trace is valid throughout the uncertainty box if and only if
+\begin{equation}
+ g_r(\theta)>\sum_j|c_{rj}|\epsilon_j
+ \quad\text{for every guard }r.
+\label{eq:guard}
+\end{equation}
+For a connected uncertainty domain on which strict operation is required everywhere, the realized trace cannot change without crossing an invalid equality boundary.
+\end{theorem}
+The first statement is exact box minimization; the second follows because discrete event order is locally constant wherever all strict inequalities hold. This is an application of robust optimization principles \citep{ben1998}, not a new general convex-duality theorem.
+
+For a uniform error radius, the supremal tolerance of a fixed trace is the least guard margin divided by its coefficient $\ell_1$ norm. At a strict boundary the supremum need not be attained. Exact synthesis can incorporate \eqref{eq:guard}, then enumerate encodings and traces. Finite compression bounds give termination in the stated directed bounded-resource models; these reductions do not automatically preserve symmetry or additional coefficient caps. A fixed-feature Set Cover reduction describes a restricted optimization bottleneck, not unrestricted physical NP-hardness.
+
+\subsection{How many strict events fit in a field interval?}
+Under independent static bias uncertainty of magnitude $\epsilon$, neighboring event windows require strict separation $2\epsilon$, and the first and last events require endpoint clearance. The maximum guaranteed number in an interval of width $L$ is
+\begin{equation}
+ B(L,\epsilon)=\max\left\{0,\ceil{\frac{L}{2\epsilon}}-1\right\}.
+\end{equation}
+The strict inequality explains the ceiling-minus-one rather than a naive floor. Equally spaced thresholds with positive clearance attain the bound. The statement concerns independent static bias errors and strict event ordering; it does not bound every possible stochastic or avalanche protocol.
+
+\subsection{Certificates and a sufficient global tolerance}
+For rational compiled parameters, let $D_*$ be a common denominator of biases, edges, span, and peaks. If every nominal operating path has at most $M$ occupied switches, each positive guard is at least $1/D_*$. Independent parameter changes of magnitude at most
+\begin{equation}
+ \eta=\frac{1}{4D_*(M+2)}
+\label{eq:tolerance}
+\end{equation}
+shift a threshold by at most $(M+2)\eta$ and a two-threshold comparison by at most twice that amount. Every strict guard retains positive margin; induction preserves the same next event and endpoint. This sufficient bound can be conservative.
+
+Infeasibility can also be certified. After choosing signs for the absolute values in \eqref{eq:guard}, the robust feasibility system is linear. A nonnegative combination of its required positive forms that is identically zero gives a Farkas-type contradiction \citep{farkas1902}. Such exact identities are distinct from a numerical solver returning no candidate.
+
+\section{Time-varying displacements and composition limits}
+A static error is fixed during operation. A stronger adversarial model allows each parameter to vary within a bounded displacement from its nominal value. A trace-tube argument applies the guard bounds to every value that can occur before and after an event. If all reachable guards retain positive clearance uniformly, no competing switch becomes eligible and no post-event instability is introduced. The nominal trace is then preserved under the quasistatic instantaneous-switch convention.
+
+For the reciprocal unary compiler, at most five switches are occupied on any operating path and the nominal margin depends only on the chosen pulse and span. Under the specified binary coupling-error model, the threshold perturbation depends on occupied sources, not on the total installed size. This gives a size-independent sufficient error tolerance at fixed $H>\Delta$. It does not follow for a spin convention in which every off coordinate contributes a nonzero field, nor does it cover thermal activation or finite response delays. Supplement Unit~6 states the exact displacement bounds.
+
+Reliability does not compose automatically. Two disconnected modules can each tolerate an error box, yet their possible event windows can overlap. A joint realization then admits simultaneous events even though each module is individually correct. Nominal event ties can be removed by small perturbations; a prescribed positive uncertainty width may leave no such room. Consequently, a state-separating modular minimum theorem for exact parameters is not a robust modular minimum theorem. Supplement Unit~7 gives an explicit obstruction and the corresponding robust separation conditions.
+
+\section{Evidence, limitations, and conclusion}
+The companion includes exact capacity enumeration for small array families, rational witnesses for the compact constructions, common-denominator checks, static perturbation examples, and independent arithmetic checks of potential and guard identities. Logical enumeration and physical trajectory replay are recorded separately. The mathematical bounds do not depend on finite random tests.
+
+Three limits are especially important. The unrestricted exponents in \eqref{eq:gap} do not match. The cubic behavior-capacity theorem does not improve the worst-case arbitrary-table upper bound to a cube root. Finally, bounded static or time-varying parameter displacement is not a complete noise model for a fabricated material.
+
+Within these limits, the resource picture is precise. Switches supply live memory; interactions encode a potentially much larger instruction set; precision determines how much of that instruction set can be distinguished reliably. Compactness can therefore have an unavoidable numerical cost. The explicit capacity family and the robust rounding theorem show that this cost is not always a weakness of a particular compiler. They provide a quantitative basis for comparing hardware-rich, interaction-rich, and precision-rich physical designs.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

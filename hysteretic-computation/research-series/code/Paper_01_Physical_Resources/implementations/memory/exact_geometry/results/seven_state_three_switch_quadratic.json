@@ -1,0 +1,128 @@
+{
+  "kind": "explicit_polynomial",
+  "n": 3,
+  "scale": 32,
+  "low": 0,
+  "highs": [
+    96
+  ],
+  "codes": [
+    3,
+    1,
+    2,
+    4,
+    0,
+    6,
+    7
+  ],
+  "f": [
+    0,
+    0,
+    0,
+    1,
+    4,
+    5,
+    6
+  ],
+  "up": [
+    [
+      {
+        "mask": 0,
+        "coefficient": 129
+      },
+      {
+        "mask": 2,
+        "coefficient": -64
+      },
+      {
+        "mask": 4,
+        "coefficient": -64
+      },
+      {
+        "mask": 6,
+        "coefficient": 128
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 130
+      },
+      {
+        "mask": 1,
+        "coefficient": -64
+      },
+      {
+        "mask": 4,
+        "coefficient": 64
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 131
+      },
+      {
+        "mask": 1,
+        "coefficient": 224
+      },
+      {
+        "mask": 3,
+        "coefficient": -224
+      }
+    ]
+  ],
+  "down": [
+    [
+      {
+        "mask": 0,
+        "coefficient": -191
+      },
+      {
+        "mask": 2,
+        "coefficient": -64
+      },
+      {
+        "mask": 4,
+        "coefficient": -64
+      },
+      {
+        "mask": 6,
+        "coefficient": 128
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -190
+      },
+      {
+        "mask": 1,
+        "coefficient": -64
+      },
+      {
+        "mask": 4,
+        "coefficient": 64
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -189
+      },
+      {
+        "mask": 1,
+        "coefficient": 224
+      },
+      {
+        "mask": 3,
+        "coefficient": -224
+      }
+    ]
+  ],
+  "common_shifts": true,
+  "uniform_span": true,
+  "degree": 2,
+  "global_avalanche_free_guarantee": false,
+  "directed_monomial_support": 7
+}

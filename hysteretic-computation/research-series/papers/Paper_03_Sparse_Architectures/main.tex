@@ -1,0 +1,247 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={Sparse Hysteretic Computation: Universality, Feedback and Architectural Resource Laws},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{Sparse Hysteretic Computation:\\Universality, Feedback and Architectural Resource Laws}
+\begin{abstract}
+The number of physical memory elements does not by itself characterize a computational architecture. Connectivity, feedback, and the expressiveness of each interaction can change the hardware required to realize the same finite-state machine. We give strict scalar-pulse constructions for arbitrary unary maps using at most one incoming and one outgoing connection per hysteron, and general multiple-command constructions with incoming degree two when pulse heights are designed. Incoming degree three suffices for arbitrary distinct prescribed positive heights. We derive sharp worst-case hardware orders for bounded incoming degree and contrast them with unrestricted threshold functions, where the hardware order is $q+\log m$ for $m$ logical states and $q$ commands. Refined unary and growing-alphabet constructions approach the corresponding information limits. Architecture-wide lower bounds show that feedforward networks settle within their dependency depth under repeated command words, while prime periods require sufficiently large feedback components. Finally, an exact minimum characterization for disconnected bounded-size modules expresses hardware cost through physically realizable state-separating factors. The results distinguish memory capacity, local interaction complexity, and the organization of information flow.
+\end{abstract}
+\noindent\textbf{Keywords:} sparse computation; hysterons; feedback; finite-state machines; universality; state encoding.
+
+\section{Introduction}
+A physical network can be inexpensive in one resource and expensive in another. Reducing the number of bistable elements may require more connections, more expressive threshold functions, or feedback through larger parts of the network. Conversely, severe local restrictions can force a computation to be spread across many simple components. The appropriate question is therefore not only how many states a network can store, but how its architecture permits those states to change.
+
+Finite-state implementations by recurrent threshold networks have a substantial mathematical history \citep{horne1993}. Hysteretic realizations introduce additional requirements: a common scalar signal drives all elements, individual events must remain correctly ordered, and the system must return to a reusable encoding after every command. A Boolean circuit that computes the desired transition does not automatically satisfy these conditions. Experimental and transition-graph studies provide physical motivation and inverse-design tools \citep{liu2024,teunisse2025,paulsen2026}, but the resource consequences of sparse wiring require their own constructions and lower bounds.
+
+We study three levels of architecture. At the most expressive level, each hysteron's threshold may depend arbitrarily on the other bits. At the pairwise level, thresholds are affine and incoming degree is bounded. At the structural level, the dependency graph may be acyclic, decomposed into small feedback components, or partitioned into disconnected modules. These restrictions are not interchangeable. A network with one incoming connection can still contain a long directed ring; a reciprocal degree-one network cannot.
+
+The paper develops explicit compilers and architecture-wide obstructions. The constructions establish what is sufficient. The lower bounds identify restrictions that no encoding or uncounted change of coordinates can evade. Exact hardware optimization is treated separately in \citet{paper6}; the present objective is to expose the architectural mechanisms that determine its scale.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{Dependency graphs describe where a threshold may obtain state information. Acyclic graphs impose settling bounds under repeated command words. Directed feedback components can sustain periodic computation. The drawings specify dependency structure, not a particular set of physical coefficients.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Models and resource conventions}
+Let $X$ be a set of $m$ logical states and let $f_1,\ldots,f_q:X\to X$ be the commanded maps. A physical implementation has $N$ binary hysterons, an injective code $\phi:X\to\bits^N$, and one positive pulse $0\to H_s\to0$ for each command. All helpers count toward $N$. At the end of a pulse, the complete configuration is exactly $\phi(f_s(x))$.
+
+In the pairwise model,
+\begin{equation}
+ \ell_i(x)=a_i+\sum_{j\ne i}W_{ij}x_j,
+ \qquad u_i(x)=\ell_i(x)+\Delta,
+\end{equation}
+with one common span $\Delta>0$. Directed interactions permit $W_{ij}\ne W_{ji}$. Incoming degree is the number of nonzero entries in a row of $W$; outgoing degree is the corresponding column count. In the unrestricted model, $\ell_i$ is an arbitrary function of the other bits. The complexity of that function is not represented by its switch count.
+
+Except where stated otherwise, every event is a unique, strictly interior switch, additions occur only on ascent, deletions only on descent, and all post-event and endpoint configurations are stable. We write $W(m,q)$ for the maximum, over labeled $m$-state $q$-command tables, of the minimum switch count in the specified model. A bound on $W$ is a worst-case statement, not a lower bound for every structured table.
+
+\section{Universality with unrestricted threshold functions}
+\label{sec:rich}
+The storage bound $N\ge\ceil{\log_2m}$ ignores the work required to distinguish commands and rewrite memory. Nevertheless, arbitrary threshold functions permit hardware close to that scale.
+
+\begin{theorem}[General hardware order]
+\label{thm:rich}
+For $m\ge2$ and freely designed ordered positive pulse heights,
+\begin{equation}
+ \max\left\{q+1,\ceil{\log_2(m(q+1))}\right\}
+ \le W(m,q)\le q+2\ceil{\log_2m}+1.
+\label{eq:rich}
+\end{equation}
+In particular, $W(m,q)=\Theta(q+\log m)$ in the unrestricted-threshold model.
+\end{theorem}
+The upper construction uses two binary registers and command-stage coordinates. The current state is read before either register is rewritten. A stage coordinate records which pulse height was reached; the destination is transferred into the reusable state register on descent, and temporary coordinates clear. Arbitrary environment-dependent thresholds select the required local actions. Supplement Unit~1 supplies the encoding, thresholds, and strict event schedule.
+
+For the lower bound, command heights are nested: the rising path for a smaller height is a prefix of the path for a larger one. A worst-case command table forces distinct sampled configurations before the different returns. An anchored permutation command prevents arbitrary code choices from independently encoding every table. Counting the necessary baseline and sampled configurations gives the storage-stage term in \eqref{eq:rich}; the switching-stage obstruction gives $q+1$. These arguments count actual configurations and changes, not the length of an informal program.
+
+The theorem identifies a hardware order, but not a cheap physical description. An unrestricted threshold table can itself contain exponentially many entries. Sparse pairwise networks considered below pay in hardware for eliminating that descriptive freedom.
+
+\subsection{Unary maps near the storage limit}
+For one repeated command, functional-graph structure allows a sharper leading coefficient.
+
+\begin{theorem}[Near-information-limit unary realization]
+Every map on $m$ states has a strict common-span realization with
+\begin{equation}
+ N\le \log_2m+O(\log\log m)
+\end{equation}
+using unrestricted other-bit threshold functions.
+\end{theorem}
+The construction separates an address from a small transition tag. Remove one edge from each directed cycle, order the resulting in-trees with heavy children last, and assign addresses so that a successor differs from its source only in a short suffix and a controlled exceptional bit. A reflected Gray encoding converts this locality into a bounded family of source--destination patterns. The number of required tags is polynomial in $\log m$, hence needs only $O(\log\log m)$ additional coordinates. Rising and falling phase markers distinguish the read and rewrite paths, so the threshold tables can realize them consistently. The complete address inequalities and collision argument are given in Supplement Unit~2.
+
+This result concerns every unary functional graph, not only a counter. It also does not provide a bounded-degree or bounded-description-size realization. Those distinctions explain why near-storage hardware and very sparse hardware have different constructions.
+
+\subsection{Growing command alphabets}
+The additive estimate in \eqref{eq:rich} can be sharpened when the command alphabet grows with the state count. Let
+\begin{equation}
+ h_2(t)=-t\log_2t-(1-t)\log_2(1-t)
+\end{equation}
+be binary entropy. Chain encodings of the command stages give an upper bound with an integer $L\ge q-1$ satisfying
+\begin{equation}
+ \binom{L}{\floor{(L-q+1)/2}}\ge m,
+ \qquad N\le\ceil{\log_2m}+L+2.
+\end{equation}
+A corresponding disjoint-set entropy bound yields the same leading order.
+
+\begin{theorem}[Growing-alphabet leading term]
+If $q\to\infty$ and $q/\log_2m\to\alpha$, the limiting leading factor is $1+\lambda$, where $\lambda>\alpha$ solves
+\begin{equation}
+ \lambda h_2\!\left(\frac{1-\alpha/\lambda}{2}\right)=1.
+\end{equation}
+If $q\gg\log m$, then $W(m,q)=q(1+o(1))$.
+\end{theorem}
+For $q\sim\log_2m$, the factor is approximately $2.517615$. Supplement Unit~3 derives the chain packing and the entropy lower bound with their precise asymptotic hypotheses. The fixed-$q$ regime is different and must not be obtained by substituting a constant $q$ into a growing-alphabet limit.
+
+For every fixed $q\ge2$, a variational entropy obstruction gives a leading coefficient strictly greater than the bare storage coefficient. Define
+\begin{equation}
+ F_q=\max\left\{h_2(a)+h_2(w):\begin{array}{l}a,w\ge0,\ a+w\le1,\\
+ (q+1)H(a,w,1-a-w)\ge q[h_2(a)+h_2(w)]\end{array}\right\},
+\end{equation}
+where $H$ is ternary entropy. Then $\liminf W(m,q)/\log_2m\ge2/F_q>1$. The proof chooses a family of permutation commands that prevents large disjoint baseline-on and peak-off sets from avoiding all images simultaneously. Supplement Unit~4 contains the counting and entropy optimization. The exact fixed-alphabet leading constant remains open.
+
+\section{One incoming connection suffices for every unary machine}
+\label{sec:unary}
+The next result is a different form of generality: the local physical rule is extremely simple, but more switches may be used.
+
+\begin{theorem}[One-parent unary compiler]
+\label{thm:oneparent}
+Every unary map on $m$ states with $c$ weak functional-graph components has a strict directed pairwise implementation with
+\begin{equation}
+ N\le2m+\ceil{\log_2c}.
+\end{equation}
+Every switch has at most one incoming and at most one outgoing connection. The interaction graph is a disjoint union of paths, rings, and isolated labels. One fixed pulse $0\to9\to0$ and common span $10$ suffice for all sizes.
+\end{theorem}
+We give the mechanism because it explains how feedback and transient structure enter the architecture.
+
+\subsection{A physical realization of two greedy sweeps}
+Give each dynamic element distinct rising and falling ranks $r_j,d_j\in\{1,\ldots,D\}$ and put
+\begin{equation}
+ u_j=5+\frac{r_j}{D+1},\qquad c_j=2-\frac{d_j}{D+1}.
+\end{equation}
+For a parent $p(j)$, set
+\begin{equation}
+ \ell_j(x)=u_j-10+(c_j-u_j+10)x_{p(j)}.
+\label{eq:oneparent}
+\end{equation}
+A parent-free path root has $\ell_j=u_j-10$. A canonical word has no adjacent occupied parent and child. With parent off, the upper threshold lies in $(5,6)$ and the lower threshold is negative. With parent on, the lower threshold lies in $(1,2)$ and the upper threshold exceeds $11$.
+
+Thus ascent executes, in rising-rank order,
+\begin{equation}
+ x_j\leftarrow x_j\lor\neg x_{p(j)},
+\end{equation}
+and descent executes, in falling-rank order,
+\begin{equation}
+ x_j\leftarrow x_j\land\neg x_{p(j)}.
+\end{equation}
+These are the actual threshold-driven updates, not software operations imposed on the device. A parent turning on cannot force its occupied child off at drive above five; a parent turning off cannot force a new addition at drive below two. Distinct ranks give unique events. Hence the sweeps are strict and aligned.
+
+\subsection{Rings and paths}
+On a ring with forward ordering on both sweeps, any cyclic binary word containing neither $11$ nor $000$ rotates by two positions after a pulse. To verify this, let $R$ be the rising endpoint. The local recurrence gives $R_j=\neg x_{j-1}$; the falling recurrence then gives $y_j=x_{j-2}$. The forbidden patterns ensure both identities at every index, including the cyclic boundary.
+
+For a cycle of length $p\ge3$, use $2p$ switches with word
+\begin{equation}
+ 001001(01)^{p-3}.
+\end{equation}
+Its two double-zero positions cannot be exchanged by an even rotation, so its orbit under rotation by two has length exactly $p$. The alternating word supplies an unused fixed configuration. A four-switch ring with rising order $(0,2,1,3)$ and falling order $(1,0,3,2)$ gives a two-cycle; in least-significant-bit indexing its codes are $2\leftrightarrow8$, with fixed code $5$.
+
+A path can carry a double-zero wall that moves two sites per pulse and eventually disappears into an alternating background. A countdown of height $h$ uses $2h+1$ physical switches. The virtual fixed boundary used to describe the wall is removed in the implementation; the first retained switch is an autonomous SET element. No external fixed bit is hidden in the count.
+
+\subsection{Assembling an arbitrary functional graph}
+Every finite unary map consists of cycles with incoming transient trees. Decompose the transient vertices into heavy paths. A root $a$ receives a countdown whose value at state $x$ is the number of steps until $x$ reaches $a$, or an absent code when it never does. Applying the logical map decrements that countdown or clears its final wall. These coordinates distinguish transient states: when two paths merge at equal distance, a nonheavy branch has its own root coordinate and separates the sources.
+
+For each nontrivial cycle, a ring stores the phase. If $x$ reaches cycle position $j$ after $d$ steps, assign phase $j-d$ modulo the cycle length. One logical step increments that phase, exactly as the ring does. Other rings remain in their fixed words. Finally, $\ceil{\log_2c}$ isolated bits distinguish weak components; their thresholds $-1/2$ and $19/2$ hold either value throughout the pulse.
+
+If there are $t$ transient vertices and $k$ heavy-path roots, their countdowns use $2t-k$ switches. Rings use twice the total size of nontrivial cycles. Adding component labels gives the stated bound. Global ranks preserve every local order, so all events remain unique when the components are combined. This proves Theorem~\ref{thm:oneparent}; Supplement Unit~9 gives the explicit codes and replay implementation.
+
+\begin{corollary}
+The smallest incoming-degree cap universal for finite unary machines is one.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:oneparent} proves sufficiency. Without interactions, a positive pulse either preserves a varying baseline coordinate or sets it to one. The action is idempotent, so a two-cycle cannot be implemented. Thus degree zero is not universal.
+\end{proof}
+The theorem does not establish one-parent universality for several independent commands. Scaling all parameters by $H/9$ realizes any prescribed single positive height $H$, but cannot independently relocate several heights.
+
+\section{Bounded-degree multiple-command computation}
+For several commands, local logic and command selection can be assembled using two or three incoming connections.
+
+\begin{theorem}[Sparse pairwise compilers]
+Every $m$-state $q$-command table has a strict common-span directed pairwise realization with freely designed heights and
+\begin{align}
+ N&\le6m+2mq+3q &&\text{at incoming degree three},\\
+ N&\le4m+2mq+3q+1 &&\text{at incoming degree two}.
+\end{align}
+At arbitrary distinct prescribed positive heights, incoming degree three suffices. Incoming degree two suffices under $H_{\max}<2H_{\min}$.
+\end{theorem}
+The compilers separate source capture, Boolean selection, command discrimination, and descending cleanup. Their gate gadgets have bounded incoming degree and distinct event windows. A stored source is captured before rewriting can affect it; the selected destination survives the clearing stage; all helper registers return to their canonical values. Supplement Units~5--6 give the full directed coefficients, and Unit~8 gives the prescribed-height constructions.
+
+The factor-two condition has a precise interpretation. The two-input source-capture template used in that construction cannot maintain its required event windows outside the stated ratio. This is an obstruction to that template, not a proof that all degree-two architectures fail. Alternative encodings and gadgets remain possible.
+
+\begin{theorem}[Sharp bounded-degree hardware order]
+\label{thm:bounded}
+For each fixed incoming-degree cap $k\ge2$, freely designed command heights, and $m\ge2$,
+\begin{equation}
+ W_k(m,q)=\Theta_k\!\left(q+\frac{mq\log m}{\log(mq)}\right)
+\end{equation}
+in the strict directed pairwise model. In particular, a fixed alphabet with $q\ge2$ has worst-case hardware order $\Theta_k(m)$.
+\end{theorem}
+For the upper bound, encode a transition table by a bounded-fan-in Boolean circuit using the classical Shannon--Lupanov synthesis bound, and replace its gates by sparse physical gadgets with controlled ordering and cleanup. Command routing contributes the additive $q$ term. The physical conversion, rather than the abstract Boolean circuit theorem, is the model-specific step.
+
+For the lower bound, bounded incoming degree limits both the number of dependency graphs and the number of different local threshold behaviors each graph supports. A full-cycle command anchors the state encoding once one root code is chosen, preventing free encodings from absorbing the whole table description. Counting the remaining arbitrary command maps against the number of physical behaviors yields the matching term. Supplement Unit~7 contains the explicit count, including the growing-$q$ regime. Related recurrent-network bounds \citep{horne1993} concern a different operational model and cannot replace this encoding-aware physical argument.
+
+\section{Feedback as a computational resource}
+\label{sec:feedback}
+Acyclic wiring and bounded degree are different restrictions. A degree-one ring has feedback; a dense directed acyclic graph does not.
+
+\begin{lemma}[Autonomous response to a repeated word]
+Fix a finite piecewise-monotone drive word. An isolated hysteron, or a hysteron whose complete input trajectory repeats identically, induces an order-preserving map on its two starting states. Such a map is either identity or constant and is therefore idempotent.
+\end{lemma}
+The same deterministic threshold crossing applied to starting values $0\le1$ cannot reverse their order. Once the two trajectories meet they coincide. The three monotone maps of a two-element chain are identity and the two constants, proving the claim.
+
+\begin{theorem}[Dependency-depth bound]
+\label{thm:dag}
+Let the physical dependency graph be acyclic and have depth $d$, counting a source layer as one. Under repetition of any fixed command word, every trajectory reaches a fixed configuration in at most $d$ repetitions. In particular, a nontrivial periodic orbit is impossible.
+\end{theorem}
+\begin{proof}
+Source switches have identical input trajectories on every repetition and settle after one application of their idempotent return maps. Once all parents of a switch have settled at repetition boundaries, their within-word trajectories also repeat identically. The switch then has an idempotent return map and settles after one further repetition. Induction over a topological layering proves the bound.
+\end{proof}
+A logical chain of 100 states ending at a fixed point has a transient of 99 steps. Any acyclic physical realization therefore needs depth at least 99, and hence at least 99 switches. The unrestricted-threshold construction in Section~\ref{sec:rich} realizes the same task using at most 16 switches when feedback is allowed. Sixteen is an upper bound, not an exact minimum. Both sides allow expressive threshold functions, so the comparison isolates the organizational role of feedback.
+
+\subsection{Feedback-component restrictions}
+Contracting strongly connected components gives an acyclic cascade. Its periods arise from periods inside the components and from their driven responses.
+
+\begin{proposition}[Prime-period obstruction]
+If a repeated command word has a logical orbit of prime length $p$, at least one strongly connected physical component contains at least $\ceil{\log_2p}$ switches.
+\end{proposition}
+\begin{proof}
+Consider the components in topological order along a physical orbit of period $p$. If all preceding components are constant at word boundaries, their within-word drives repeat once per word. The first nonconstant component then has a return cycle of period $p$, since every divisor of the global prime period is either one or $p$. A component with $b$ bits has only $2^b$ states, so $p\le2^b$.
+\end{proof}
+The argument is unaffected by helpers or a nonstandard logical encoding. It does not say that every long composite period needs one component as large as its full logarithm: cascades can combine smaller periods. Supplement Unit~10 develops the corresponding congruence restrictions for command algebras that do not admit nontrivial state quotients.
+
+\section{Minimum hardware from state-separating modules}
+Suppose the architecture is a collection of disconnected physical modules, each with at most $b$ switches, driven by the same command alphabet. A module's state defines a factor of the logical machine: logical states with the same module state must remain equivalent under every command. The factor need not distinguish the whole machine, but the collection of factors must.
+
+\begin{theorem}[Exact modular characterization]
+For the nominal strict model, the minimum switch count among disconnected modules of size at most $b$ is the minimum total cost of a family of physically realizable factors that jointly separates all logical state pairs. If such a realization exists, one exists with at most $b(m-1)$ switches.
+\end{theorem}
+\begin{proof}
+Project any physical realization onto one module. Equal projected states have equal command successors, so this projection defines a transition-compatible factor. Joint injectivity of the whole encoding means that the factors separate all logical state pairs. Their costs sum to the total physical size.
+
+Conversely, choose physical realizations of a separating family of factors with the required common drive contract. Their disjoint union has the correct componentwise transitions and an injective joint code. Strict nominal event ties between independent modules can be removed by sufficiently small parameter changes while preserving the finite collection of positive operational margins. No cross-module coupling is required.
+
+For the ceiling, start with one equivalence class on the logical states. If the current factors do not separate all states, add a factor splitting one remaining class. Every addition increases the number of classes, so at most $m-1$ factors are needed. Each costs at most $b$ switches.
+\end{proof}
+This theorem is not a fast unrestricted minimum algorithm. Enumerating all physically realizable factors can be expensive, and the common drive contract matters. Moreover, nominal tie removal does not preserve an arbitrarily prescribed nonzero error tolerance. Individually robust modules can have overlapping event uncertainty windows; robust composition requires additional margins \citep{paper5}.
+
+\section{Constructive evidence and unresolved boundaries}
+The companion contains implementations for rich-threshold universality, near-capacity unary encoding, fan-in-two and fan-in-three compilers, prescribed-height designs, and the one-parent ring/path compiler. Exact rational replay checks actual event winners, stability after each change, canonical endpoints, and reuse under command sequences. Separate tests compare the one-parent physical dynamics with the Boolean sweep representation.
+
+The unresolved boundaries are specific. Directed one-parent universality for arbitrary multiple commands is not established. The degree-two arbitrary-prescribed-height problem remains open beyond the known ratio regime. The exact fixed-alphabet leading constant for unrestricted thresholds is not determined. Neither a small incoming degree nor a bounded parameter magnitude implies a fixed manufacturing tolerance: increasingly fine event-order spacings can still be required.
+
+\section{Conclusion}
+Sparse hysteretic computation is governed by more than a count of available bits. One-parent networks already realize every unary functional graph, but multiple-command universality uses additional local structure. With bounded incoming degree, arbitrary tables require linear worst-case hardware for fixed alphabets; unrestricted threshold functions reduce this to logarithmic order at the price of descriptive complexity. Feedback can replace substantial hardware, and component structure imposes encoding-independent restrictions on periods and transients.
+
+The modular characterization completes this architectural viewpoint: different pieces of hardware may distinguish different parts of a logical state, provided their factors remain transition-compatible and jointly separate the states. These results provide reusable design laws, while preserving the distinction between a sufficient construction, a sharp asymptotic order, and an exact minimum for an individual task.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

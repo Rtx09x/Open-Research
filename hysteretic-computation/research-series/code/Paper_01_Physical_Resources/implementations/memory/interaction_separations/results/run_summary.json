@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "main_affine_minimum_for_period_10": 6,
+  "main_quadratic_minimum_for_period_10": 5,
+  "model": "strict quasistatic repeated scalar pulse; at most one individual flip per monotonic half-pulse on operating orbit",
+  "exact_matching_enumeration": 60,
+  "exact_even_matchings": 6,
+  "exact_odd_matchings": 54,
+  "complete_fixed_edge_hamilton_cycles": 16,
+  "integer_dual_certificates": 16,
+  "maximum_absolute_dual_residual": 0,
+  "listed_model_audits": 14,
+  "additional_compiler_cycle_audits": 16,
+  "regression_tests_passed": 9,
+  "reset_baseline_stable_states_checked": [
+    21,
+    16
+  ],
+  "exact_verification_dependencies": "Python standard library only",
+  "physical_experiment_performed": false,
+  "independent_human_review_performed": false,
+  "priority_claim": "provisional; documented older-matching-literature gap",
+  "pdf_layout_validation": "11 pages rendered and visually inspected with no clipping or overlap; LaTeX build has no overfull-box warnings"
+}

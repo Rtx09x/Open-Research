@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "counter_reset_constructive": {
+    "lower": 2,
+    "upper": 32,
+    "gap": 30,
+    "exact": false,
+    "source": "pairwise quotient compiler",
+    "refinement_status": "not requested",
+    "supports_examined": null,
+    "events_replayed": 252,
+    "measured_legs_replayed": 12,
+    "minimum_strict_margin": "1/84500",
+    "resources": {
+      "switches": 32,
+      "flips": 29,
+      "degree": 1,
+      "terms": 158
+    }
+  },
+  "counter_reset_cutoff_zero": {
+    "lower": 3,
+    "upper": 32,
+    "gap": 29,
+    "exact": false,
+    "source": "pairwise quotient compiler",
+    "refinement_status": "inconclusive",
+    "supports_examined": 0,
+    "events_replayed": 252,
+    "measured_legs_replayed": 12,
+    "minimum_strict_margin": "1/84500",
+    "resources": {
+      "switches": 32,
+      "flips": 29,
+      "degree": 1,
+      "terms": 158
+    }
+  },
+  "counter_reset_cutoff_sixteen": {
+    "lower": 3,
+    "upper": 3,
+    "gap": 0,
+    "exact": true,
+    "source": "exact threshold search",
+    "refinement_status": "feasible",
+    "supports_examined": 10,
+    "events_replayed": 16,
+    "measured_legs_replayed": 12,
+    "minimum_strict_margin": "25/52",
+    "resources": {
+      "switches": 3,
+      "flips": 2,
+      "degree": 2,
+      "terms": 7
+    }
+  },
+  "constructive_32_states": {
+    "lower": 5,
+    "upper": 116,
+    "gap": 111,
+    "exact": false,
+    "source": "pairwise quotient compiler",
+    "refinement_status": "not requested",
+    "supports_examined": null,
+    "events_replayed": 10752,
+    "measured_legs_replayed": 256,
+    "minimum_strict_margin": "1/141135000",
+    "resources": {
+      "switches": 116,
+      "flips": 42,
+      "degree": 1,
+      "terms": 1044
+    }
+  }
+}

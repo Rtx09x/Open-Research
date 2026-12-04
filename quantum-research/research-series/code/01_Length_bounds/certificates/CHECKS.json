@@ -1,0 +1,59 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python bernstein.py",
+      "result": "passed"
+    },
+    {
+      "command": "python finite_bounds.py --check-prior",
+      "result": "passed",
+      "scope": "Ten finite scalar exclusions, including 31 and 32 at three errors; exact prior-boundary signs."
+    },
+    {
+      "input": "center_121_6.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 13
+    },
+    {
+      "input": "center_161_7.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 15
+    },
+    {
+      "input": "center_207_8.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 17
+    },
+    {
+      "input": "center_259_9.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 19
+    },
+    {
+      "input": "center_319_10.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 21
+    },
+    {
+      "input": "center_383_11.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 23
+    },
+    {
+      "input": "center_453_12.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 25
+    },
+    {
+      "input": "center_59_4.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 9
+    },
+    {
+      "input": "center_85_5.npz",
+      "result": "strict contraction and exact distance",
+      "distance": 11
+    }
+  ]
+}

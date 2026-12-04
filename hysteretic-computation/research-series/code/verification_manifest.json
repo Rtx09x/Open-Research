@@ -1,0 +1,331 @@
+[
+  {
+    "name": "P1_strict",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/strict_unary",
+    "arguments": [
+      "strict_budget_two.py"
+    ]
+  },
+  {
+    "name": "P4_unary",
+    "paper": 4,
+    "directory": "Paper_04_Reciprocal_Computation/implementations/unary_reciprocal",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P4_tables",
+    "paper": 4,
+    "directory": "Paper_04_Reciprocal_Computation/implementations/reciprocal_tables",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P4_reverse",
+    "paper": 4,
+    "directory": "Paper_04_Reciprocal_Computation/implementations/reverse_compiler",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P6_minimization",
+    "paper": 6,
+    "directory": "Paper_06_Synthesis_Complexity/implementations/table_minimization",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P4_circuits",
+    "paper": 4,
+    "directory": "Paper_04_Reciprocal_Computation/implementations/circuit_compiler",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P4_compact",
+    "paper": 4,
+    "directory": "Paper_04_Reciprocal_Computation/implementations/compact_tables",
+    "arguments": [
+      "code/run_all.py",
+      "--extended"
+    ]
+  },
+  {
+    "name": "P5_robust",
+    "paper": 5,
+    "directory": "Paper_05_Capacity_and_Robustness/implementations/robust_synthesis",
+    "arguments": [
+      "code/run_checks.py"
+    ]
+  },
+  {
+    "name": "P7_programs",
+    "paper": 7,
+    "directory": "Paper_07_Stored_Programs/implementations/stored_programs",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P8_interactive",
+    "paper": 8,
+    "directory": "Paper_08_Interactive_Systems/implementations/interactive_systems",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "1_verify.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "interaction_separations/src/verify.py"
+    ]
+  },
+  {
+    "name": "1_test_verifier.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "interaction_separations/src/test_verifier.py"
+    ]
+  },
+  {
+    "name": "1_verify_reset.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "interaction_separations/src/verify_reset.py"
+    ]
+  },
+  {
+    "name": "1_test_memory.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "memory_capacity/src/test_memory.py"
+    ]
+  },
+  {
+    "name": "1_adversarial_raw.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "memory_capacity/src/adversarial_raw.py"
+    ]
+  },
+  {
+    "name": "1_check_run.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "memory_capacity/src/check_run.py"
+    ]
+  },
+  {
+    "name": "P1_geometry_complete",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/memory",
+    "arguments": [
+      "exact_geometry/src/run_all.py"
+    ]
+  },
+  {
+    "name": "1_check_reset.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/reset_kernels",
+    "arguments": [
+      "code/check_reset.py"
+    ]
+  },
+  {
+    "name": "1_check_connected_cover.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/reset_kernels",
+    "arguments": [
+      "code/check_connected_cover.py"
+    ]
+  },
+  {
+    "name": "1_replay.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+    "arguments": [
+      "replay.py"
+    ]
+  },
+  {
+    "name": "1_reset_capacity.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+    "arguments": [
+      "reset_capacity.py"
+    ]
+  },
+  {
+    "name": "1_ordered_alphabet.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+    "arguments": [
+      "ordered_alphabet.py"
+    ]
+  },
+  {
+    "name": "1_activity_frontier.py",
+    "paper": 1,
+    "directory": "Paper_01_Physical_Resources/implementations/ordered_tables",
+    "arguments": [
+      "activity_frontier.py"
+    ]
+  },
+  {
+    "name": "3_autonomous_checks.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/autonomous_checks.py"
+    ]
+  },
+  {
+    "name": "3_check_order_search.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/check_order_search.py"
+    ]
+  },
+  {
+    "name": "3_factor_compression.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/factor_compression.py"
+    ]
+  },
+  {
+    "name": "3_fanin2_compiler.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/fanin2_compiler.py"
+    ]
+  },
+  {
+    "name": "3_fanin3_compiler.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/fanin3_compiler.py"
+    ]
+  },
+  {
+    "name": "3_compact_compiler.py",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/sparse_synthesis",
+    "arguments": [
+      "arbitrary/compact_compiler.py"
+    ]
+  },
+  {
+    "name": "2_digital_input_precision_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/digital_input_precision_checks.py"
+    ]
+  },
+  {
+    "name": "2_amplitude_regions_check.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/amplitude_regions_check.py"
+    ]
+  },
+  {
+    "name": "2_check_clocked_audit.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/check_clocked_audit.py"
+    ]
+  },
+  {
+    "name": "2_fast_bounds_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/fast_bounds_checks.py"
+    ]
+  },
+  {
+    "name": "2_robust_inputs_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/robust_inputs_checks.py"
+    ]
+  },
+  {
+    "name": "2_autonomous_rule_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/autonomous_rule_checks.py"
+    ]
+  },
+  {
+    "name": "2_clocked_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/clocked_checks.py"
+    ]
+  },
+  {
+    "name": "2_replay_pair_clock.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/replay_pair_clock.py"
+    ]
+  },
+  {
+    "name": "2_check_waveform_witness_checks.py",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/scalar_synthesis",
+    "arguments": [
+      "waveform/check_waveform_witness_checks.py"
+    ]
+  },
+  {
+    "name": "P2_waveform_extensions",
+    "paper": 2,
+    "directory": "Paper_02_Scalar_Waveforms/implementations/waveform_extensions",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P3_architectural_limits",
+    "paper": 3,
+    "directory": "Paper_03_Sparse_Architectures/implementations/architectural_limits",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  },
+  {
+    "name": "P5_guard_geometry",
+    "paper": 5,
+    "directory": "Paper_05_Capacity_and_Robustness/implementations/guard_duality",
+    "arguments": [
+      "code/run_all.py"
+    ]
+  }
+]

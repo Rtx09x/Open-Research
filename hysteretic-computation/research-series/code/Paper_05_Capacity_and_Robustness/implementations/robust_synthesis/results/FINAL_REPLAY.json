@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "suites": [
+    {
+      "suite": "check_reciprocal_theorems.py",
+      "exit_code": 0,
+      "seconds": 1.1214341019995118
+    },
+    {
+      "suite": "check_degree_two_toggle.py",
+      "exit_code": 0,
+      "seconds": 14.67219780600044
+    },
+    {
+      "suite": "check_efficient_toggle.py",
+      "exit_code": 0,
+      "seconds": 0.8607865189997028
+    },
+    {
+      "suite": "robust_resources.py",
+      "exit_code": 0,
+      "seconds": 1.2226965089994337
+    },
+    {
+      "suite": "additional_theorems.py",
+      "exit_code": 0,
+      "seconds": 2.0335209129998475
+    },
+    {
+      "suite": "test_robust_limits.py",
+      "exit_code": 0,
+      "seconds": 0.9483272309998938
+    },
+    {
+      "suite": "solver_controls.py",
+      "exit_code": 0,
+      "seconds": 4.767572849000317
+    }
+  ],
+  "seconds": 25.627044867999757,
+  "core_only": false,
+  "notes": "Finite tests accompany analytical proofs. UNKNOWN synthesis results are not exclusions. "
+}

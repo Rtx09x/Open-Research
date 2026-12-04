@@ -1,0 +1,146 @@
+\section{Introduction}\label{introduction}
+
+Parameters chosen on a regular tree can be reused on finite graphs \cite{wl,wl3}. A loss in raw expected cut need not entail a loss in approximation ratio: an odd cycle also reduces the best possible cut. To compare the two effects at arbitrary depth, we quantify the influence of matched boundary spins and charge a shortest odd cycle to an uncut edge. A separate finite-cone calculation deals with squares, which are not covered by the girth hypothesis.
+
+\begin{figure}[ht]\centering\begin{tikzpicture}[x=.78cm,y=.72cm,thick]
+\foreach \r in {0,1}{\draw (0,\r)--(4,\r);\foreach \i in {0,...,4}{\fill (\i,\r) circle (2.2pt);}}\foreach \i in {0,...,4}{\draw (\i,0)--(\i,1);}
+\draw[densely dashed,blue!55!black] (4,1) to[out=30,in=150,looseness=1.4] (0,1);\draw[densely dashed,blue!55!black] (4,0) to[out=-30,in=-150,looseness=1.4] (0,0);
+\begin{scope}[xshift=5.1cm]\foreach \r in {0,1}{\draw (0,\r)--(4,\r);\foreach \i in {0,...,4}{\fill (\i,\r) circle (2.2pt);}}\foreach \i in {0,...,4}{\draw (\i,0)--(\i,1);}\draw[densely dashed,blue!55!black] (4,0)--(4.7,1);\draw[densely dashed,blue!55!black] (4,1)--(4.7,0);\node[right] at(4.7,1){\scriptsize $u_0$};\node[right] at(4.7,0){\scriptsize $v_0$};\end{scope}
+\node at(2,-.85){\small circular closure};\node at(8.55,-.85){\small twisted closure};\end{tikzpicture}\caption{Two closures of the same ladder. The seam joins matching rails in the first case and opposite rails in the second.}\end{figure}
+\section{An all-depth fixed-angle theorem for overlapping shortest odd cycles}\label{an-all-depth-fixed-angle-theorem-for-overlapping-shortest-odd-cycles}
+
+Let \(p\ge1\), \(n=2^p\) and \(L=2p+1\). Let \(G\) be a finite simple cubic graph of girth at least \(L\). Write \(k\) for the maximum number of simple \(L\)-cycles through any one edge, \(M=\operatorname{MaxCut}(G)\), and \(m=|E(G)|\). At any angles with cubic-tree per-edge expectation \(f\ge1/2\), the expected QAOA cut satisfies \[
+F_G \ \ge\ f M+\left(f-\frac{Lk(1-f)}{2^p}\right)(m-M).
+\tag{1}
+\] Consequently the genuine globally tree-optimal angles satisfy the A45 fixed-angle conjecture on all such graphs when \(k\le 2^p f^*/[L(1-f^*)]\), where \(f^*\) is the tree optimum. This allows exponentially growing overlap with depth. For example:
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+Depth
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Girth at least
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Sufficient maximum number of shortest cycles through an edge
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+3 & 7 & 4 \\
+4 & 9 & 6 \\
+5 & 11 & 11 \\
+6 & 13 & 18 \\
+\end{longtable}
+
+The table uses only \(f^*>0.7923\), obtained by padding a certified three-layer circuit with identity layers. Thus any depth-three cubic counterexample has girth at most six or has an edge on \textbf{at least five seven-cycles}. Exact angle optimality does not need to be certified for these conclusions. The companion result allows unrestricted seven-cycle overlaps in a specific angle box. The complete cubic cases at depths one and two are known from earlier work.
+
+\subsection{Opposite boundaries act on separate halves}\label{opposite-boundaries-act-on-separate-halves}
+
+The causal cone of a central edge \(uv\) contains all vertices at distance at most \(p\) from the edge and all edges incident to a vertex at distance below \(p\). The complete rooted binary trees at \(u\) and \(v\) have \(n\) boundary slots on each side. A repeated slot on one side or a non-tree edge internal to the two trees creates a cycle of length at most \(2p\). Hence any admissible cone is obtained by matching some of the opposite boundary slots and identifying each matched pair. The matching size \(h\) counts the \(L\)-cycles through \(uv\). Edges among depth-\(p\) vertices lie outside the causal cone.
+
+The boundary spins enter only diagonal first-layer gates. Their independent fair \(Z\) signs can therefore be conditioned upon, giving a conditional expected cut \(K(x,y)\) for two \(n\)-sign assignments. On the tree, \(f=\mathbb E_{x,y}K(x,y)\). In a graph with boundary identifications, equality of matched signs gives the correct joint distribution for its conditioned cone.
+
+Fix the reference boundary condition with all signs positive. Write \(\phi\) for the corresponding final interior state. Relative to this reference, a change in the left boundary signs inserts a diagonal unitary immediately after the first cost layer, supported on the left parents of depth \(p-1\). Propagate this unitary forward by conjugating through the remaining circuit. Each remaining cost layer grows support by at most one graph edge, since its diagonal two-site gates commute. Mixers do not grow the support. There are \(p-1\) remaining cost layers. In the tree interior this forward cone reaches \(u\) and stays on the left of the central edge. The right-side change likewise stays on the right. These two final relative unitaries can be absorbed into the final local \(Z\) measurements. Thus for every assignment \[
+1-2K(x,y)=\langle A_x\phi,B_y\phi\rangle ,
+\] where \(A_x,B_y\) are Hermitian unitaries supported on opposite halves. Their commuting product has real expectation. This common-state representation retains the finite propagation speed that would be lost if \(K\) were treated as an arbitrary bounded function.
+
+\subsection{Vector Fourier estimate}\label{vector-fourier-estimate}
+
+Write \(U(x)=A_x\phi\), \(V(y)=B_y\phi\), with Walsh coefficients \(U_S,V_T\) indexed by subsets of boundary leaves. The pointwise norms are one, so vector Parseval gives \(\sum_S\|U_S\|^2=\sum_T\|V_T\|^2=1\). If \(D\) is the set of \(h\) matched leaves on the left and \(\pi\) their matching, identifying the paired signs adds exactly the correlation terms \[
+\sum_{\varnothing\ne S\subseteq D}\langle U_S,V_{\pi(S)}\rangle
+\] to the independent-boundary correlation \(\langle U_\varnothing,V_\varnothing\rangle=1-2f\).
+
+The numbers \(\|U_S\|^2\) are constant on rooted-tree automorphism orbits of subsets. Indeed the reference boundary condition and circuit are invariant and relabeling the left inputs conjugates the relative unitary by the same physical permutation. For any one orbit of nonempty subsets the fraction of its subsets contained in \(D\) is at most \(h/n\). To see this, choose a uniform subset in the orbit, then a uniform leaf in that subset. The sampled leaf is uniform over all \(n\) leaves by transitivity, and it must lie in \(D\) whenever the whole subset does. The same reasoning holds on the right.
+
+Cauchy--Schwarz therefore bounds the absolute change in correlation by \[
+\frac hn\sqrt{(1-r^2)(1-s^2)}\le\frac hn(1-rs)\le\frac hn\,2(1-f),
+\] where \(r=\|U_\varnothing\|\), \(s=\|V_\varnothing\|\). The middle inequality follows by squaring and using \((r-s)^2\ge0\). The last uses \(rs\ge|1-2f|\) and \(f\ge1/2\). The per-edge \textbf{cut} loss is half the correlation change, hence at most \(h(1-f)/n\).
+
+Finally, the sum of \(h\) over edges equals \(L\) times the number of \(L\)-cycles. Every such odd cycle contains an uncut edge in any maximum cut, and each uncut edge lies in at most \(k\) such cycles. Summing the local bound and using \(\sum_e h_e\le Lk(m-M)\) proves (1).
+
+The proof also works for a simple regular graph of any degree \(d\ge 2\). Each rooted half then has \(n=(d-1)^p\) boundary slots with a transitive leaf action. Replacing \(2^p\) by \((d-1)^p\) in (1) gives the corresponding same-angle estimate.
+
+\section{Two depth-three fixed-angle results for cubic MaxCut}\label{two-depth-three-fixed-angle-results-for-cubic-maxcut}
+
+Write \(m=|E|\), \(M=\operatorname{MaxCut}(G)\), and \(f(\theta)\) for the expected per-edge cut on the cubic tree at the same six angles. Use \(C=\sum_{uv}(1-Z_uZ_v)/2\), cost evolution \(e^{-i\gamma C}\), and mixer \(e^{-i\beta\sum X}\), in chronological order. At the published cubic depth-three angles in the fixed-angle table, taken as exact decimal radians, interval arithmetic gives
+
+\[
+0.7923983075273 < f(\theta_0) < 0.7923983075274 .
+\]
+
+The table's separately reported AR field is 0.7923980072764281. The A45 problem uses a true global maximizer of the tree functional. The separate all-depth result proves a genuine global-tree-optimizer guarantee under bounded shortest-cycle overlap.
+
+\textbf{Theorem 1.} Every finite simple cubic graph of girth at least seven, at any six angles in the closed coordinate box \(\|\theta-\theta_0\|_\infty\le0.0005\), satisfies \[
+F_G(\theta)\ge f(\theta) M + (f(\theta)-56\epsilon)(m-M)
+\] with \(\epsilon=0.00767\). At the center one can take \(\epsilon=0.000517\). Hence even arbitrary overlaps of seven-cycles preserve the same-angle tree guarantee. The girth-eight case follows directly from tree locality.
+
+\textbf{Theorem 2.} At \(\theta_0\), the same-angle guarantee holds if every two distinct cycles of lengths three through seven have graph distance at least eight between their vertex sets. This permits arbitrarily many short cycles, including triangles and squares. The exact extensive change in the expected cut has the form \[
+F_G(\theta_0)-mf(\theta_0)=\sum_{\ell=3}^7 D_\ell N_\ell,
+\] where \(N_\ell\) counts cycles of length \(\ell\). Certified intervals for the correction per cycle are
+
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Length & Lower & Upper \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+3 & −0.246499 & −0.246498 \\
+4 & 0.144208 & 0.144210 \\
+5 & −0.063539 & −0.063537 \\
+6 & 0.016709 & 0.016711 \\
+7 & −0.003279 & −0.003277 \\
+\end{longtable}
+
+In particular \(F_G-f M\ge\sum_{\ell\ \mathrm{even}}D_\ell N_\ell+\sum_{\ell\ \mathrm{odd}}(f+D_\ell)N_\ell\), because the short odd cycles are edge-disjoint. A single isolated odd cycle decreases the expected cut despite improving the approximation guarantee. The two results establish a fixed numerical lower bound on the optimized-angle ratio of these graph families as well. Global optimality of a tree angle in the certified box and graphs with overlapping shorter cycles remain open in this argument.
+
+\subsection{Boundary matching for girth seven}\label{boundary-matching-for-girth-seven}
+
+The depth-three causal cone of the edge \(uv\) includes all vertices at distance at most three from the edge and all edges incident to a vertex at distance less than three. Root two binary trees at \(u,v\), retaining eight boundary slots on either side. The central edge joins the two roots. An extra edge among internal vertices, or a collision involving an internal vertex, closes a cycle of length at most six. Two equal boundary slots on the same side also close a cycle of length at most six. Consequently the only allowed changes to the independent tree boundary are identifications along a partial matching from left slots to right slots. Each matched pair makes exactly one seven-cycle through \(uv\), and each seven-cycle through \(uv\) gives such a pair. An edge can lie in at most eight seven-cycles.
+
+Each boundary spin enters only diagonal first-layer cost gates. Conditional on its initial \(Z\)-basis value its effect is classical, and the independent \(|+\rangle\) boundary spins are independent fair signs. Write \(K(x,y)\) for the expected central cut when conditioned on the two eight-spin vectors. In the binary Fourier expansion of \(K\), the independent tree selects only the constant term. A matching of size \(h\) additionally selects exactly those coefficient pairs \((S,\pi(S))\) with nonempty \(S\) a subset of the matched slots. Let \(L_s=\max(0,\max_{|S|=|T|=s}-\widehat K(S,T))\). The loss relative to the tree is bounded by \[
+\sum_{s=1}^8 {h\choose s} L_s\le h\epsilon,\qquad
+\epsilon=\tfrac18\sum_{s=1}^8 {8\choose s} L_s .
+\] The inequality uses \({h\choose s}/h\le {8\choose s}/8\) for \(1\le h\le8\). Summing over central edges makes \(\sum h=7N_7\). Pick a maximum cut. Each seven-cycle contains an uncut edge, each uncut edge occurs on at most eight seven-cycles, and therefore \(7N_7\le56(m-M)\). This proves the stated lower bound once the Fourier estimate is checked.
+
+\subsection{Transfer calculation and calculation}\label{transfer-calculation-and-calculation}
+
+At an internal vertex take a history \(h=(k_1,k_2,k_3,b_1,b_2,b_3)\in\{\pm1\}^6\) with ket and bra coordinates before each mixer. Let \(U_j(a,b)=\langle b|e^{-i\beta_j X}|a\rangle\). Its weight before the final mixer is \[
+w'(h)=\tfrac12\prod_{j=1}^2 U_j(k_j,k_{j+1})\overline{U_j(b_j,b_{j+1})}.
+\] For an unmeasured vertex use \(w=w'\mathbf1_{k_3=b_3}\). For a central vertex use \(u=w'\sum_z z U_3(k_3,z)\overline{U_3(b_3,z)}\). Pair interaction is the symmetric complex matrix \[
+E_{hh'}=\exp\big(\tfrac i2\sum_j\gamma_j (k_j k'_j-b_j b'_j)\big).
+\] These expressions follow by inserting the computational basis between circuit layers. On the depth-three cone one may run the entire circuit on its internal subgraph and keep only the first cost gate incident to each boundary spin, by backward cancellation of gates disjoint from the evolving observable.
+
+A boundary slot has Fourier coefficients \(\cos a,i\sin a\), \(a=\gamma_1(k_1-b_1)/2\), as functions of its parent's history. Combine two branch vectors \(x,y\) into \(E(wxy)\), with pointwise product. At the root use \(v_S=uxy\) without propagation. For nonconstant masks the cut coefficient is \(-\operatorname{Re}(v_S^{\mathsf T}Ev_T)/2\). For zero masks add \(1/2\). Binary child exchanges give only 21 inequivalent masks out of 256 on each side. The boundary checker encloses all equal-size coefficient pairs using python-flint Arb at 128-bit precision. The tree uses 30 spins and 29 edges. Centering each cost term to \(-ZZ/2\), the commutator norm gives \(|f(\theta)-f(\theta_0)|\le 3(2\cdot30+29)\|\theta-\theta_0\|_\infty\). This keeps \(f>0.65\) on the angle box, while \(56\epsilon<0.43\) there.
+
+For Theorem 2, a breadth-first spanning tree grown simultaneously from the two ends of the observed edge (retaining that edge) turns every additional edge into a fundamental cycle of length at most seven. Its cone has diameter at most seven. Thus the stipulated separation makes each causal cone a tree or unicyclic. A cone containing a cycle with length \(\ell\) agrees with the corresponding cone of the infinite cubic graph having just that cycle. For an edge on the cycle there are \(\ell\) positions. For an edge pointing outwards at distance \(d\) from its nearest endpoint to the cycle there are \(\ell 2^d\) positions with \(2d+\ell\le6\). This inequality says that all cycle edges meet a vertex of depth strictly below three. The simple tree branches give precisely these counts because identification in this active neighborhood creates a second fundamental short cycle. More explicitly one can count the outward positions by starting nonbacktracking rays from cycle vertices. Each such radius-admissible ray ends in a cone containing the chosen cycle. A self-collision, two rays reaching the same directed edge, or another approach to that cycle would give a second short cycle in that cone or a short cycle meeting the original cycle. Both are precluded by the separation. Outside those positions the edge gets the tree value.
+
+\section{Overlapping squares: circular and twisted ladders}\label{overlapping-squares-circular-and-twisted-ladders}
+
+Form two rails with \(m\) vertices each and join the corresponding vertices by rungs. Close the rails separately or interchange them at the seam. Include the twisted \(m=2\) graph \(K_4\) and otherwise assume \(m\ge3\). Use chronological cost and mixer angles
+
+\[\begin{aligned}\gamma&=(.4220840819023261,.7984127540558412,.9370887965673924),\\\beta&=(.608757260014991,.45927530900125874,.23539562255067184).\end{aligned}\]
+
+\textbf{Theorem.} At these exact decimal angles the expected fraction of the maximum cut exceeds \(0.8217\) for every graph in these two families and \(0.8235854\) for \(m\ge9\).
+
+\textbf{Proof.} The circular even and twisted odd ladders are bipartite, with maximum \(3m\). In the other cases it is \(3m-2\). Alternating a coloring along the rails with opposite colors on rungs misses just two seam edges. An odd circular ladder has two edge-disjoint odd cycles. In the even twisted case the outer rail cycle has an even number of uncut edges. If there is none, antipodal rung ends have the same color and at least two rungs are uncut. This proves the denominator including the four-vertex case.
+
+Write \(a,b\) for the expectations at a rail edge and a rung. Each is constant on its edge orbit, giving expected cut \(m(2a+b)\). At depth three the edge observable depends only on its radius-three neighborhood. For \(m\ge9\) every active cone agrees with that of the unwrapped ladder: even a rail edge spans only the consecutive columns \(-3\) through 4. Thus only 15 finite simple cubic representatives require evaluation, including the two saturated cones. The smallest certified lower endpoint is attained for the six-rung circular ladder. Large nonbipartite graphs have no worse ratio than the unwrapped bipartite raw value because their denominator is less than \(3m\).
+
+For completeness the calculation uses dyadic state amplitudes on grid \(S=2^{48}\). Cost phases multiply each coefficient by \(\exp(-i\gamma\operatorname{cut}(x))\); mixers couple successive pairs differing on one site. Rational Taylor polynomials through degree 220 and remainder \(|x|^{221}/221!\) enclose sine and cosine. After each multiplication the complex components are rounded to the grid. For dimension \(D\) one stage gives error recurrence \(e'\le(1+2/S)e+(3+\lfloor\sqrt{2D}\rfloor)/S\). The starting error is at most \((1+\lfloor\sqrt D\rfloor)/S\). A projector expectation differs by at most \(e(2+e)\) from the fixed-point estimate. These bounds give the exact rational enclosures in the companion table. \(\square\)
+
+The result is an expected quality guarantee, not a probability of sampling a maximum cut. The maximum cut on these families is classically known: no quantum speedup follows. It is the overlap of short cycles, not the difficulty of their classical optimization, that makes these examples relevant to the fixed-angle conjecture.
+
+\section{Stability under simultaneous angle variation}\label{stability-under-simultaneous-angle-variation}
+
+The comparison to the cubic tree survives perturbing all six parameters in the closed coordinate box of radius \(1/400\). This statement compares the graph and tree at the \emph{same perturbed angles}, not every graph against the unperturbed center value. For each edge cone let \(a_j\) count active edges for a cost angle, or twice the number of active vertices for a mixer angle, in its backward light cone. The tree vector is \((29,13,5,28,12,4)\). The nonconstant part of the cut observable has norm \(1/2\). Bounding each differentiated conjugation by twice its centered generator norm gives a directional second derivative at most \((\sum_j a_j|u_j|)^2/2\) along \(u\). Thus the multivariate Taylor remainder at coordinate radius \(r\) is at most \(r^2(\sum a_j)^2/4\). Central differences at \(\pm h\), \(h=1/1500\), bound the magnitude of each first derivative by the enclosed central slope plus \(a_j^2h/4\). Applying the resulting box bounds to the two edge orbits and the tree gives a positive margin for every finite representative. The certificate uses dyadic complex disks for tree messages and bounded integer arithmetic for the ladder states.
+
+A separate angle-sensitive estimate applies to the matched boundary at arbitrary depth. At maximum propagation distance the variation of a root measurement under reversal of one leaf sign is bounded by \(2s_p\), where \(s_p=\prod_{j=1}^p|\sin\gamma_j\sin(2\beta_j)|\). To reach the leaf requires traversing the unique path in every layer. At each newly reached vertex the arriving operator carries \(Z\) there: only its transverse mixer term, of norm multiplier \(|\sin(2\beta_j)|\), can spread through the next diagonal cost edge. Its term containing the child \(Z\) has multiplier \(|\sin\gamma_j|\). Conjugations on side branches do not increase operator norm, and a missed step cannot catch up. Taking a difference of the two final signs gives the factor two. Parseval therefore bounds the squared Fourier mass containing any fixed leaf by \(s_p^2\). Cauchy--Schwarz on a matching of \(h\) leaves bounds the per-edge cut loss by \(hs_p^2/2\). Charging odd cycles as before yields \(F_G\ge fM+[f-(2p+1)ks_p^2/2](m-M)\). At depth three, \(k\le8\). In a radius-0.012 box about the displayed angles, \(28s_p^2<0.228\); the tree expectation is at least \(0.7923983-91(0.012)/2>0.246\). The derivatives used here follow from the same centered generator norms. This gives a sufficient comparison throughout the larger box for the girth-seven graph class, not an assertion that a global tree optimizer lies there.
+
+\section{Discussion}\label{discussion}
+
+The result concerns expected cut quality at specified settings. It supplies no quantum speed advantage on families whose maximum cut is classically known.

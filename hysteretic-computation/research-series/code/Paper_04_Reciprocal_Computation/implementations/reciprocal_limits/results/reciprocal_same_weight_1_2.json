@@ -1,0 +1,118 @@
+{
+  "problem": {
+    "table": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        2,
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "reciprocal": true,
+    "span": 1,
+    "encoding": [
+      1,
+      2
+    ]
+  },
+  "result": {
+    "status": "sat",
+    "reason": null,
+    "n": 4,
+    "build_seconds": 0.0015438430000358494,
+    "total_seconds": 0.1333218089998809,
+    "formula_bytes": 73957,
+    "witness": {
+      "n": 4,
+      "span": "1",
+      "biases": [
+        "-1/4",
+        "-1/56",
+        "8/7",
+        "3/4"
+      ],
+      "encoding": [
+        1,
+        2
+      ],
+      "terms": [
+        [
+          0,
+          2,
+          "59/56"
+        ],
+        [
+          0,
+          8,
+          "11/56"
+        ],
+        [
+          1,
+          1,
+          "59/56"
+        ],
+        [
+          1,
+          4,
+          "-1/8"
+        ],
+        [
+          1,
+          8,
+          "1/14"
+        ],
+        [
+          2,
+          2,
+          "-1/8"
+        ],
+        [
+          2,
+          8,
+          "-5/28"
+        ],
+        [
+          3,
+          1,
+          "11/56"
+        ],
+        [
+          3,
+          2,
+          "1/14"
+        ],
+        [
+          3,
+          4,
+          "-5/28"
+        ]
+      ]
+    },
+    "independent_replay": {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/56",
+      "recorded_traces_checked": false
+    }
+  }
+}

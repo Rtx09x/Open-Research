@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={draw,rounded corners=2pt,minimum height=10mm,text width=27mm,align=center}]
+\node[box] (p) at (0,0) {Resident program};
+\node[box] (x) at (0,-1.5) {Current state};
+\node[box] (d) at (3.8,1) {Two-symbol\\instruction decoder};
+\node[box] (e) at (3.8,-0.75) {Interpreter and\\work registers};
+\node[box] (y) at (7.6,-0.75) {Buffered next state};
+\draw[->] (p)--(e);\draw[->] (x)--(e);\draw[->] (d)--(e);\draw[->] (e)--(y);
+\draw[->] (y.south)--++(0,-0.7)-|node[pos=0.25,below]{commit}(x.south);
+\end{tikzpicture}

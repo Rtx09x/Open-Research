@@ -1,0 +1,141 @@
+{
+  "certificate_copies_verified": 708,
+  "distinct_certified_systems": 705,
+  "distinct_statuses": {
+    "feasible": 341,
+    "infeasible": 364
+  },
+  "unresolved_discovery_proposals": [],
+  "feasible_small_types_classified": 326,
+  "fixed_returning_excursion_witnesses": 6,
+  "lower_dimension_codes_covered": 12,
+  "lower_dimension_phase_systems_covered": 192,
+  "interaction_order_separations_through_seven": [
+    {
+      "f": [
+        0,
+        0,
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "unrestricted": 3,
+      "affine": 4
+    }
+  ],
+  "explicit_final_models": [
+    {
+      "file": "seven_state_three_switch_quadratic.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 7,
+      "scale": 32,
+      "margin": 30,
+      "min_span": 320,
+      "band_gap": 30
+    },
+    {
+      "file": "seven_state_four_switch_affine.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 7,
+      "scale": 80,
+      "margin": 157,
+      "min_span": 1282,
+      "band_gap": 160
+    },
+    {
+      "file": "seven_state_five_switch_two_term.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 7,
+      "scale": 48,
+      "margin": 45,
+      "min_span": 288,
+      "band_gap": 47
+    },
+    {
+      "file": "sparse_100_counter.json",
+      "global_model_valid": true,
+      "global_validation_method": "symbolic cancellation of identical branch shifts",
+      "designated_operation_valid": true,
+      "trials": 100,
+      "scale": 808,
+      "margin": 708,
+      "min_span": "12",
+      "min_span_units": "unscaled field units"
+    },
+    {
+      "file": "reset37_11bits_degree1.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 37,
+      "scale": 96,
+      "margin": 85,
+      "min_span": 1536,
+      "band_gap": 86
+    },
+    {
+      "file": "reset37_11bits_degree2.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 37,
+      "scale": 96,
+      "margin": 85,
+      "min_span": 960,
+      "band_gap": 86
+    },
+    {
+      "file": "reset37_11bits_degree3.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 37,
+      "scale": 96,
+      "margin": 85,
+      "min_span": 768,
+      "band_gap": 86
+    },
+    {
+      "file": "reset37_11bits_degree6.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 37,
+      "scale": 96,
+      "margin": 85,
+      "min_span": 576,
+      "band_gap": 86
+    },
+    {
+      "file": "cycle_n6_q15_d1_c0_u0_p1_completed.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 15,
+      "scale": 560,
+      "margin": 1003,
+      "min_span": 26316,
+      "band_gap": 1120
+    },
+    {
+      "file": "cycle_n7_q35_d2_c1_u1_p1_completed.json",
+      "global_model_valid": true,
+      "global_validation_method": "all-environment enumeration",
+      "designated_operation_valid": true,
+      "trials": 35,
+      "scale": 640,
+      "margin": 1019,
+      "min_span": 186883,
+      "band_gap": 1280
+    }
+  ],
+  "seconds": 4.985066233999532
+}

@@ -1,0 +1,6 @@
+# Required only for symbolic-solver controls if no system libz3 is present:
+z3-solver>=4.8
+# Required only to REGENERATE numerical discovery/dual certificates, not replay them:
+numpy>=1.24
+scipy>=1.10
+sympy>=1.11

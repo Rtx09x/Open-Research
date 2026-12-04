@@ -1,0 +1,31 @@
+{
+  "cascade": {
+    "status": "PASS",
+    "abstract_cascades": 1500,
+    "orbits_checked": 4023,
+    "largest_period_found": 9,
+    "scope": "abstract triangular finite-state controls with singleton reset maps; not hysteron construction tests"
+  },
+  "weighted_residual": {
+    "status": "PASS",
+    "exact_weighted_residual_identities": 10320,
+    "enabled_flip_bounds": 6207
+  },
+  "module_cover": {
+    "status": "PASS",
+    "independent_profiles": 4,
+    "independent_exact_minimum": 3,
+    "paired_exact_minimum": 2,
+    "note": "cover DP over explicit independent library plus independently verified 2-bit profile; no complete general LP-library generator implemented"
+  },
+  "compact_chain": {
+    "status": "PASS",
+    "logical_states": 100,
+    "unrestricted_table_switches": 16,
+    "feedforward_lower_bound": 99,
+    "pulses_independently_replayed": 100,
+    "events_independently_replayed": 1796,
+    "threshold_entries": 1793,
+    "scope": "feedback-allowed high-order threshold tables; NOT a 16-bit pairwise result and NOT a 16-bit optimality claim"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "name": "five_hysteron_three_body_decimal",
+  "n": 5,
+  "degree": 2,
+  "low": "0",
+  "high": "13",
+  "a": [
+    "1201/100",
+    "601/50",
+    "1203/100",
+    "301/25",
+    "241/20"
+  ],
+  "b": [
+    "-199/100",
+    "-99/50",
+    "-197/100",
+    "-49/25",
+    "-39/20"
+  ],
+  "terms": [
+    [
+      {
+        "mask": 6,
+        "coefficient": "4"
+      },
+      {
+        "mask": 10,
+        "coefficient": "4"
+      },
+      {
+        "mask": 18,
+        "coefficient": "0"
+      },
+      {
+        "mask": 12,
+        "coefficient": "0"
+      },
+      {
+        "mask": 20,
+        "coefficient": "2"
+      },
+      {
+        "mask": 24,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 5,
+        "coefficient": "2"
+      },
+      {
+        "mask": 9,
+        "coefficient": "0"
+      },
+      {
+        "mask": 17,
+        "coefficient": "2"
+      },
+      {
+        "mask": 12,
+        "coefficient": "4"
+      },
+      {
+        "mask": 20,
+        "coefficient": "0"
+      },
+      {
+        "mask": 24,
+        "coefficient": "4"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "0"
+      },
+      {
+        "mask": 9,
+        "coefficient": "2"
+      },
+      {
+        "mask": 17,
+        "coefficient": "4"
+      },
+      {
+        "mask": 10,
+        "coefficient": "2"
+      },
+      {
+        "mask": 18,
+        "coefficient": "4"
+      },
+      {
+        "mask": 24,
+        "coefficient": "0"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "2"
+      },
+      {
+        "mask": 5,
+        "coefficient": "4"
+      },
+      {
+        "mask": 17,
+        "coefficient": "0"
+      },
+      {
+        "mask": 6,
+        "coefficient": "0"
+      },
+      {
+        "mask": 18,
+        "coefficient": "2"
+      },
+      {
+        "mask": 20,
+        "coefficient": "4"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "4"
+      },
+      {
+        "mask": 5,
+        "coefficient": "0"
+      },
+      {
+        "mask": 9,
+        "coefficient": "4"
+      },
+      {
+        "mask": 6,
+        "coefficient": "2"
+      },
+      {
+        "mask": 10,
+        "coefficient": "0"
+      },
+      {
+        "mask": 12,
+        "coefficient": "2"
+      }
+    ]
+  ],
+  "path": [
+    3,
+    7,
+    6,
+    14,
+    12,
+    13,
+    5,
+    21,
+    17,
+    25,
+    9,
+    11,
+    10,
+    26,
+    24,
+    28,
+    20,
+    22,
+    18,
+    19
+  ],
+  "convention": "plus-sign polynomial shifts; degree k uses up to k+1-body effects",
+  "initialization": "Prepare path[0] at low; reset is not part of the target FSM."
+}

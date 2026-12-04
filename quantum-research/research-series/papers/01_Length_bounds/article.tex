@@ -1,0 +1,240 @@
+\section{Introduction}\label{introduction}
+
+A construction and a lower bound have different burdens of proof. A single complex code contradicts a proposed universal minimum; a failed search, even over many symmetries, excludes nothing outside the searched family. We use the Knill--Laflamme condition to prove existence and the intrinsic spin transform to prove impossibility. This distinction is especially important for the minimum-length proposal of Bond et al.~\cite{bond}: a regularity constraint on the successful construction is not a lower bound on every code.
+
+\section{Physical conditions at four errors}\label{physical-conditions-at-four-errors}
+
+For a normalized Dicke basis let \(u,v\) denote the two logical amplitude vectors. Splitting off \(s=2t\) particles gives the reduced transition matrices
+
+\[G^{uv}_{ab}=\sqrt{\binom sa\binom sb}\sum_{l=0}^{n-s}\binom{n-s}{l}\frac{\bar u_{l+a}v_{l+b}}{\sqrt{\binom n{l+a}\binom n{l+b}}}.\]
+
+Equality of the two diagonal blocks and vanishing of the cross block express scalar compression on the labelled subset. Symmetry gives the same condition on every subset, and weight-\(2t\) detection is equivalent to arbitrary \(t\)-error correction by the error-product criterion \cite{kl}. For odd \(n\) set \(v_w=(-1)^w\bar u_{n-w}\). The reflected pair is orthogonal, and the independent reduced-matrix equations are those with \(a+b<s\); use only \(a\le b\) for the Hermitian difference block. Split complex rows into real and imaginary parts. With normalization this gives \(3t(2t+1)+1\) quadratic equations in \(2(n+1)\) real coordinates.
+
+At \(t=4\) the system has an exact zero at length 59. Its distance is nine, contradicting the proposed length 61. To certify existence write \(F_i(x)=\sum_{j\le k}c_{ijk}x_jx_k-e_i\). For a dyadic center \(x_0\), let \(B\) be a dyadic right-inverse proposal for \(DF(x_0)\), and \(w_j=\sum_l|B_{jl}|\). Bound
+
+\[Y\ge\|F(x_0)\|_\infty,\quad Z\ge\|I-DF(x_0)B\|_\infty,\quad L\ge2\max_i\sum_{j\le k}|c_{ijk}|w_jw_k.\]
+
+If \(Y/\rho+Z+L\rho<1\), the map \(y\mapsto y-F(x_0+By)\) is a contraction of the closed radius-\(\rho\) cube into itself. At its fixed point the physical equations hold exactly. The certificate uses integer square roots to enclose the physical coefficients. A nonzero diagonal test at weight \(2t+1\), throughout the resulting enclosure, gives exact distance. The same test applies to the eight larger examples below. Numerical coordinates alone would not prove existence.
+
+At \(t=4,5,6,7,8\) the unrestricted lower floors are respectively 52, 75, 102, 134 and 171. Finite enumerator certificates exclude the last missing lengths by testing a strict dual inequality against every nonnegative rank distribution of prescribed mass. The higher asymptotic bound and these finite exclusions do not rely on time reversal of the logical plane. The known two-error example at 19 qubits and Zhang's separate optimality report \cite{aab,zhang19} should be distinguished from the counterexamples at radii four and above.
+
+\section{Exact finite codes in the odd-length Kramers family}\label{exact-finite-codes-in-the-odd-length-kramers-family}
+
+Encode one logical qubit in the symmetric subspace of \(n\) physical qubits. The two basis vectors are \(u,\Theta u\), where \(u\) is a unit vector in the Dicke weight basis and \((\Theta u)_w=(-1)^w\overline{u_{n-w}}\). For odd \(n\), \(\Theta^2=-I\) and these vectors are orthonormal. The following cases attain the smallest odd length at which the defining equations can have a full-row-rank derivative at a solution.
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+Errors \(t\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Length \(n\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Exact distance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Dimension after rotations and logical frame changes
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+5 & 85 & 11 & 0 \\
+6 & 121 & 13 & 3 \\
+7 & 161 & 15 & 2 \\
+8 & 207 & 17 & 1 \\
+9 & 259 & 19 & 0 \\
+10 & 319 & 21 & 3 \\
+11 & 383 & 23 & 2 \\
+12 & 453 & 25 & 1 \\
+\end{longtable}
+
+\subsection{Physical equations and orbit dimension}\label{physical-equations-and-orbit-dimension}
+
+On symmetric states, the compressions of all operators supported on at most \(2t\) sites span the spin tensors of ranks \(0\) through \(2t\). Indeed each local Pauli factor transforms as rank one, so compression cannot produce a higher rank. Conversely \(J_+^k\), a sum of products on \(k\) distinct sites, is a highest-weight operator of rank \(k\), and collective rotations generate that rank. Each rank occurs once in the operator space of the spin-\(n/2\) representation. Scalar compression onto the logical space is the error-detection condition through weight \(2t\). Products of two errors of weight at most \(t\) obey it, giving correction of arbitrary \(t\)-site errors.
+
+In a real Hermitian basis of rank \(k\), time reversal acts with sign \((-1)^k\). One can see this from symmetric traceless products of \(k\) collective spin components. The compression of a Hermitian operator even under time reversal to a Kramers pair is scalar. The compression of an odd operator \(H\) is traceless Hermitian, and vanishes precisely when the three real numbers \[
+ \langle u,Hu\rangle,\qquad
+ \Re\langle\Theta u,Hu\rangle,\qquad
+ \Im\langle\Theta u,Hu\rangle
+\] vanish. Adding the unit-norm equation gives \(M=3\sum_{k=1,3,\ldots,2t-1}(2k+1)+1=3t(2t+1)+1\) real quadratic equations on \(2(n+1)\) real coordinates. The independent physical certificate obtains these constraints directly by requiring equality of the two reduced states on \(2t\) sites and zero logical coherence there.
+
+At a solution, changing the Kramers frame within the same code gives the three independent tangents \(iu,\Theta u,i\Theta u\). The three collective-rotation tangents \(iJ_xu,iJ_yu,iJ_zu\) lie orthogonal to the code by rank-one detection and time reversal. Any nonzero real combination of the three spin generators has the spectrum of a nonzero multiple of \(J_z\) and is invertible for odd \(n\). The six real directions are independent. At a full-row-rank zero the implicit function theorem therefore requires \[
+ 2(n+1)\ge M+6=3t(2t+1)+7.
+\] Rounding to the smallest admissible odd \(n\) gives the lengths in the table. Subtracting \(M+6\) from \(2(n+1)\) gives the listed local dimensions. This statement covers regular solutions of these particular equations.
+
+\subsection{Validating a code from a numerical center}\label{validating-a-code-from-a-numerical-center}
+
+The spin-tensor checker builds a Hilbert--Schmidt-normalized tensor on the top diagonal of rank \(k\) using positive entries \[
+ (T_{k,k})_{w+k,w}=
+ \sqrt{\binom{w+k}{k}\binom{n-w}{k}\big/\binom{n+k+1}{2k+1}}.
+\] This is the normalized collective raising power. Vandermonde's identity proves the norm. The other bands follow by normalized commutation with \(J_-\). For \(q>0\), the symmetric and imaginary antisymmetric Hermitian combinations have Hilbert--Schmidt norm one. With \(q=0\) these give \(2k+1\) real basis elements. The search uses a separate tridiagonal spin-Casimir representation to propose coordinates.
+
+Write \(x=(\Re u,\Im u)\), \(F(x)\) for the quadratic equations and \(x_0\) for the exact dyadic values stored in the center. The program chooses a real matrix \(B\) by numerical QR and interprets its entries as exact dyadics. Each component of the bilinear second derivative of \(F\) has absolute value at most \(2\|v\|_2\|w\|_2\) on directions \(v,w\). This follows from \(\|H\|_{\rm op}\le\|H\|_{\rm HS}=1\), the norm-preserving antiunitarity, and Cauchy--Schwarz. The norm equation has the same bound.
+
+Let \(\beta^2=\sum_i(\sum_j|B_{ij}|)^2\), bounding the square of the norm of \(B\) from \(\ell_\infty\) to \(\ell_2\). In the closed parameter cube \(\|y\|_\infty\le r\), the map \(y\mapsto y-F(x_0+By)\) has Lipschitz constant at most \[
+ q=\|I-DF(x_0)B\|_\infty+2\beta^2r .
+\] The checker verifies \(\|F(x_0)\|_\infty/r+q<1\) using outward-rounded Arb arithmetic. Banach's theorem gives an exact zero \(x_0+By_*\) and \(\|I-DF(x_0+By_*)B\|_\infty<1\) proves regularity. A small floating-point residual alone would not imply either conclusion.
+
+The physical calculation independently uses binomial Dicke reductions, exact polynomial coefficient enclosures, a frozen dyadic preconditioner and a contraction. It then identifies a matrix entry where the two logical reduced states on \(2t+1\) qubits differ \emph{throughout its root enclosure}. This proves the exact distances in the table.
+
+\section{A sharper unrestricted length bound at every error radius}\label{a-sharper-unrestricted-length-bound-at-every-error-radius}
+
+For any positive integer \(t\), the minimum length of a complex rank-two code in the fully symmetric qubit sector correcting \(t\) arbitrary errors satisfies
+
+\[
+\boxed{\displaystyle n_{\min}(t)\ \ge\ 1+
+\left\lfloor\frac{1{,}000{,}000(2t+1)(2t+2)}{1{,}813{,}801}\right\rfloor.}
+\]
+
+This gives \textbf{88,876 qubits at 200 errors}, compared with 88,817 from the previous uniform bound. At 1,000 errors it gives 2,208,623, an increase of 1,459. Its unrestricted asymptotic lower coefficient is
+
+\[
+ \liminf_{t\to\infty}\frac{n_{\min}(t)}{t^2}
+ \ge \frac{4{,}000{,}000}{1{,}813{,}801}=2.205313592836259\ldots .
+\]
+
+The triangular lattice realizes the limiting moment equations at coefficient \(4\sqrt3/\pi=2.20531558\ldots\), within \(1.99\times10^{-6}\) of this certificate. The true optimum can exceed that method ceiling. At three errors the scalar exclusions below give $33\le n_{\min}(3)\le37$. The sharper proposed floor 35 requires additional three-copy inequalities at 33 and 34; without their coefficient arrays the stronger finite exclusion is not established by the present argument.
+
+\subsection{The two polynomial inequalities}\label{the-two-polynomial-inequalities}
+
+Put \(d=2t+1\), \(D=1813801/10^6\) and \(x_\ell=\ell(\ell+1)/n\). Use the finite spin polynomials
+
+\[
+ U_h^{(n)}(x)=\frac{\prod_{r=0}^{h-1}(x-r(r+1)/n)}
+ {h!\prod_{r=0}^{h-1}(1-r/n)},\qquad
+ E_j=\sum_{h=0}^j(-2)^h\binom jh U_h^{(n)} .
+\]
+
+The exact spin transform \(T_n E_j=(-1)^jE_j\) gives two probability measures \(\mu,\nu\) on the physical ranks, with \(\operatorname{supp}\nu\) in ranks \(\ell\ge d\) and \(\mathbb E_\nu p=\mathbb E_\mu(2T_n-I)p\) for every polynomial of degree at most \(n\). Thus \(p>0\) on the logical ranks together with \(q=(I-2T_n)p>0\) on all ranks excludes the length. Both measures come from the actual code's ordinary spin enumerators.
+
+For every \(n\ge5000\) the same pair of integer arrays \(A,B\), each of length 18, gives
+
+\[
+ p_n(x)=\sum_{j=0}^{17}(A_j+(5000/n)B_j)E_j(x),\quad
+ p_n(x)>0\ (x\ge D),\qquad q_n(x)>0\ (x\ge0).
+\]
+
+Both arrays are recorded exactly. The affine \(1/n\) correction allows the witness to accommodate the finite-spin terms in \(U_h^{(n)}\) all the way down to 5,000. Numerical polynomial optimization suggested the coefficients. The sign proof below uses integer and rational arithmetic throughout.
+
+\subsection{Exact compact-square proof}\label{exact-compact-square-proof}
+
+Write \(y=5000/n\), \(x=a+v/(1-v)\), where \(a=D\) for \(p_n\) and \(a=0\) for \(q_n\). Multiply the polynomial by the positive factor
+
+\[
+ 17! (1-v)^{17}\prod_{r=0}^{16}(1-r y/5000)
+\]
+
+on \(0\le y\le1\), \(0\le v<1\). For a single \(U_h\) term the resulting product, apart from its scalar weight and affine coefficient, has exactly 17 bilinear factors,
+
+\[
+ \prod_{r<h}\big[v+(a-r(r+1)y/5000)(1-v)\big]
+ \prod_{h\le r<17}\big[(1-v)(1-r y/5000)\big].
+\]
+
+Consequently the compactified polynomial extends to a polynomial of bidegree at most \((18,17)\) on the closed square. A bilinear factor in ordinary bidegree \((1,1)\) Bernstein form has the four corner values as coefficients. For products, first use the unnormalized basis \(y^i(1-y)^{m-i}v^j(1-v)^{r-j}\). Coefficients convolve exactly, since multiplication simply adds indices and degrees. The checker clears a common positive factor at every bilinear multiplication, sums the 18 terms, and divides by \(\binom{18}{i}\binom{17}{j}\) to convert to ordinary Bernstein coordinates. All subdivision midpoints are rational.
+
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Test & Positive rectangles & Maximum dyadic depth in \(v\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Logical ranks & 23 & 10 \\
+Dual on all ranks & 20 & 12 \\
+\end{longtable}
+
+All Bernstein coefficients on every reported rectangle are strictly positive. The Bernstein basis is a nonnegative partition of unity, so this proves both signs over the full square, including \(y=0\). The same counts and depths were independently obtained by exact interpolation on a rational tensor grid. The packaged checker uses the direct product proof.
+
+\subsection{Finite lengths}\label{finite-lengths}
+
+If \(n<5000\), take the least positive integer \(t\) with \(1{,}813{,}801n\le 10^6(2t+1)(2t+2)\). A sign certificate for this \(t\) also excludes every larger radius at the same length. The previous direct proof applies at all but 48 of the short lengths. Those 48 each have a successful member of the 12 short witness arrays. At each physical rank the checker uses \(U_h^{(n)}(x_\ell)=\binom\ell h\binom{\ell+h}h/\binom nh\), with positive denominators cleared. Combining these integer sign checks with the direct proof already available establishes the theorem without physical padding or monotonicity across lengths.
+
+As a second proof of the finite portion, the checker also verifies the sign certificate at every critical length \(\lfloor d(d+1)/D\rfloor<5000\), for \(t=1,\ldots,46\). Ordinary spin LP feasibility transports upward at a fixed detection radius, giving the same exclusions at smaller lengths. The uniform rectangle proof first handles a critical length at \(t=47\), \(n=5028\).
+
+\section{Finite consequences and the unrestricted minimum}\label{finite-consequences-and-the-unrestricted-minimum}
+
+At four errors the explicit 59-qubit encoding has exact distance nine. A physical checker is provided for this example and the eight larger odd-length codes. In reduced Dicke coordinates it forms the two logical marginal differences and the logical cross block directly. With a dyadic centre and a numerical right-inverse proposal it bounds the residual, inverse defect and quadratic remainder with integer enclosures. If \(Y/\rho+Z+L\rho<1\), the cube map \(y\mapsto y-F(x_0+By)\) is a strict contraction into itself. Its root obeys normalization and the physical detection equations, and a nonzero odd-weight diagonal difference certifies the exact distance. This construction saves two qubits relative to the proposed minimum of 61 without changing the error model.
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+Errors corrected
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Proposed minimum
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Certified sufficient length
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Unrestricted lower bound
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+3 & 37 & 37 & 33 \\
+4 & 61 & 59 & 52 \\
+5 & 91 & 85 & 75 \\
+6 & 127 & 121 & 102 \\
+7 & 169 & 161 & 134 \\
+8 & 217 & 207 & 171 \\
+\end{longtable}
+
+For \(t=3\) the exact scalar duals exclude 31 and 32, and for \(t=4\) through 8 the finite scalar certificates close the last lengths above the polynomial floor: respectively 50 and 51, 73 and 74, 101, 133, and 169 and 170. If \(Ea=b\), \(Ga\ge0\) are necessary enumerator constraints and \(a\ge0\) has mass \((n+1)/2\), then every proposed nonnegative multiplier \(\gamma\) obeys \(\lambda^Tb\le(\lambda^TE+\gamma^TG)a\le(n+1)\max_j(\lambda^TE+\gamma^TG)_j/2\). A strict reverse inequality is an exclusion. For arbitrary logical dimension \(K\ge2\) the Lloyd-square argument gives \(n+1\ge K(t+1)^2\) without assuming nondegeneracy. Equality exclusions and the finite witnesses are developed in the supplement. At \(t=2\) the optimum of 19 overlaps a separate public optimality argument \cite{zhang19}. At large radius the leading lower coefficient strengthens the qubit constant in the broader local-dimension scaling analysis \cite{zc}, without determining whether one exact limiting coefficient exists.
+
+\section{An intrinsic volume inequality for arbitrary logical dimension}
+The preceding coefficient concerns rank two. A different argument proves a useful dimension bound without assuming that the code is nondegenerate. Write $N=n+1$, $j=n/2$, $m=(t+1)^2$, and $d_r=2r+1$. Define the Racah response and the spin enumerator by
+\[
+ R_a(r)=N(-1)^{n+a+r}\left\{\begin{matrix}j&j&a\\j&j&r\end{matrix}\right\},\qquad
+ a_r=\frac{N}{K^2}\sum_q |\Tr(PT_{rq})|^2.
+\]
+Here $P$ is the rank-$K$ code projector and the $T_{rq}$ form an orthonormal spin-tensor basis. Then $R_0=1$, $R_a(r)=R_r(a)$, $a_0=1$, and $\sum a_r=N/K$. In the normalization $M_{ar}=d_a R_a(r)/N$, scalar compression implies $(KMa)_r=a_r$ for $r\le2t$. The ordinary inequalities are $KMa\ge a\ge0$.
+
+\textbf{Theorem.} If $K\ge2$ and the encoding detects all ranks through $2t$, then $n+1\ge K(t+1)^2$.
+
+\textbf{Proof.} Define $L(r)=\sum_{a=0}^t d_a R_a(r)$ and
+\[
+ c_r=\sum_{a,b\le t}d_ad_b\left\{\begin{matrix}a&b&r\\j&j&j\end{matrix}\right\}^{\!2}.
+\]
+Composition of the normalized covariant tensor channels gives the positive linearization $R_a(x)R_b(x)=\sum_r Nd_r\{a\ b\ r;j\ j\ j\}^2R_r(x)$. Consequently $L(x)^2=N\sum_r d_r c_rR_r(x)$, $c_0=m/N$, and $c_r=0$ for $r>2t$. Multiplying by the enumerator and applying detection produces the identity
+\begin{equation}\label{eq:volume}
+ \sum_{r=0}^n\big(KL(r)^2-N^2c_r\big)a_r=0.
+\end{equation}
+At $n\ge2m-2$, the finite Racah sum for $L(r)/m$ is the terminating hypergeometric series ${}_4F_3(-t,t+2,-r,r+1;2,-n,n+2;1)$. Its successive absolute term ratio is bounded by $r(r+1)/[4m(h+1)(h+2)]$ at index $h\ge0$. For $1\le r\le2t$, alternating-series truncation at the first negative term gives $L(r)/m\ge1-r(r+1)/(8m)$.
+
+To control $c_r$, use the Markov kernel $P^{(r)}_{ab}=Nd_b\{a\ b\ r;j\ j\ j\}^2$. The linearization at rank zero gives stochasticity, and exchange of $a,b$ gives detailed balance with weights $d_a$. Evaluating at rank one gives
+\[
+ \sum_bP^{(r)}_{ab}[b(b+1)-a(a+1)]
+ =r(r+1)\left(1-\frac{2a(a+1)}{n(n+2)}\right).
+\]
+The escape probability from $a\le t$ with initial weight $d_a/m$ is $1-c_r/c_0$. Put $s=\max(0,r-t)$. The triangle inequality forces escape from $a<s$. Sum the displayed drift over $a\le t$; detailed balance cancels internal transitions. Subtract the drift of the forced escapes, and bound the remaining escaping increments by $r(2t+r+1)$. This yields
+\begin{equation}\label{eq:escape}
+ 1-c_r/c_0\ge \frac{s^2}{m}+\frac{r+1}{2t+r+1}\frac{m-s^2}{m}
+ \left(1-\frac{m+s^2-1}{n(n+2)}\right).
+\end{equation}
+The right side increases with $n$. At $n=2m-2$ it is strictly greater than $q_r=r(r+1)/(4m)$. For $r\le t$ subtraction gives numerator $(r+1)[4m-1-r(2t+r+1)]>0$ over the positive denominator $4m(2t+r+1)$. For $t\le r\le2t$, set $x=r/t-1$. Clearing the denominator $4t(t+1)^4(t+2)(r+2t+1)$ yields a degree-five Bernstein polynomial in $x$. Its coefficients are
+\begin{align*}
+ B_0&=t(t+1)^3(t+2)(t^2+7t+3),\\
+ B_1&=t(t+1)^2(t+2)(2t^3+42t^2+52t+15)/5,\\
+ B_2&=t(t+1)(t^5+89t^4+368t^3+526t^2+305t+60)/10,\\
+ B_3&=t(86t^5+456t^4+908t^3+848t^2+371t+60)/10,\\
+ B_4&=t(42t^5+227t^4+458t^3+429t^2+188t+30)/5,\\
+ B_5&=2t(t+1)(4t^4+19t^3+27t^2+16t+3).
+\end{align*}
+All are positive. Thus at the critical length $N=Km-1$ the coefficient in \eqref{eq:volume} is $m>0$ at $r=0$, and for $1\le r\le2t$ it is strictly greater than
+\[
+ Km^2(1-q_r/2)^2-Nm(1-q_r)=Km^2q_r^2/4+m(1-q_r)>0.
+\]
+At higher ranks it is nonnegative. This contradicts $a_0=1$. The ordinary spin-LP length-transport theorem of Manes et al.~\cite{manes} propagates infeasibility to smaller lengths; it does not require a physical padding operation. When $n\le2t$ all operators of the symmetric subspace are detected, which is impossible for $K\ge2$. This proves the volume bound. $\square$
+
+For $K=2$ the inequality gives $n\ge2t^2+4t+1$. The equality case is distinct from the contradiction at $N=Km-1$: the coefficient at rank zero then vanishes. In particular the known seven-qubit construction is not excluded. The stronger rank-two polynomial bound above uses more detailed spin information.
+
+\section{Discussion}\label{discussion}
+
+Nine finite upper bounds do not give a universal law. The supplied bounds leave the unrestricted three-error question between 33 and 37, and the four-error interval is 52--59.

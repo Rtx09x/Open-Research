@@ -1,0 +1,311 @@
+{
+  "name": "capacity_n6_period_15",
+  "n": 6,
+  "degree": 2,
+  "low": "0",
+  "high": "21",
+  "a": [
+    "2001/100",
+    "1001/50",
+    "2003/100",
+    "501/25",
+    "401/20",
+    "1003/50"
+  ],
+  "b": [
+    "-199/100",
+    "-99/50",
+    "-197/100",
+    "-49/25",
+    "-39/20",
+    "-97/50"
+  ],
+  "terms": [
+    [
+      {
+        "mask": 6,
+        "coefficient": "4"
+      },
+      {
+        "mask": 10,
+        "coefficient": "2"
+      },
+      {
+        "mask": 18,
+        "coefficient": "0"
+      },
+      {
+        "mask": 34,
+        "coefficient": "0"
+      },
+      {
+        "mask": 12,
+        "coefficient": "2"
+      },
+      {
+        "mask": 20,
+        "coefficient": "4"
+      },
+      {
+        "mask": 36,
+        "coefficient": "2"
+      },
+      {
+        "mask": 24,
+        "coefficient": "2"
+      },
+      {
+        "mask": 40,
+        "coefficient": "4"
+      },
+      {
+        "mask": 48,
+        "coefficient": "0"
+      }
+    ],
+    [
+      {
+        "mask": 5,
+        "coefficient": "0"
+      },
+      {
+        "mask": 9,
+        "coefficient": "4"
+      },
+      {
+        "mask": 17,
+        "coefficient": "2"
+      },
+      {
+        "mask": 33,
+        "coefficient": "4"
+      },
+      {
+        "mask": 12,
+        "coefficient": "2"
+      },
+      {
+        "mask": 20,
+        "coefficient": "2"
+      },
+      {
+        "mask": 36,
+        "coefficient": "0"
+      },
+      {
+        "mask": 24,
+        "coefficient": "4"
+      },
+      {
+        "mask": 40,
+        "coefficient": "0"
+      },
+      {
+        "mask": 48,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "2"
+      },
+      {
+        "mask": 9,
+        "coefficient": "2"
+      },
+      {
+        "mask": 17,
+        "coefficient": "0"
+      },
+      {
+        "mask": 33,
+        "coefficient": "0"
+      },
+      {
+        "mask": 10,
+        "coefficient": "2"
+      },
+      {
+        "mask": 18,
+        "coefficient": "4"
+      },
+      {
+        "mask": 34,
+        "coefficient": "4"
+      },
+      {
+        "mask": 24,
+        "coefficient": "2"
+      },
+      {
+        "mask": 40,
+        "coefficient": "2"
+      },
+      {
+        "mask": 48,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "0"
+      },
+      {
+        "mask": 5,
+        "coefficient": "2"
+      },
+      {
+        "mask": 17,
+        "coefficient": "2"
+      },
+      {
+        "mask": 33,
+        "coefficient": "2"
+      },
+      {
+        "mask": 6,
+        "coefficient": "2"
+      },
+      {
+        "mask": 18,
+        "coefficient": "2"
+      },
+      {
+        "mask": 34,
+        "coefficient": "2"
+      },
+      {
+        "mask": 20,
+        "coefficient": "0"
+      },
+      {
+        "mask": 36,
+        "coefficient": "4"
+      },
+      {
+        "mask": 48,
+        "coefficient": "4"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "4"
+      },
+      {
+        "mask": 5,
+        "coefficient": "2"
+      },
+      {
+        "mask": 9,
+        "coefficient": "2"
+      },
+      {
+        "mask": 33,
+        "coefficient": "2"
+      },
+      {
+        "mask": 6,
+        "coefficient": "0"
+      },
+      {
+        "mask": 10,
+        "coefficient": "0"
+      },
+      {
+        "mask": 34,
+        "coefficient": "2"
+      },
+      {
+        "mask": 12,
+        "coefficient": "4"
+      },
+      {
+        "mask": 36,
+        "coefficient": "2"
+      },
+      {
+        "mask": 40,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 3,
+        "coefficient": "2"
+      },
+      {
+        "mask": 5,
+        "coefficient": "4"
+      },
+      {
+        "mask": 9,
+        "coefficient": "0"
+      },
+      {
+        "mask": 17,
+        "coefficient": "4"
+      },
+      {
+        "mask": 6,
+        "coefficient": "2"
+      },
+      {
+        "mask": 10,
+        "coefficient": "4"
+      },
+      {
+        "mask": 18,
+        "coefficient": "2"
+      },
+      {
+        "mask": 12,
+        "coefficient": "0"
+      },
+      {
+        "mask": 20,
+        "coefficient": "2"
+      },
+      {
+        "mask": 24,
+        "coefficient": "0"
+      }
+    ]
+  ],
+  "path": [
+    3,
+    11,
+    9,
+    41,
+    40,
+    42,
+    10,
+    26,
+    24,
+    56,
+    48,
+    49,
+    17,
+    21,
+    20,
+    28,
+    12,
+    44,
+    36,
+    38,
+    34,
+    35,
+    33,
+    37,
+    5,
+    7,
+    6,
+    22,
+    18,
+    19
+  ],
+  "convention": "plus-sign polynomial shifts; degree k uses up to k+1-body effects",
+  "initialization": "Prepare path[0] at low; reset is not part of the target FSM."
+}

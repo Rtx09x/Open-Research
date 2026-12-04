@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integers/Fraction",
+  "checker": "exact direct event recomputation",
+  "scope": "all unary maps through 4 states and four multi-command fixtures per prescribed-height compiler",
+  "checks": {
+    "unary": {
+      "devices": 288,
+      "pulses": 1114,
+      "events": 2602
+    },
+    "prescribed2": {
+      "devices": 4,
+      "pulses": 34,
+      "events": 2062
+    },
+    "prescribed3": {
+      "devices": 4,
+      "pulses": 34,
+      "events": 2062
+    }
+  }
+}

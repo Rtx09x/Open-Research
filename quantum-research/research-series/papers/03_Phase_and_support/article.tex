@@ -1,0 +1,90 @@
+\section{Introduction}\label{introduction}
+
+Symmetry leaves a choice of amplitudes, phases and excitation levels. Minimizing the number of occupied levels is not the same task as minimizing the number of physical qubits. Known constructions \cite{gnu,aab} attain different points of this tradeoff. We derive necessary conditions on every logical frame and physical axis before identifying where those conditions can be attained.
+
+\begin{table}[ht]\centering\begin{tabular}{lcc}\toprule Frame restriction & Minimum length & At $d=7$\\\midrule
+$B<1$ & $d^2$ & 49\\$B\le1$ & $d(d-1)+1$ & 43\\Unrestricted phases & Not determined & $33\le n_{\min}\le37$\\\bottomrule\end{tabular}\caption{Sharp endpoints for two phase budgets. A working 37-qubit construction is not a proof of a global minimum.}\end{table}
+\section{Phase travel constrains the distance between logical labels}\label{phase-travel-constrains-the-distance-between-logical-labels}
+
+Choose a collective physical axis and any orthonormal pair \(f,g\) of logical words. Within each word order its nonzero Dicke amplitudes by weight. Sum the shorter angular distances between consecutive amplitudes' phases, calling the sums \(V(f),V(g)\). Put \(B=(V(f)+V(g))/\pi\) and \(d=2t+1\). A lower bound below applies to every frame. Attainment of a budget needs only one frame.
+
+\textbf{Lemma.} A nonzero complex sequence on ordered real nodes annihilating the polynomial moments of degrees zero through \(h\) has total phase travel at least \((h+1)\pi\).
+
+\textbf{Proof.} A real sequence with at most \(h\) sign changes admits a polynomial of degree at most \(h\) with one root between consecutive runs of opposite signs. Its product with the sequence has constant sign. Project the complex sequence onto a uniformly random real line. Almost every projection has at least \(h+1\) sign changes by the real argument. A pair changes sign with probability equal to its angular separation divided by \(\pi\). Sum and average. \(\square\)
+
+\textbf{Theorem.} \(B\ge d-\lfloor n/d\rfloor\) for an exact rank-two symmetric code of required distance \(d\).
+
+\textbf{Proof.} Write \(N\) for excitation number and \(J_+\) for collective raising. The test \(J_+^sP(N)\) has weight at most \(d-1\) when \(\deg P\le d-1-s\). Thus each nonempty cross list \(\bar f_{w+s}g_w\), times a positive ladder factor, annihilates moments through degree \(d-1-s\). By the lemma it needs variation at least \((d-s)\pi\). The two factors traverse ordered subsequences of their words, so \(B\ge d-s\). The same is true with words reversed. For \(B<d\), supports are disjoint and every opposite-label separation is at least \(d-\lfloor B\rfloor\). Diagonal differences annihilate polynomials through degree \(d-1\) and require at least \(d\) label transitions. Hence \(n\ge d(d-\lfloor B\rfloor)\). For \(B\ge d\) the assertion is immediate. \(\square\)
+
+\section{Sharp endpoints}\label{sharp-endpoints}
+
+At \(B<1\) the result requires \(n\ge d^2\). Rows \(0,d,\ldots,d^2\) with alternating logical labels and binomial populations \(2^{1-d}\binom di\) attain equality with constant phases \cite{gnu}. No nonzero shift below \(d\) connects two rows; the alternating difference matches all lower diagonal moments. The matching populations on this equality grid are forced by the one-dimensional Vandermonde nullspace.
+
+At \(B\le1\) the only length not excluded below \(d(d-1)+1\) is \(d(d-1)\). Equality forces \(d+1\) equally spaced rows with gap \(s=d-1\) and binomial populations. Corresponding positive edge magnitudes at shift \(s\) are proportional to
+
+\[\sqrt{\binom di\binom d{i+1}(n-si)_{\underline s}(si+s)_{\underline s}}.\]
+
+Reflection \(i\mapsto d-1-i\) preserves the parity of the starting index. In the orientation containing the middle edge the list is an odd palindrome with positive center. A phase path of travel at most \(\pi\) lies in a semicircle. Cancellation of a positive weighted sum there permits only antipodal endpoints and at most one switch. Reflection places the half-mass point strictly inside the central entry; no prefix contains exactly half the mass. This excludes equality at \(d(d-1)\).
+
+For attainment at \(n=d(d-1)+1\) use the levels \(0,s,\ldots,ts\) and their reflections, with alternating labels and probabilities proportional to \(1/|D'(w)|\) for the monic support polynomial \(D\). The signed diagonal moments vanish by interpolation. Choose one word with positive amplitudes and reverse the sign of the other word on the right half. Shift-\(s\) cross terms occur in reflected pairs of equal magnitude and opposite phases. The single central gap of length \(d\) gives nonzero cross compression at that weight. This proves the optimality of the reflected construction \cite{aab} at the one-turn budget.
+
+\section{Support and span}\label{support-and-span}
+
+The pair of logical amplitudes at each occupied level defines a positive rank-one logical matrix, whose traceless part cannot vanish. The detection equations force every coordinate of those traceless parts to annihilate all diagonal moments through degree \(2t\). Vandermonde independence therefore requires at least \(2t+2\) occupied levels. At equality each traceless component must be proportional to the same traceless matrix divided by the derivative of the support polynomial. A logical basis change diagonalizes it. Rank one then forces disjoint labels, alternating order and unique populations. The finite minimum-support lengths at $t=1,2,3$ are established below. The larger-support lengths 19 and 37 do not contradict those values.
+
+For fixed noninteger \(B>0\) the eventual minimum is \(d(d-\lfloor B\rfloor)\). The supplement develops the upper construction by smoothing the sign of a Gaussian-weighted extremal polynomial, varying its jump locations and using independent phase bumps, and transferring the resulting nonsingular moment map to the discrete grids. Keeping \(B-\lfloor B\rfloor\) fixed is essential. At linearly growing budgets neither this upper argument nor the fixed-budget equality gives the unrestricted optimum.
+
+\section{Integer phase budgets beyond one turn}
+The elementary length bound is sharper at integer budgets than its floor expression suggests. The reason is that equality of a complex phase-variation bound imposes real collinearity, leaving two interleaved moment equations that cannot both hold.
+
+\textbf{Theorem.} For an integer $1\le b\le t$, the restriction $B\le b$ implies $n\ge d^2-(d-1)b$.
+
+\textbf{Equality in the phase lemma.} If coefficients annihilate moments through degree $b-1$ and their total variation is $b\pi$, almost every real projection has exactly $b$ sign changes. Project perpendicular to the first coefficient. If any coefficients survive, the surviving subsequence still has at least $b$ sign changes by the moment argument. A small rotation can give the first coefficient the opposite sign from the first survivor while preserving the surviving signs. This gives $b+1$ changes on an open interval of projections, impossible. Thus the coefficients lie on one real line.
+
+\textbf{Interleaved signs.} Let $H_0,\ldots,H_{2t}$ be positive and strictly log-concave. Suppose a sign list and both its parity subsequences have $b$ changes and both signed parity lists annihilate all polynomials of degree below $b$. Write $E_j=H_{2j}$, $O_j=H_{2j+1}$, appending $O_t=0$. The ratio $R_j=O_j/E_j$ is strictly decreasing to zero. Let $M$ be the indices with a sign mismatch inside an even--odd pair (the appended sign agrees). Reversal interchanges the types of adjacent gaps, so choose the orientation with $h=|M|<b$. Set $D(x)=\prod_{j\in M}(x-j)$. On the surviving indices the two signs agree, and multiplication by $\operatorname{sign}D$ cancels the changes at mismatched pairs. The modified sign sequence has at most $b-h$ changes. If it has fewer, a polynomial of degree less than $b-h$ matching that sign sequence gives a strictly same-sign sum in the even moment identity tested against $D$ times that polynomial. If it has exactly $b-h$ changes, choose a polynomial $Q$ of degree $b-h-1$ for all but one of the changes and choose $\lambda$ between the two ratios $R_j$ at the remaining change. Subtract $\lambda$ times the even identity from the odd identity, tested with $DQ$. Every surviving summand $E_j\sigma_{2j}D(j)Q(j)(R_j-\lambda)$ has the same strict sign. Both alternatives contradict the moments.
+
+\textbf{Arithmetic grid.} Put $g=d-b$. On $d+1$ alternating rows $w_i=w_0+gi$, the populations are proportional to $\binom di$ and the shift-$g$ edge magnitudes are
+\[
+ H_i=\sqrt{\binom di\binom d{i+1}(n-w_i)_{\underline g}(w_i+g)_{\underline g}}.
+\]
+They are strictly log-concave by their positive affine and binomial factors. If row phases are $\theta_i$, the edge phases $\phi_i=(-1)^i(\theta_{i+1}-\theta_i)$ have total travel $\pi B$, because adjacent edge-phase distances are exactly within-word phase distances. Both parity lists have moments through degree $b-1$. Each therefore needs travel $b\pi$. Under $B\le b$ they achieve equality, so both lie on real lines. Since the odd subsequence excludes the first and last edges but retains all the travel, the first two edge phases coincide; hence the two lines are the same. The full sign list and both subsequences have exactly $b$ changes, contradicting the interleaved-sign obstruction.
+
+\textbf{Irregular support.} If $n<dg+b$, the phase lemma forces opposite-label gaps at least $g$ and at least $d$ transitions. There cannot be $d+1$ transitions since $g>b$. The total lengths of same-label adjacent gaps are at most $b-1$. If such a gap exists, its shift $s< b$ connects only pairs inside same-label runs. There are at most $b-1$ starting rows of these pairs: each is a nonterminal row of a run. The diagonal difference at shift $s$ is a nonzero list annihilating moments through $d-1-s$, which requires at least $d-s+1>b-1$ rows by Vandermonde rank. This is impossible. Thus there are exactly $d+1$ alternating rows. A gap $g+j$ with $j\ge b$ already exceeds the excess budget. If $1\le j<b$, the corresponding shift is less than $d$ and $2g$, and hence sees only adjacent rows. Its active orientation requires at least $b-j+1$ equal gaps, costing $j(b-j+1)\ge b$. So all gaps equal $g$. The arithmetic-grid exclusion finishes the proof. $\square$
+
+\section{Sparse supports: a complete finite exclusion procedure}
+For $L$ distinct occupied rows $w_i$, put $\lambda_i=1/\prod_{j\ne i}(w_i-w_j)$. Interpolation identifies the complete kernel of the degree-$2t$ moment matrix: its vectors are exactly $\lambda_i P(w_i)$ with $\deg P\le L-2t-2$. Applying this to all three components of the traceless logical row matrices gives a vector polynomial. At $L=2t+2$ it is constant; all row Bloch vectors are collinear, and after logical rotation the labels alternate. Their populations are proportional to $|\lambda_i|$.
+
+For a shift $s\le2t$, fix one orientation of the cross terms and let $u_j$ be their starting rows. The cross equation is a list of complex numbers of fixed positive magnitude $A_j$ annihilating powers through $h=2t-s$, with
+\[
+ A_j^2=p(u_j)p(u_j+s)(n-u_j)_{\underline s}(u_j+s)_{\underline s}.
+\]
+There are at most $t+1$ terms per orientation. Hence shifts $s\le t$ are impossible. Only adjacent rows can then contribute to any detected shift, and the orientation with $t$ available gaps cannot contain a gap $t+1$. The alternating minimum gaps are $t+1,t+2,t+1,\ldots,t+1$, giving span at least $2t^2+4t+1$.
+
+For a gap class containing $\ell$ starting rows, the rank test requires $\ell\ge h+2$. Put $q=\ell-h-2$ and $\mu_j=1/\prod_{k\ne j}(u_j-u_k)$. A solution must obey
+\[
+ A_j^2/\mu_j^2=|P(u_j)|^2,\qquad \deg P\le q.
+\]
+The right side is a nonnegative real polynomial of degree at most $2q$. Rational divided differences above that degree must vanish; when $q=1$ the forced quadratic cannot have a negative leading coefficient or positive discriminant. For $h=0$ there is also the ordinary polygon inequality, tested with integer square-root enclosures. These conditions are necessary, not automatically sufficient.
+
+Enumerate nonnegative increments to the alternating minimum gaps, with total span at most $n$, and every translation of each admissible pattern. The resulting exact counts are
+\begin{center}\begin{tabular}{lrrr}\toprule
+Radius & Lengths & Rank-pruned gap lists & Translated exclusions\\\midrule
+2 & 17--20 & 75 & 16\\
+3 & 31--42 & 75070 & 1257\\\bottomrule
+\end{tabular}\end{center}
+No pattern survives the tests. The supplement contains the self-contained rational enumeration \texttt{sparse\_support.py}; it does not sample phases. The reflected support $w_i=2ti+\mathbf 1_{i\ge t+1}$ has forced populations invariant under reflection. Noncentral shift-$2t$ edge terms cancel in reflected pairs with opposite phases. Independently chosen edge phases can be integrated along the path. Its span $4t^2+2t+1$ gives the matching exact minima 7, 21, and 43 at $t=1,2,3$.
+
+\section{Arithmetic constraints in a normalized Dicke basis}
+Let $P$ be the physical code projector and $K$ its field of entries over $\mathbb Q$. Mark an odd prime $p$ in $((n+1)/2,n]$ if both adjacent levels at either start $p-1$ or $n-p$ are occupied, and let $A$ be the number marked. Then $K$ contains a multiquadratic field of degree at least $2^{A-\lfloor A/(t+1)\rfloor}$.
+
+For shift one, let $B_w=P|w+1\rangle\langle w|P-\frac12\Tr(P|w+1\rangle\langle w|P)P$. This matrix is nonzero precisely at occupied pairs, since the first term is then nonzero of rank one. Detection implies
+\[
+ \sum_{w=0}^{n-1}w^j\sqrt{(w+1)(n-w)}B_w=0,\quad 0\le j\le2t-1.
+\]
+Adjoin the prime square roots through $n$ to form a multiquadratic field $L$, and set $E=K\cap L$. Let $S$ be the binary squareclass subspace corresponding to radicals in $E$. Character averaging over $\operatorname{Gal}(LK/K)$ separates the displayed equations by squareclass modulo $S$. Project to the marked-prime coordinates and let $U$ be the image of $S$. After summing finer equations, each projected class modulo $U$ again obeys the moment equations.
+
+Each marked prime divides the ladder factor to odd order at precisely its two starts, and the pairs of starts are disjoint for distinct marked primes. Thus every projected active class is zero or the class of a coordinate vector. Any nonzero class containing a marked coordinate has at least $2t+1$ active terms by Vandermonde rank, so it contains at least $t+1$ marked coordinates. The quotient is generated by these coordinate classes, and its dimension is at most $\lfloor A/(t+1)\rfloor$. Since $\dim S\ge\dim U$, $[E:\mathbb Q]=2^{\dim S}$ proves the claim. If $K$ is a number field, each marked prime occurs in a squarefree radicand from $E$ (a zero coordinate class, or the sum of two equal nonzero classes). It therefore ramifies in $K$. This is an encoding-basis-dependent statement, not a gate-complexity lower bound.
+
+\section{Discussion}\label{discussion}
+
+A growing reduction below leading coefficient four requires a growing phase budget. Fixed-budget optima do not determine the unrestricted minimum.

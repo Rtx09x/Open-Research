@@ -1,0 +1,71 @@
+{
+  "complete": false,
+  "searched_through": 2,
+  "resources": [
+    [
+      1,
+      1,
+      0,
+      0
+    ]
+  ],
+  "witnesses": [
+    {
+      "n": 1,
+      "rises": 1,
+      "falls": 1,
+      "strict": true,
+      "common_span": true,
+      "table": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "encoding": [
+        0,
+        1
+      ],
+      "traces": [
+        [
+          [
+            [
+              0
+            ],
+            []
+          ]
+        ],
+        [
+          [
+            [],
+            []
+          ]
+        ]
+      ],
+      "biases": [
+        -1
+      ],
+      "interactions": [],
+      "span": 5,
+      "heights": [
+        5
+      ],
+      "thresholds": [
+        [
+          0,
+          0,
+          -1,
+          4
+        ]
+      ],
+      "resources": [
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

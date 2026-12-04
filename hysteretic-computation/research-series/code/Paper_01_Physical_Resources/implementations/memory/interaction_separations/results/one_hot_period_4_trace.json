@@ -1,0 +1,100 @@
+{
+  "name": "one_hot_period_4",
+  "n": 4,
+  "period": 4,
+  "degree": 1,
+  "trace": [
+    {
+      "digit": 0,
+      "low_mask": 1,
+      "peak_mask": 3,
+      "next_low_mask": 2,
+      "up": {
+        "from_mask": 1,
+        "to_mask": 3,
+        "hysteron": 2,
+        "field": "301/50",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 3,
+        "to_mask": 2,
+        "hysteron": 1,
+        "field": "201/100",
+        "direction": "down"
+      },
+      "minimum_margin": "49/50"
+    },
+    {
+      "digit": 1,
+      "low_mask": 2,
+      "peak_mask": 6,
+      "next_low_mask": 4,
+      "up": {
+        "from_mask": 2,
+        "to_mask": 6,
+        "hysteron": 3,
+        "field": "603/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 6,
+        "to_mask": 4,
+        "hysteron": 2,
+        "field": "101/50",
+        "direction": "down"
+      },
+      "minimum_margin": "97/100"
+    },
+    {
+      "digit": 2,
+      "low_mask": 4,
+      "peak_mask": 12,
+      "next_low_mask": 8,
+      "up": {
+        "from_mask": 4,
+        "to_mask": 12,
+        "hysteron": 4,
+        "field": "151/25",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 12,
+        "to_mask": 8,
+        "hysteron": 3,
+        "field": "203/100",
+        "direction": "down"
+      },
+      "minimum_margin": "24/25"
+    },
+    {
+      "digit": 3,
+      "low_mask": 8,
+      "peak_mask": 9,
+      "next_low_mask": 1,
+      "up": {
+        "from_mask": 8,
+        "to_mask": 9,
+        "hysteron": 1,
+        "field": "601/100",
+        "direction": "up"
+      },
+      "down": {
+        "from_mask": 9,
+        "to_mask": 1,
+        "hysteron": 4,
+        "field": "51/25",
+        "direction": "down"
+      },
+      "minimum_margin": "99/100"
+    }
+  ],
+  "minimum_trace_margin": "24/25",
+  "effective_threshold_and_endpoint_error_bound_strict": "12/25",
+  "number_trace_inequalities_checked": 108,
+  "configurations_audited": 16,
+  "global_min_up": "601/100",
+  "global_max_down": "101/25",
+  "global_band_gap": "197/100",
+  "all_checks_passed": true
+}

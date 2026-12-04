@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "physical_pulses": 32,
+  "physical_events": 3360,
+  "switches": 99,
+  "budget_report": {
+    "status": "FEASIBLE_CONSTRUCTION",
+    "budget": {
+      "switches": 250,
+      "edges": null,
+      "degree": null
+    },
+    "selected": {
+      "name": "shared_and_pruned",
+      "switches": 99,
+      "internal_edges_including_readout": 396,
+      "max_internal_degree": 62,
+      "violated_limits": []
+    },
+    "candidates": [
+      {
+        "name": "direct",
+        "switches": 111,
+        "internal_edges_including_readout": 438,
+        "max_internal_degree": 74,
+        "violated_limits": []
+      },
+      {
+        "name": "shared_and_pruned",
+        "switches": 99,
+        "internal_edges_including_readout": 396,
+        "max_internal_degree": 62,
+        "violated_limits": []
+      }
+    ],
+    "output_latch_extension_required": true,
+    "not_claimed": "Global optimality, manufacturing feasibility, wall-clock speed or energy advantage."
+  },
+  "example_nonatomic_word_history": [
+    3,
+    1,
+    0
+  ],
+  "scope": "Bitwise held outputs; whole output word is valid after pulse completion."
+}

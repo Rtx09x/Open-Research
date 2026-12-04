@@ -1,0 +1,22 @@
+{
+  "strict, shared span": {
+    "minimum": 23,
+    "no solution through cap": 1,
+    "infeasible": 1
+  },
+  "strict, per-edge span": {
+    "minimum": 23,
+    "no solution through cap": 1,
+    "infeasible": 1
+  },
+  "aligned, shared span": {
+    "minimum": 23,
+    "no solution through cap": 1,
+    "infeasible": 1
+  },
+  "aligned, per-edge span": {
+    "minimum": 23,
+    "no solution through cap": 1,
+    "infeasible": 1
+  }
+}

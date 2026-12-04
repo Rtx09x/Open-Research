@@ -1,0 +1,49 @@
+\begin{thebibliography}{6}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Horne and Hush(1993)]{horne1993}
+Bill~G. Horne and Don~R. Hush.
+\newblock Bounds on the complexity of recurrent neural network implementations
+  of finite state machines.
+\newblock In \emph{Advances in Neural Information Processing Systems 6}, pages
+  359--366, 1993.
+\newblock URL
+  \url{https://papers.neurips.cc/paper_files/paper/1993/file/afda332245e2af431fb7b672a68b659d-Paper.pdf}.
+
+\bibitem[Lupanov(1973)]{lupanov1973}
+Oleg~B. Lupanov.
+\newblock The synthesis of circuits from threshold elements.
+\newblock \emph{Problemy Kibernetiki}, 26:\penalty0 109--140, 1973.
+\newblock In Russian.
+
+\bibitem[Tiwari(2026{\natexlab{a}})]{paper4}
+Rudra Tiwari.
+\newblock Universal reciprocal hysteretic computation.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{a}}.
+
+\bibitem[Tiwari(2026{\natexlab{b}})]{paper6}
+Rudra Tiwari.
+\newblock The computational complexity of hysteretic state-machine synthesis.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{b}}.
+
+\bibitem[Ben-Tal and Nemirovski(1998)]{ben1998}
+Aharon Ben-Tal and Arkadi Nemirovski.
+\newblock Robust convex optimization.
+\newblock \emph{Mathematics of Operations Research}, 23\penalty0 (4):\penalty0
+  769--805, 1998.
+\newblock \doi{10.1287/moor.23.4.769}.
+
+\bibitem[Farkas(1902)]{farkas1902}
+Julius Farkas.
+\newblock Theorie der einfachen ungleichungen.
+\newblock \emph{Journal f{\"u}r die reine und angewandte Mathematik},
+  124:\penalty0 1--27, 1902.
+\newblock \doi{10.1515/crll.1902.124.1}.
+
+\end{thebibliography}

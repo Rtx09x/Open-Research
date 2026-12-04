@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "swap": {
+    "minimum_switches": 3,
+    "minimum_flips": 1,
+    "minimum_terms": 0,
+    "impossible_under_flip_cap": false,
+    "relaxation": "exact Boolean cover",
+    "forced_distinctions": 6,
+    "admissible_columns": 7,
+    "coverage_signatures": 5,
+    "cover_subproblems": 8
+  },
+  "swap_cap_one": {
+    "minimum_switches": 1,
+    "minimum_flips": 1,
+    "minimum_terms": 0,
+    "impossible_under_flip_cap": true,
+    "relaxation": "exact Boolean cover",
+    "forced_distinctions": 6,
+    "admissible_columns": 7,
+    "coverage_signatures": 5,
+    "cover_subproblems": 3
+  },
+  "swap_term_cap_one": {
+    "minimum_switches": 1,
+    "minimum_flips": 1,
+    "minimum_terms": 2,
+    "impossible_under_flip_cap": false,
+    "relaxation": "inclusion ranks",
+    "forced_distinctions": 6,
+    "span_envelope_intervals": 1
+  },
+  "alternating_two_pulses": {
+    "minimum_switches": 4,
+    "minimum_flips": 2,
+    "minimum_terms": 0,
+    "impossible_under_flip_cap": false,
+    "relaxation": "exact Boolean cover",
+    "forced_distinctions": 24,
+    "admissible_columns": 30,
+    "coverage_signatures": 28,
+    "cover_subproblems": 291
+  },
+  "alternating_two_pulses_cap_two": {
+    "minimum_switches": 2,
+    "minimum_flips": 2,
+    "minimum_terms": 0,
+    "impossible_under_flip_cap": true,
+    "relaxation": "exact Boolean cover",
+    "forced_distinctions": 24,
+    "admissible_columns": 30,
+    "coverage_signatures": 28,
+    "cover_subproblems": 147
+  },
+  "signed_multireversal_device_fixtures_checked": {
+    "0": 45,
+    "1": 45
+  },
+  "cutoff_fallback": {
+    "minimum_switches": 2,
+    "minimum_flips": 2,
+    "minimum_terms": 0,
+    "impossible_under_flip_cap": false,
+    "relaxation": "inclusion ranks",
+    "forced_distinctions": 24
+  }
+}

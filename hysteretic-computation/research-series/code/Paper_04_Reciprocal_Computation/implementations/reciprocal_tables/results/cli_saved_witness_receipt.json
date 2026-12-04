@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "switches": 26,
+  "states": 3,
+  "commands": 3,
+  "pulses": 9,
+  "events": 252,
+  "minimum_margin": "1/120187790",
+  "max_occupancy": 18,
+  "constructor_used": false
+}

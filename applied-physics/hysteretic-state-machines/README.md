@@ -1,5 +1,7 @@
 # Physical memory
 
+The [Hysteretic Computation research series](../../hysteretic-computation/research-series/) includes the expanded physical-resources manuscript and seven companion papers.
+
 **Preprint · November 2026** — [Read the PDF](preprint/physical_resource_complexity_hysteretic_state_machines.pdf) · [LaTeX source](preprint/physical_resource_complexity_hysteretic_state_machines.tex) · [Build instructions](preprint/BUILD.md)
 
 

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth,font=\small,box/.style={draw,rounded corners=2pt,minimum height=11mm,text width=30mm,align=center}]
+\node[box] (s) at (0,0) {Source module\\holds output};
+\node[box] (a) at (4.2,0.9) {Reader A\\active};
+\node[box] (b) at (4.2,-0.9) {Reader B\\active};
+\draw[<->,thick] (s)--node[above,sloped]{bounded coupling}(a);
+\draw[<->,thick] (s)--(b);
+\node[align=left] at (7.6,0) {No A--B edge.\\Local drives.\\Source remains stable.};
+\end{tikzpicture}

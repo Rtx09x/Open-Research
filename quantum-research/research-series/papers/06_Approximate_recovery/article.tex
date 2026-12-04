@@ -1,0 +1,365 @@
+\section{Introduction}\label{introduction}
+
+An approximate analogue of a detection equation is meaningful only with a norm and a noise promise. Knowing the locations of lost particles differs from withstanding coherent superpositions over positions \cite{bo,error}. We fix the adversary and the order in which the recovery is chosen. We then ask how the local planar limit of a large spin constrains physical recovery, rather than treating a small algebraic residual as an operational guarantee.
+
+\section{When a symmetric logical qubit can recover with superpolynomial accuracy}\label{when-a-symmetric-logical-qubit-can-recover-with-superpolynomial-accuracy}
+
+Fix an isometry \(V:\mathbb C^2\to H_n=\mathrm{Sym}^n\mathbb C^2\). The noise family consists of all physical trace-preserving channels with Kraus operators in the complex span of the Pauli strings of weight at most \(t\). This includes coherent sums across different sets of locations. The recovery is one physical channel from the noisy \(n\) qubits to the logical qubit, chosen before the noise is known. Write \(\delta_{n,t}(V)\) for its best worst-case diamond error (full norm, without the factor \(1/2\)). Write \[
+ \epsilon_{n,2t+1}(V)=\max_{i=x,y,z}\|\Pi_{n,<2t+1}(V\sigma_i V^\dagger)\|_{\rm HS}
+\] for its low-spin residual in unnormalized Hilbert--Schmidt norm. Throughout, the second index of $\epsilon_{n,d}$ is the exclusive rank cutoff $d$, not the correction radius. Here \(\Pi\) acts on operators in the symmetric spin, not on the physical output after noise.
+
+Let \(g_*\) be the supremal angular Fourier disk gap for bounded weighted two-component Bargmann spinors, using the conventions and normalization in the planar limit. The threshold coefficient for recovery with error smaller than every inverse power is \[
+ C_{\rm ap}=\frac{16}{g_*^2},\qquad
+ \frac{4}{1.813801}\ \le C_{\rm ap}\le\frac{4\sqrt3}{\pi}.
+\] Thus \(2.2053135928<C_{\rm ap}<2.2053155818\). For every fixed \(C>C_{\rm ap}\), every integer sequence with \(t\to\infty\) and \(n/t^2\to C\) admits encodings with \(\delta=O_M(n^{-M})\) for all \(M\). If \(0<C<C_{\rm ap}\), no subsequence at that ratio even attains \(\delta=o(n^{-9/4})\). The onset at finite length, the endpoint and the value of the coefficient beyond the bracket are undetermined. For the smaller physical model strictly confined to one unknown set of locations, the upper construction applies, and the converse below uses the larger coherent-error family.
+
+\subsection{From a spin residual to a single physical recovery}\label{from-a-spin-residual-to-a-single-physical-recovery}
+
+Set \(X_i=V\sigma_iV^\dagger\). Products of weight-\(t\) Kraus operators have weight span at most \(2t\). Their symmetric compressions have spin rank at most \(2t\), since every physical site contributes at most rank one under common rotations. Conversely the highest weight \(J_+^\ell\) and its rotations span rank \(\ell\) for \(0\le\ell\le\min(2t,n)\). For any complementary channel of allowed noise, pull back an arbitrary environment contraction through its Stinespring isometry. This gives a contraction in the error-product span. Its compressed Hilbert--Schmidt norm is at most \(\sqrt{n+1}\), giving \(\|\widehat{\mathcal N}(X_i)\|_1\le\sqrt{n+1}\epsilon\) by duality. In the normalized Bell state, the reference--environment marginal is within \(\eta=(3/2)\sqrt{n+1}\epsilon\) in trace norm of the product of its marginals. Uhlmann's theorem and the trace/fidelity inequalities give a recovery with Bell entanglement fidelity at least \(1-\eta\). The family of noise channels is convex compact because its Choi matrices are positive with a fixed partial trace and supported in the vectorized error span. The Bell fidelity is bilinear in noise and recovery, so finite-dimensional minimax gives one recovery with this fidelity for all channels. The normalized Choi-to-diamond inequality for input dimension two now yields \[
+ \delta_{n,t}(V)\le4\sqrt{\eta}.
+\] The independent operational proof gives details and the endpoint construction used below. The information--disturbance argument is standard.
+
+\subsection{Physical witnesses to every low rank}\label{physical-witnesses-to-every-low-rank}
+
+A recovery of diamond error \(\delta\) puts the recovered Bell probability at least \(1-\delta/2\). Purify the composed channel and project onto the Bell component. The purified state is within full trace distance \(\sqrt{2\delta}\) of a pure product across Bell and junk. Tracing down to the original reference and noise environment, then extracting each Pauli coefficient, gives \(\|\widehat{\mathcal N}(X_i)\|_1\le2\sqrt{2\delta}\). This implication also works with recovery chosen separately for each channel.
+
+To realize bounded environment tests on all physical spin ranks, let \(Q_\pm=2J_\pm/(n+1)\), \(B_\pm=(2J_z\pm I)/(n+1)\), and \(D_{uv}=\sqrt8 P^{\rm singlet}_{uv}/(n+1)\). For either fixed sign, the list \(Q_\pm,B_\pm,(D_{uv})_{u<v}\) is a trace-preserving instrument. Indeed $Q_\pm^*Q_\pm+B_\pm^*B_\pm=(4J^2+I)/(n+1)^2$, and $8\sum_{u<v}P^{\rm singlet}_{uv}=n(n+2)I-4J^2$. Summing gives identity on the full physical Hilbert space, including nonsymmetric spin sectors. For a branch of order \(r\ge1\), take \(r-1\) successful \(Q_\pm\) steps, aborting on any failure, then complete with the one-site Kraus list \((\sigma^{(i)}_\pm/\sqrt n)_{i,\pm}\) using both signs. Unitary mixing within the chosen sign gives one final Kraus \(J_\pm/n\). The full composite list is normalized, has weight span at most \(r\) even on early two-site failures, and contains \(\kappa Q_\pm^r\) with \(\kappa=(n+1)/(2n)\ge1/2\). At order zero use the identity.
+
+For each \(1\le\ell\le\min(2t,n)\), write \(\ell=a+b\) with \(a,b\le t\). In the equiprobable mixture of the negative branch of order \(a\) and positive branch of order \(b\), an off-diagonal environment matrix unit tests \(Q_+^\ell\) times a scalar at least \(1/8\). The same applies after any collective rotation. Since \(Q_+^\ell\) in \(H_n\) is a pure highest-weight tensor, Schur orthogonality now gives the quantitative converse \[
+ \epsilon_{n,2t+1}(V)^2\ \le\
+ 512\delta_{n,t}(V)
+ \sum_{\ell=1}^{\min(2t,n)}\frac{2\ell+1}{\|Q_+^\ell\|_{\rm HS,H_n}^2}.
+ \tag{2.1}
+\] Indeed the squared absolute trace of the rotated test against \(X_i\), averaged over rotations, is \(\|\Pi_\ell X_i\|^2\|Q_+^\ell\|^2/(2\ell+1)\).
+
+The squared norm in (2.1) is exactly \[
+ \left(\frac2{n+1}\right)^{2\ell}(\ell!)^2
+ \binom{n+\ell+1}{2\ell+1}
+ =\frac{(n+1)4^\ell}{(2\ell+1)\binom{2\ell}{\ell}}
+   \prod_{r=1}^\ell\left(1-\frac{r^2}{(n+1)^2}\right).
+\] The first formula sums the Dicke transition strengths by Vandermonde convolution. For \(\ell\le A\sqrt n\) the product tends uniformly to one, since \(\sum_{r\le\ell}r^2/(n+1)^2=O_A(n^{-1/2})\). The binomial estimate gives \(\|Q_+^\ell\|^2\gtrsim_A n/\sqrt{\ell+1}\). Hence \[
+ \epsilon_{n,2t+1}(V)\ \lesssim_A\
+ (t+1)^{5/4} n^{-1/2}\sqrt{\delta_{n,t}(V)}
+ \quad (2t\le A\sqrt n).
+\] In particular, \(\delta=o(n^{-9/4})\) forces \(\epsilon=o(1/n)\) at quadratic length. All tests in this argument are physical trace-preserving channels on the full qubit tensor product.
+
+\subsection{Passing between exact, approximate and planar questions}\label{passing-between-exact-approximate-and-planar-questions}
+
+The spin-to-plane converse and finite-spin construction show that the supremal \((2t+1)/\sqrt n\) attainable at residual \(o(1/n)\) is \(g_*/2\), with every smaller ratio attainable at superpolynomial accuracy. Equations above transfer both directions to operational error. The Schwartz oscillator construction and rational lower certificate give the bracket. The closeness of the two endpoints applies to the approximate threshold. For zero physical error the improved exact construction gives upper coefficient 3.647. Any proof that raises the exact lower coefficient past \(4\sqrt3/\pi\) has to distinguish exact zeros from physical recovery errors smaller than every power of length.
+
+\section{A necessary planar limit for actual symmetric quantum codes}\label{a-necessary-planar-limit-for-actual-symmetric-quantum-codes}
+
+Let a two-dimensional fully symmetric code on \(n_j\to\infty\) qubits have distance at least \(d_j\), so that the compression of every operator supported on fewer than \(d_j\) sites to the code is scalar. Suppose \(d_j/\sqrt{n_j}\to s>0\). There exist linearly independent entire functions \(F,G\) such that, everywhere on the complex plane,
+
+\[
+ p(w)=e^{-|w|^2}(|F(w)|^2+|G(w)|^2)\le p(0)=1 .
+\]
+
+The three real components of
+
+\[
+ h(w)=e^{-|w|^2}\big(2\operatorname{Re}(F\bar G),
+  2\operatorname{Im}(F\bar G),|F|^2-|G|^2\big)
+\]
+
+all have distributional Fourier transforms vanishing on the \textbf{whole open disk} \(|\xi|<2s\), with the convention \(e^{-i\xi\cdot w}\). The same pair gives all three cancellations and \(|h(w)|=p(w)\) pointwise. These are local limits of the code amplitudes themselves after collective rotations and a common normalization. The proof requires no periodicity, energy bound on the plane, convergence of global probability measures, or symmetry of the code beyond full permutation invariance.
+
+\subsection{The three missing sets of spherical harmonics}\label{the-three-missing-sets-of-spherical-harmonics}
+
+For an orthonormal logical basis let \(p_n\) be the sum of its two coherent squared overlaps on the unit sphere. Form the three traceless coherent symbols \(h_n\) by the same matrix formulas. To see the harmonic cutoff directly, expand a physical coherent projector as \[
+  ((I+x\cdot\sigma)/2)^{\otimes n},\qquad x\in S^2 .
+\] Equivalently the map from spin operators to coherent symbols intertwines collective rotations. The complex operators on the spin-\(n/2\) space contain exactly one copy of each spin \(0,1,\ldots,n\) under conjugation, by the Clebsch--Gordan decomposition. Each spin-\(l\) copy is spanned by the collective rotations of \(J_+^l\), its highest weight operator. This is a sum of products supported on at most \(l\) sites. Thus the three traceless logical operators are Hilbert--Schmidt orthogonal to every copy with \(l<d_j\). Intertwining sends each surviving copy into spherical harmonics of the same degree, proving the cutoff. Orthogonality holds even if some low-rank compressions on the code are nonzero scalars.
+
+Choose a global maximum of \(p_n>0\) and rotate it to \(z=0\) in stereographic coordinates. Write the rotated coherent amplitudes as holomorphic spin polynomials with pointwise weight \((1+|z|^2)^{-n/2}\), conjugating the coherent convention if necessary. Divide both polynomial amplitudes by the square root of this maximum and set \(w=\sqrt n\,z\). Then their rescaled numerators \(F_n,G_n\) obey \[
+ |F_n(w)|^2+|G_n(w)|^2\le(1+|w|^2/n)^n\le e^{|w|^2}.
+\] Montel's theorem and a diagonal subsequence yield compact-uniform convergence of the pair to entire \(F,G\). The normalized \(p_n,h_n\) converge on each compact set to \(p,h\). The normalization at the origin gives \(p(0)=1\). On the entire sphere the normalized symbols have absolute value at most one.
+
+\subsection{Passing an exact gap through the limit}\label{passing-an-exact-gap-through-the-limit}
+
+Put \(R=\sqrt n/2\). On the sphere dilated to radius \(R\), the metric in the \(w\) chart is \(|dw|^2/(1+|w|^2/n)^2\), converging to the Euclidean metric on compacts. Choose a smooth radial multiplier \(a(t)\), constant near zero, compactly supported in \(\{t:0\le t<2s\}\). In unit-sphere area measure its zonal kernel is \[
+ K_R(\theta)=\frac{1}{4\pi}\sum_{l\ge0}(2l+1)a(l/R)P_l(\cos\theta).
+\] For all sufficiently large \(j\) every retained degree is \(<d_j\). Convolving with any of the normalized symbols gives exactly zero at every point.
+
+Here are the bounds needed to take this identity to the plane. Multiplying the zonal sum by \(1-\cos\theta\) replaces coefficients \(b_l\) by \[
+ (Db)_l=b_l-\frac{l b_{l-1}+(l+1)b_{l+1}}{2l+1}.
+\] This follows from the three-term Legendre recurrence, with no negative-index term at zero. For \(b_l=a(l/R)\) the first application kills both constant tails. On the remaining annulus \(l\asymp R\), \(D\) is a centered second difference times \(-1/2\) minus \((b_{l+1}-b_{l-1})/[2(2l+1)]\). Every \(q\)-th forward difference of the sampled smooth function is \(O_q(R^{-q})\). The discrete product rule then gives \(\Delta^q D^m b=O_{q,m}(R^{-q-2m})\) for fixed \(m\), since each difference of \(1/(2l+1)\) on the enlarged annulus contributes one additional inverse power of \(R\). With \(|P_l|\le1\) and \(O(R^2)\) weighted terms, for every fixed \(m\ge1\), \[
+ |K_R(\theta)|\le C_m R^2(1+R\theta)^{-2m},\quad 0\le\theta\le\pi.
+\] For the bounded factor near zero use the original sum. For the tail use \(1-\cos\theta\ge2(\theta/\pi)^2\). This is also a standard spherical multiplier localization estimate.
+
+On fixed compact ranges of \(r\) one has \[
+ R^{-2}K_R(r/R)\longrightarrow k(r)
+  =\frac1{2\pi}\int_0^\infty u\,a(u)J_0(ur)\,du.
+\] Indeed the Laplace integral for \(P_l(\cos(r/R))\) is the average of \((\cos(r/R)+i\sin(r/R)\cos v)^l\) for \(0\le v\le\pi\). For \(l/R\) in a bounded interval this converges uniformly to the corresponding average of \(e^{i(l/R)r\cos v}\). A Riemann sum gives the formula. This \(k\) is exactly the inverse Fourier transform of \(a(|\xi|)\).
+
+Fix any \(w_0\). Evaluate the spherical convolution at the corresponding moving point in the \(w\) chart. On compact disks the scaled distance \(R\theta(w_0,w)\) tends to \(|w_0-w|\), and \(R^2d\Omega=(1+|w|^2/n)^{-2}d^2w\). The contribution of all distances \(R\theta>M\) in absolute value is \(O_m((1+M)^{2-2m})\), uniformly in the center and radius, by the tail estimate and \(\sin\theta\le\theta\). The bound \(|h_n|\le1\) is essential here. Take \(j\to\infty\), then \(M\to\infty\), to get \((k*h)(w_0)=0\). The equality holds for all centers, so \(a(|\xi|)\widehat h=0\) as tempered distributions. Choosing \(a=1\) on any strictly smaller disk proves the claimed gap.
+
+\subsection{Independence, and what this can say about length}\label{independence-and-what-this-can-say-about-length}
+
+If the two functions were proportional, including a zero component, then \(h\) would be \(p\) times a fixed unit vector. Choose a Schwartz function \(v\) whose Fourier transform is smooth and supported in a sufficiently small disk around zero and whose value at zero is nonzero. The nonnegative test function \(|v|^2\) has Fourier support strictly inside the gap. Its integral against \(p\) is strictly positive, since \(p(0)=1\). This contradicts spectral orthogonality. The limit therefore contains two genuinely independent logical amplitudes.
+
+Let \(g_*\) be the supremal common disk radius among all such normalized bounded entire pairs, measured in angular Fourier frequency. If \(n_{\min}(t)\) is the optimal spin-code length, then \[
+ \liminf_{t\to\infty}\frac{n_{\min}(t)}{t^2}\ \ge\ \frac{16}{g_*^2}.
+\] Apply the theorem on a subsequence realizing the liminf with guaranteed cutoff \(d=2t+1\), using the existing quadratic lower and upper bounds to ensure a finite positive limiting ratio. The factor 16 follows from \(g=2d/\sqrt n\) and \(d/t\to2\). This implication retains the full complex spinor. A converse taking planar pairs back to finite exact spin codes remains open.
+
+The triangular theta example gives \(g_*\ge\sqrt{4\pi/\sqrt3}\). Thus \(16/g_*^2\le4\sqrt3/\pi\), so any argument using this planar condition alone has a precise ceiling. The triangular example does not establish attainability on the sphere.
+
+\section{The planar spinor gap exactly controls superpolynomially accurate symmetric spin codes}\label{the-planar-spinor-gap-exactly-controls-superpolynomially-accurate-symmetric-spin-codes}
+
+Let \(V_n=\operatorname{Sym}^n\mathbb C^2\), with the unnormalized Hilbert--Schmidt inner product on its operators. Let \(\Pi_{n,<d}\) be orthogonal projection onto the conjugation spin ranks \(0,1,\ldots,d-1\). For an orthonormal encoding \(U_n:\mathbb C^2\to V_n\) define the total low-rank residual \[
+ \epsilon_{n,d}(U_n)=\max_{i=1,2,3}\|\Pi_{n,<d}(U_n\sigma_i U_n^*)\|_{\rm HS}.
+\] Zero residual is exactly detection on fewer than \(d\) sites. This norm controls the whole low-rank tensor space at once.
+
+Let \(g_*\) denote the supremal open-disk Fourier gap in angular frequency for a bounded entire planar Bargmann spinor, with the weighting and Fourier conventions in the planar limit theorem. The following three suprema of \(d/\sqrt n\) agree:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The asymptotically attainable values with residual \(o(1/n)\), including subsequences.
+\item
+  The asymptotically attainable values with residual \(O_K(n^{-K})\) for every fixed \(K\).
+\item
+  \(g_*/2\).
+\end{enumerate}
+
+More precisely, every fixed \(s<g_*/2\) has a sequence for all sufficiently large integers \(n\), with \(d=\lfloor s\sqrt n\rfloor\) and the second residual bound. Conversely, every subsequential limit of \(d/\sqrt n\) with the first residual bound is at most \(g_*/2\). Neither conclusion requires a maximizing planar spinor. In particular the hexagonal planar construction yields superpolynomially accurate spin encodings for every fixed \(n/t^2\to C>4\sqrt3/\pi\) with detected cutoff \(d=2t+1\). For approximate spin coding in this residual norm, the scalar planar estimates bracket the leading length coefficient between \(4/1.813801\) and \(4\sqrt3/\pi\). Exact finite spin codes remain a different problem.
+
+\subsection{From a planar gap to finite spins}\label{from-a-planar-gap-to-finite-spins}
+
+By the Schwartz regularization and Weyl--Husimi identity, use a fixed orthonormal one-mode Schwartz doublet with a gap strictly larger than \(2s\). Denote its three embedded Pauli operators by \(X\), suppressing the Pauli index. These are Schwartz operators: their kernels are Schwartz functions on \(\mathbb R^2\), or equivalently their Hermite matrices \(X_{ij}\) decay faster than every joint inverse polynomial. The equivalence follows by applying arbitrarily many powers of the harmonic oscillator in each kernel variable and expanding in Hermite functions. The Weyl characteristic transform \[
+ \chi_X(z)=\operatorname{Tr}(W(z)^*X),\qquad z=(u,v),
+\] is a partial Fourier transform of the kernel after an invertible midpoint-coordinate change, up to the Weyl sign convention. It is an isomorphism of Schwartz spaces. The angular Husimi frequency has length \(\sqrt2|z|\); thus all three characteristics vanish on a neighborhood of \(\{|z|^2/2\le c\}\) for a fixed \(c>s^2\).
+
+Identify the oscillator number vectors \(0,\ldots,n\) with the Dicke basis. Write \(E_nY\) for the finite upper-left block of a Schwartz matrix. The spin raising, lowering and axial generators are exactly \[
+ J_+=b^\dagger\sqrt{n-N},\qquad J_-=\sqrt{n-N}\,b,\qquad J_z=N-n/2,
+\] on this finite span, with \(N=b^\dagger b\). On its operator space form the nonnegative self-adjoint scaled conjugation Casimir \[
+ C_n=\frac{\operatorname{ad}_{J_z}^2+
+   (\operatorname{ad}_{J_+}\operatorname{ad}_{J_-}
+    +\operatorname{ad}_{J_-}\operatorname{ad}_{J_+})/2}{n}.
+\] Its eigenvalues on the spin-rank \(\ell\) tensors are \(\ell(\ell+1)/n\). Its leading oscillator operator is \(L=\operatorname{ad}_{b^\dagger}\operatorname{ad}_b\); the two oscillator commutators commute because \([b,b^\dagger]=I\). The canonical Weyl commutators give \[
+ \chi_{LY}(z)=(|z|^2/2)\chi_Y(z).
+\] Indeed \(W(z)=\exp(\alpha b^\dagger-\bar\alpha b)\) with \(\alpha=(u+iv)/\sqrt2\), so the two commutators act by the factors \(\alpha,\bar\alpha\) on the characteristic. As a normalization check, \(X=|0\rangle\langle0|\) gives \(\langle E_nX,C_n E_n X\rangle=1\) at every \(n\), equal to the mean of \(|z|^2/2\) under its normalized Gaussian characteristic power.
+
+For each fixed integer \(m\ge1\), there are operators \(D_j\), finite sums of left and right multiplication by oscillator polynomials, such that \[
+ C_nE_nY=E_n\left(LY+\sum_{j=1}^{m-1}n^{-j}D_jY\right)
+          +O_{\rm HS}(n^{-m}).
+ \tag{4.1}
+\] The remainder is uniform on bounded families of Schwartz matrices. To see this, expand each factor \(J_+/\sqrt n=b^\dagger\sqrt{1-N/n}\) and its adjoint. For \(0\le x\le1\), the residual after Taylor expansion of \(\sqrt{1-x}\) through degree \(m-1\) is bounded by \(C_m x^m\), including at one by continuity of the residual divided by \(x^m\). Each entry in a left or right product consequently has remainder bounded by \(n^{-m}\) times a fixed polynomial in its row and column indices times finitely many neighboring entries of \(Y\). Summing squares uses finitely many Schwartz seminorms. The axial part contributes \(n^{-1}\operatorname{ad}_N^2\). Terms crossing the finite upper boundary involve indices within a bounded distance of \(n\) and are smaller than any inverse power even after the polynomial factors. The lower boundary is already the oscillator vacuum boundary. This proves (4.1), including compositions of the two commutators.
+
+Under the midpoint Fourier change, polynomial left or right multiplication by \(b,b^\dagger\) becomes a polynomial-coefficient differential operator. Thus each \(D_j\) preserves vanishing of the characteristic on any open disk. This property at every order distinguishes (4.1) from a leading-order contraction alone.
+
+For \(0\le\lambda\le c\), let \(R_\lambda\) divide the transformed source by \(|z|^2/2-\lambda\) on its support. Use a single smooth cutoff which is one on that support and zero on a slightly enlarged disk \(|z|^2/2\le c\), contained inside the gap. This gives a uniformly continuous family of operators on the Schwartz space of these gapped sources. In particular \((L-\lambda)R_\lambda X=X\). For a fixed \(m\), define recursively \[
+ Y_0=R_\lambda X,\qquad
+ Y_q=-R_\lambda\sum_{j=1}^q D_j Y_{q-j}\quad (1\le q<m).
+\] Each finite family is uniformly Schwartz for \(\lambda\in[0,c]\) and retains the original gap. By (4.1) and cancellation of like powers, \[
+ (C_n-\lambda)\sum_{q=0}^{m-1}n^{-q} E_nY_q=E_nX+O_{\rm HS}(n^{-m}).
+\] Pair this equation with any normalized eigenoperator of \(C_n\) of eigenvalue \(\lambda\le c\). Its coefficient in \(E_nX\) is \(O(n^{-m})\), uniformly even in a degenerate eigenspace. There are at most \((n+1)^2\) basis eigenoperators. Since \(m\) is arbitrary, the whole projected norm decays faster than any inverse power. For \(d=\lfloor s\sqrt n\rfloor\) all retained eigenvalues eventually lie below \(c\).
+
+Finally, the two truncated Schwartz states have Gram matrix \(I+O(n^{-m})\) for all \(m\) by decay of their number coefficients. Multiplying the frame by its inverse Gram square root changes all three finite Pauli operators by \(O_{\rm HS}(n^{-m})\) to every order. It yields genuine orthonormal spin encodings with the asserted residual.
+
+Every spin operator in the detected ranks with operator norm at most one has Hilbert--Schmidt norm at most \(\sqrt{n+1}\). Hence the superpolynomial conclusion also holds uniformly for its three traceless compression coordinates. An arbitrary bounded observable on fewer than \(d\) sites restricts to this space on \(V_n\). By trace-norm duality the corresponding reduced logical Pauli operators have superpolynomially small trace norm for erasure of any fixed subset of fewer than \(d\) sites, uniformly in the choice of subset.
+
+\subsection{From small finite residuals back to the plane}\label{from-small-finite-residuals-back-to-the-plane}
+
+Let \(p_{\max,n}\) be the largest total coherent probability of the logical doublet. The coherent resolution of the identity gives \(p_{\max,n}\ge2/(n+1)\). Rotate a maximizer to the pole and normalize by this peak as in the compactness proof. For any one of its smooth radial cutoff multipliers \(a(\ell/R)\) supported strictly inside the proposed scaled gap, all retained ranks eventually satisfy \(\ell<d\). Filtering a coherent symbol is the same as filtering its operator under the conjugation spin decomposition, by equivariance. The filtered unnormalized symbol of a logical Pauli is bounded uniformly in position by \(\|a\|_\infty\epsilon_{n,d}\): evaluate the Hilbert--Schmidt pairing with a coherent rank-one projector of norm one. Therefore all the peak-normalized filtered symbols converge uniformly to zero when \(n\epsilon_{n,d}\to0\). The localized multiplier kernel, Montel limit, and independence argument from the exact proof then apply unchanged. The output has angular disk gap at least \(2\lim d/\sqrt n\) on each convergent subsequence. This proves the converse and the equality of the three suprema.
+
+This result identifies the resolution at which the planar obstruction can be seen. It does not construct exact finite-spin codes, give equality at the hexagonal endpoint, or identify a finite correction that separates exact encodings from these approximants.
+
+\subsection{Erasing almost linearly many qubits}\label{erasing-almost-linearly-many-qubits}
+
+The same encodings make the trace norm of every erased-system logical Pauli smaller than every inverse power for every sequence of erased-subset sizes \(k=o(n/\log n)\). This metric can tolerate far more erasures than the strong angular residual cutoff \(d\).
+
+In fact the reduction from \(V_n\) to the state of any \(k\) of its qubits acts diagonally between the Hilbert--Schmidt rank decompositions. Each spin rank \(r>k\) disappears. On \(r\le k\) its squared singular value is \[
+ h_{n,k}(r)^2
+ =\frac{n+1}{k+1}
+ \prod_{j=k+1}^n\left(1-\frac{r(r+1)}{j(j+1)}\right)
+ \le\frac{n+1}{k+1}\exp\left[-r(r+1)\left(\frac1{k+1}-\frac1{n+1}\right)\right].
+\] For example derive the product by taking the ratio of the coherent-projector coefficients \((j!)^2/[(j-r)!(j+r+1)!]\) at consecutive spins. Partial trace sends each coherent projector to the corresponding coherent projector on the smaller symmetric space. Rotation covariance and multiplicity one fix the entire action. The exponential bound uses \(1-x\le e^{-x}\) and a telescoping sum.
+
+For any embedded logical Pauli \(X_n\), split its ranks below and above \(d\), apply these singular values, use \(\|X_n\|_{\rm HS}=\sqrt2\), and take \(\|\cdot\|_1\le\sqrt{k+1}\|\cdot\|_{\rm HS}\) in the reduced symmetric space. This gives \[
+\left\|\operatorname{Tr}_{n-k}X_n\right\|_1
+\le\sqrt{n+1}\left[
+  \epsilon_{n,d}
+  +\sqrt2\exp\left(-\tfrac{d(d+1)}2
+           \left(\tfrac1{k+1}-\tfrac1{n+1}\right)\right)\right].
+\] Taking any fixed \(0<s<g_*/2\) and \(d=\lfloor s\sqrt n\rfloor\) proves the claim. By permutation symmetry it is uniform in the choice of the erased subset. This statement concerns information available to the erased subsystem.
+
+\section{Exponentially small recovery error at the planar coefficient}\label{exponentially-small-recovery-error-at-the-planar-coefficient}
+
+Let \(g_*\) be the supremal common angular Fourier gap of the three traceless planar Bargmann symbols, in the convention of the planar limit, and put \(C_{\mathrm{ap}}=16/g_*^2\). Fix \(C>C_{\mathrm{ap}}\) and any sequence \(n,t\to\infty\) with \(n/t^2\to C\). There are orthonormal symmetric two-column encodings \(V_n\) with \[
+ \epsilon_{n,2t+1}(V_n)
+ =\max_i\left\|\Pi_{n,<2t+1}(V_n\sigma_iV_n^*)\right\|_{\rm HS}
+ \le e^{-c\sqrt n}
+\] for some \(c>0\) independent of \(n\). Consequently a single recovery against all coherent weight-\(t\) errors can have worst-case diamond error \(e^{-c' t}\) at every such coefficient. The same planar lower threshold applies to that accuracy class. This is an achievability result for approximate recovery. It gives no exact zero of the finite Knill--Laflamme equations. The constants may depend on the margin above \(C_{\mathrm{ap}}\).
+
+The previous superpolynomial transfer expands the spin Casimir against a fixed Schwartz seed with estimates at each fixed order. An exponential bound requires estimates at order proportional to \(\sqrt n\). Two facts make this possible here. A compact smoothing kernel varying with \(n\) controls the first \(O(\sqrt n)\) derivatives, while preserving the exact oscillator gap. Also the oscillator resolvent cancels two orders from each spin Casimir correction.
+
+\subsection{The variable smoothing and finite word norms}\label{the-variable-smoothing-and-finite-word-norms}
+
+Use the Weyl displacement coordinates \(\zeta=(u,v)\) of the Schwartz construction. Choose a fixed orthonormal Schwartz pair with traceless Weyl gap \(r_0>\sqrt2\,(2/\sqrt C)\). Such a pair exists by the Schwartz regularization theorem for the definition of \(g_*\). Choose a fixed \(a>0\) small enough that Weyl averaging in a square of radius \(2a\) in each coordinate loses less than half this strict gap margin. Set \(b_J\) to be the convolution of \(J\) uniform probability laws on \([-a/J,a/J]\) and one smooth probability bump supported in \([-a/J,a/J]\). The final smooth bump may be an even rescaling of one fixed bump. The support of each \(b_J\) is in \([-2a,2a]\), and \(b_J\) converges weakly to point mass at zero.
+
+Average the Weyl operators with weight \(b_J(u)b_J(v)\) to obtain \(A_J\). This is a contraction and tends strongly to identity on each fixed \(L^2\) word. Every traceless Weyl entry for the filtered pair is an average of the original entry at \(\zeta+\zeta_1-\zeta_2\), with a scalar Weyl phase independent of the logical labels. Thus the filtered pair has a fixed gap \(r>\sqrt2\,(2/\sqrt C)\) for all \(J\). In particular the two words are orthogonal with equal norms by evaluating at \(\zeta=0\). Their common norm tends to one. Normalize the filtered pair by this common norm and call its three oscillator Pauli operators \(X_J\).
+
+For a function on a fixed Euclidean space, let \(W_k\) denote the maximum of the \(L^2\) norms after applying any word of at most \(k\) coordinate multiplications and partial derivatives. For a compact one-dimensional smoothing density as above, differentiating \(j\le J-1\) distinct uniform factors bounds its \(j\)-th derivative in uniform norm by \(C J(C J)^j\). Indeed each differentiated factor is a signed measure of variation \(J/a\) and at least one undifferentiated uniform factor of height \(J/(2a)\) remains. The extra smooth convolution preserves the bound. All these derivatives are supported in \([-2a,2a]\).
+
+The same estimate \(C J(CJ)^k\) holds after any coordinate-and-derivative word of length \(k\le J-1\), in \(L^2\). One can track derivatives of length \(j\) of a word of length \(k\) jointly for \(j+k\le J-1\). Adding a derivative raises the derivative index. Adding multiplication by \(x\) uses \(\partial^j(xf)=x\partial^j f+j\partial^{j-1}f\), with \(|x|\le2a\) on the support and \(j\le J\). An extra fixed factor per letter absorbs the two terms. Fourier transformation acts on the primitive letters by interchanging multiplications and derivatives up to constant phases. Fixed linear changes of coordinates and rescalings only multiply the word bounds by \(D^k\) for some fixed \(D\).
+
+The kernel of \(A_J\) is, up to Fourier normalization, \[
+ K_J(x,y)=b_J(x-y)\widehat b_J(-(x+y)/2).
+\] The word bounds just proved and the fixed change of coordinates give \(W_k(K_J)\le C J^2(CJ)^k\) for \(k\le J-1\). Cauchy--Schwarz in the integral kernel bounds every word on \(A_J f\) by the \(L^2\) norm of that word on the first kernel variable times \(\|f\|_2\). Taking tensor products for the normalized oscillator Pauli kernels and applying the Weyl change of variables and partial Fourier transform yields, for \(\chi_J=\chi_{X_J}\), \[
+ W_k(\chi_J)\le C J^4(CJ)^k
+ \le C J^4 A^k\frac{(k+J)!}{J!},\qquad k\le J-1,                 \tag{5.1}
+\] with fixed constants. This proof applies to each of the three embedded Pauli operators.
+
+\subsection{Spin Casimir with an order-uniform remainder}\label{spin-casimir-with-an-order-uniform-remainder}
+
+Let \(b,b^*\) be oscillator annihilation and creation and let \(N=b^*b\). On the Fock states \(0,\ldots,n\), set \(J_+=b^*\sqrt{n-N}\), \(J_-=\sqrt{n-N}\,b\) and \(J_z=N-n/2\). Denote restriction of an oscillator matrix to the first \(n+1\) rows and columns by \(E_n\). The nonnegative self-adjoint physical Casimir \[
+ C_n=\frac{\operatorname{ad}_{J_z}^2+
+ (\operatorname{ad}_{J_+}\operatorname{ad}_{J_-}+
+  \operatorname{ad}_{J_-}\operatorname{ad}_{J_+})/2}{n}
+\] has eigenvalue \(\ell(\ell+1)/n\) on spin rank \(\ell\). The leading oscillator Casimir \(L=\operatorname{ad}_{b^*}\operatorname{ad}_{b}\) has Weyl multiplier \(|\zeta|^2/2\). All Weyl norms below use the Plancherel normalization.
+
+For clarity, extend \(A_{+,n}=J_+/\sqrt n\) and \(A_{-,n}=J_-/\sqrt n\) to the full oscillator by using \(s(N/n)=\sqrt{(1-N/n)_+}\), as \(b^*s(N/n)\) and \(s(N/n)b\) respectively. They preserve the finite block and its complement. The \(N\)-commutator also commutes with \(E_n\). Thus comparison with oscillator polynomial operators can be made \textbf{before} compressing by \(E_n\), with no boundary remainder.
+
+Let \(c_i\) be the Taylor coefficients of \(\sqrt{1-u}\), with \(c_0=1\). The \(|c_i|\) for \(i\ge1\) sum to one. For all real \(u\ge0\), the error in the sum through degree \(h-1\) is at most \(2u^h\). On \([0,1]\) use the convergent coefficient tail, and for \(u>1\) bound the partial polynomial directly since \(s(u)=0\). Consequently for \(u,v\ge0\) \[
+ \left|s(u)s(v)-\sum_{i+j<h}c_i c_j u^i v^j\right|
+ \le 2(h+1)(u+v)^h.
+\] To prove this, first truncate the \(u\) factor and leave \(s(v)\); in each degree \(i<h\) then truncate the \(v\) factor at degree \(h-1-i\). Bound each term by \((u+v)^h\).
+
+Insert these finite series in the Casimir and collect equal powers to define \(D_j\), with \(D_0=L\). At \(j\ge1\), the correction is a sum of products of two oscillator commutators of total word length \(2j+2\), using \(b^*N^i\) and \(N^i b\) in the ladder. The additional term \(\operatorname{ad}_{N}^{2}\) is at \(j=1\) and has the same length four. For any Schwartz matrix \(Y\) and all \(h\ge1\), \[
+ \left\| C_n E_nY-E_n\sum_{j=0}^{h-1}n^{-j}D_jY\right\|_{\rm HS}
+ \le K^h n^{-h} W_{2h+2}(\chi_Y).                              \tag{5.2}
+\] Here is an explicit remainder estimate. Each two-ladder term has finitely many fixed shifts of the two Fock indices and a product of two square-root ladder amplitudes. At input indices \(i,j\), the latter is at most \(C(i+j+1)\). The two arguments \(u,v\) differ from one of \(i/n,j/n\) by bounded shifts, and are nonnegative whenever that term has a nonzero ladder amplitude. Thus the displayed scalar remainder is at most \(C^h n^{-h}(i+j+1)^h\), changing \(C\) to cover the shifts. The \(L^2\) norm of the entrywise bound with the ladder amplitudes is controlled by \(C^h n^{-h}\|(N_L+N_R+1)^{h+1}Y\|_{\rm HS}\), where \(N_L,N_R\) are left and right multiplication by \(N\). In Weyl coordinates this polynomial has word length \(2h+2\) and coefficient absolute sum at most \(C^h\), giving (5.2).
+
+\subsection{Two orders per resolvent step}\label{two-orders-per-resolvent-step}
+
+Fix \(c<r^2/2\) with \((2/\sqrt C)^2<c\). For \(0\le\lambda\le c\), define \(R_\lambda\) on smooth symbols vanishing on \(|\zeta|<r\) by multiplication by \((|\zeta|^2/2-\lambda)^{-1}\) for \(|\zeta|>r_*\), with \(\sqrt{2c}<r_*<r\), and zero inside. The two definitions agree smoothly on the intervening region because the source vanishes there. In all products below, multiplier derivative estimates are needed only at \(|\zeta|\ge r_*\). There, each of \[
+ q(\zeta)=(|\zeta|^2/2-\lambda)^{-1},
+ \qquad \zeta_i\zeta_j q(\zeta)
+\] extends to a uniformly bounded holomorphic function in a fixed-size complex polydisk around \(\zeta\). The real denominator is bounded below by a fixed positive multiple of \(1+|\zeta|^2\), and a sufficiently small fixed complex radius changes it by at most half that bound. The same estimate bounds the numerator of \(\zeta_i\zeta_j q\). Cauchy's estimate therefore bounds all derivatives of order \(i\) by \(C D^i i!\), uniformly in \(\lambda\). No cutoff derivative near the possible poles enters.
+
+For any shifted factorial bound \(W_k(f)\le M A^k(k+s)!\) with \(s\ge0\), multiplication by any of these multipliers costs at most \(2C\) uniformly in \(k,s\), provided \(A\ge2D\). In the noncommutative word Leibniz expansion, at most \(\binom ki\) summands put \(i\) derivatives on the multiplier, leaving a word of length at most \(k-i\) on \(f\). Coordinates commute with the multiplier. Use \(\binom ki i!(k-i+s)!/(k+s)!\le1\) and sum the resulting geometric series. The statement also holds when the bound is available only through some finite order \(k\).
+
+The crucial degree refinement is that \(R_\lambda D_j\), on symbols vanishing in the gap, is a sum of words of length at most \(2j\) preceded by the allowed multipliers above. Its coefficient absolute sum is bounded by \(K^j\). To see this, expand an oscillator commutator by the exact identity \[
+ [B_1\cdots B_d,Y]=
+ \sum_{i=1}^d B_1\cdots B_{i-1}[B_i,Y]B_{i+1}\cdots B_d,\qquad B_i\in\{b,b^*\}.
+\] In Weyl coordinates \(Y\mapsto [B_i,Y]\) is multiplication by a linear coordinate. Every other basic left or right action is a fixed linear combination of coordinate and derivative letters. This follows either by transforming the oscillator operators in the two kernel variables or by using the Weyl commutators. Thus each full-length word of a single oscillator commutator has one designated coordinate factor.
+
+In a product of two such commutators of total length \(2j+2\), every word has two designated coordinates. Move just these two to the far left. Every commutation defect is a constant and leaves a word shorter by two. Telescoping over the \(O(j)\) swaps and keeping the remaining words in their original order avoids factorial growth in coefficients. The two coordinates at the far left are absorbed by the multiplier \(R_\lambda\). The other terms already have length at most \(2j\) and use the unmodified multiplier. The power-series coefficients have absolute value at most one, the sum has \(O(j)\) pairs at order \(j\), and expanding the basic actions costs only a fixed factor per letter. This proves the asserted \(K^j\) bound. The same argument covers \(\operatorname{ad}_N^2\) at \(j=1\).
+
+\subsection{Exponential residual}\label{exponential-residual}
+
+Fix a truncation order \(m\) and take \(J=4m+10\). For \(\lambda\in[0,c]\), put \[
+ y_0=R_\lambda\chi_J,\qquad
+ y_q=-\sum_{j=1}^q R_\lambda D_j y_{q-j},\quad 1\le q<m,
+\] writing \(D_j\) also for the Weyl-coordinate operators. All \(y_q\) retain the fixed gap, since differentiation and multiplication preserve the open zero region. They are smooth Schwartz functions for every finite \(m\). The multiplier bound, degree refinement and (5.1) imply \[
+ W_k(y_q)\le C J^4 A^k B^{q+1}\frac{(k+J+2q)!}{J!},
+ \qquad k+2q\le2m+2.                                           \tag{5.3}
+\] For induction, a term \(R_\lambda D_j y_{q-j}\) uses at most \(2j\) extra letters. The factorial at this higher word length is at most \((k+J+2q)!\) by the induction hypothesis. This keeps the total order within \(2m+2<J-1\). The coefficient growth in the term is at most a fixed multiplier constant times \(K^j A^{2j}/B^j\) relative to (5.3). Choose \(B\) once so that their sum over \(j\ge1\) is at most one. The base case uses (5.1) and the same multiplier estimate.
+
+Let \(Y_q\) be the corresponding oscillator matrices. The recursion has canceled every coefficient below \(n^{-m}\) in \[
+ (C_n-\lambda)E_n\sum_{q=0}^{m-1}n^{-q}Y_q=E_nX_J+\mathcal R .
+\] Apply (5.2) at order \(h=m-q\) to the \(q\)-th term and use (5.3) with \(k=2h+2\). The factorial index is \(2m+J+2\) for every summand. It follows that \[
+ \|\mathcal R\|_{\rm HS}
+ \le C J^4 m (K/n)^m\frac{(2m+J+2)!}{J!}
+ \le C m^7(K' m^2/n)^m .
+\] Taking \(m=\lfloor a_0\sqrt n\rfloor\) with a sufficiently small fixed \(a_0>0\) bounds this by \(e^{-c_0\sqrt n}\). The constants are uniform in \(\lambda\in[0,c]\).
+
+If a unit spin tensor has eigenvalue \(\lambda\le c\) for \(C_n\), its pairing with the left side of the last displayed resolvent identity is zero by self-adjointness. Hence its coefficient in \(E_nX_J\) is bounded by \(e^{-c_0\sqrt n}\). Summing squares over at most \((n+1)^2\) unit tensors preserves exponential decay. For all large \(n\) this includes every tensor through rank \(2t\).
+
+Finally, the two finite-spin words before normalization have Gram matrix exponentially close to the identity. Their omitted oscillator norm above number \(n\) is bounded by \((n+1)^{-m}\|N^m f_J\|_2\) for either normalized smoothed word \(f_J\). The word bound for \(A_J f\), with \(N^m\) of length \(2m\), gives \(C J^2(n+1)^{-m}(C J)^{2m}\). The same choice \(m=\lfloor a_0\sqrt n\rfloor\), reduced by a fixed factor if needed, makes this exponentially small. Polar orthonormalization therefore changes the truncated Pauli operators by an exponentially small Hilbert--Schmidt amount and completes the finite-spin assertion.
+
+\subsection{Supported accuracy and comparison with exact correction}\label{supported-accuracy-and-comparison-with-exact-correction}
+
+Fix an integer support cutoff \(h=h(n)\le n\) with \(h/(\log n)^2\to\infty\). The same proof gives an orthonormal encoding supported on Dicke weights \(0,\ldots,h\) with \(\epsilon_{n,2t+1}\le e^{-c\sqrt h}\), and a single recovery with diamond error \(e^{-c'\sqrt h}\). Take \(m=\lfloor a_0\sqrt h\rfloor\), keep the physical Casimir at length \(n\), and truncate the oscillator words at \(h\) in the final masked frame. The resolvent error still has the factor \((K'm^2/n)^m\le (K'a_0^2)^m\), and the word tail from the original length-\(n\) truncation argument now has denominator \((h+1)^m\). Both errors decay exponentially in \(\sqrt h\). Polynomial factors in \(n\), including the count of low-spin tensors and the operational conversion, are absorbed by \(\sqrt h/\log n\to\infty\).
+
+In particular, in the entire range \((\log n)^2\ll h\le b\sqrt n\) for a suitably small fixed \(b>0\), the best common-recovery diamond error among encodings supported in \(0,\ldots,h\) has \[
+ -\log\delta_{\mathrm{opt}}(n,t,h)=\Theta(\sqrt h)
+ \qquad\text{when }n/t^2\to C>C_{\mathrm{ap}}.
+\] The lower error bound is the logarithmic excitation estimate with \(e_{h+1}=0\). Its extra power of \(n\) costs only \(O(\log n)\) in the logarithm. This supplies a quantitative converse and achievability within the same support class.
+
+Also take any fixed \(0<\eta<\min(C,0.58797)\), and choose \(h=\lfloor\eta t^2\rfloor\). This support allows exponential accuracy \(e^{-c_\eta t}\) on each strictly interior coefficient \(C>C_{\mathrm{ap}}\). Exact correction at the same radius is impossible on the entire support interval by the exact joint diameter bound. For sufficiently small fixed \(\eta>0\), the general exponential recovery spread bound also gives an \(e^{-C_\eta t}\) lower bound on diamond error in this support class, because \(n/h\) is bounded and the omitted mass is zero.
+
+These conclusions hold without assuming that the hexagonal field is optimal on the plane. In particular they apply at every \(C>4\sqrt3/\pi\). A length bound strictly above \(C_{\mathrm{ap}}\) must distinguish exact correction from encodings with exponential accuracy at each fixed interior ratio. The existence of exact codes near this coefficient remains open.
+
+\subsection{Conditioning required of exact exclusion certificates}\label{conditioning-required-of-exact-exclusion-certificates}
+
+Use the real Knill--Laflamme coordinate vector \(F(V)\) obtained by pairing each embedded logical Pauli with a Hilbert--Schmidt orthonormal Hermitian basis of the detected spin tensors. The approximate frames constructed above satisfy the isometry equations exactly and have \(\|F(V)\|_2\le\sqrt3\,\epsilon_{n,2t+1}\). Suppose a pointwise identity or a polynomial impossibility proof at the same lengths takes the form
+
+\[
+ -1=S(V)+\sum_j H_j(V)F_j(V)
+\] on orthonormal frames, with \(S(V)\ge0\) there. Any terms multiplying the isometry equations drop out on these frames. Evaluating on the exponential approximate encoding and using Cauchy--Schwarz yields
+
+\[
+ \|H(V)\|_2\ge \frac{e^{c\sqrt n}}{\sqrt3}.
+\]
+
+Thus such an exact exclusion at any fixed coefficient above \(C_{\mathrm{ap}}\) needs exponentially large multiplier values somewhere on the orthonormal frame manifold. In particular, polynomial multipliers with at most polynomial total coefficient \(\ell_1\) norm cannot suffice there, since every real or imaginary entry of an orthonormal frame has absolute value at most one. The statement applies regardless of the certificate degree and to any choice of the orthonormal detected coordinate basis. It gives a conditioning requirement on normalized certificates. The occurrence of exact finite-spin solutions above \(C_{\mathrm{ap}}\) remains undecided.
+
+\section{The optimal recovery exponent for a limited excitation span}\label{the-optimal-recovery-exponent-for-a-limited-excitation-span}
+
+Fix a constant \(C>C_{\rm ap}\) and a sequence \(n/t^2\to C\), where \(C_{\rm ap}\) is the planar threshold for approximate symmetric error correction. The noise consists of trace-preserving channels in the coherent span of physical Pauli errors on at most \(t\) sites. Each encoding uses one recovery channel for the whole noise class. Write \(\delta_{\rm opt}(n,t;h)\) for the infimum of its worst-case diamond error over two-dimensional encodings supported on Dicke levels \(0,\ldots,h-1\) in a chosen axis. Then, for \((\log n)^2\ll h\ll n\), \[
+             -\log\delta_{\rm opt}(n,t;h)=\Theta_C(\sqrt h).
+\] More precisely the comparison holds uniformly for \((\log n)^2\ll h\le\eta_C n\) for some fixed \(\eta_C>0\). The constants in the exponent need not agree. This is the order of the optimal accuracy as a function of occupied excitation span, at a fixed ratio of physical length to error count squared. The theorem does not identify the minimum physical length for exact correction.
+
+\subsection{A rotation that witnesses a logical signal}\label{a-rotation-that-witnesses-a-logical-signal}
+
+We first need a statement about any orthonormal logical frame \(W\), without hypotheses on its support. There are fixed positive \(B,R\) such that at least one of its logical Pauli matrices \(Y=W\sigma_iW^\dagger\) has \[
+ \left|\operatorname{Tr}\!\left(Y e^{2ir\boldsymbol u\cdot J/\sqrt n}\right)\right|
+ \ge n^{-B}
+\] for some unit axis \(\boldsymbol u\) and some \(0\le r\le R\).
+
+Indeed, let \(d=\lceil\sqrt{3n}\rceil\). The exact finite spin moment identity gives \[
+ \sum_i\|\Pi_{<d}(W\sigma_iW^\dagger)\|_{\rm HS}^2
+       \ge \frac4{n+1}\left(1-\frac{2n}{d(d+1)}\right)
+       \ge\frac4{3(n+1)}.
+\] This holds for every orthonormal logical frame, whatever its error-detection properties. The finite-spin observation theorem with \(A=2\) supplies one distribution of small rotations with angle \(2r/\sqrt n\) and bounded \(r\) for which the mean squared signal controls a fixed positive multiple of every low-rank squared norm simultaneously. Summing over the three Pauli operators shows that there is a logical signal of at least \(c'/\sqrt n\). This is more than needed for the claim. The axis in this argument rotates the observation and the physical support of the encoding stays in its specified basis. An independent derivation uses the weighted finite-difference energy of the axial spin tensors.
+
+\subsection{Bringing the witness into the physical error tests}\label{bringing-the-witness-into-the-physical-error-tests}
+
+Use coordinates in which the occupied levels of \(W\) are \(0,\ldots,h-1\) and \(J_z=N-nI/2\). For the observed axis put \(G=2(\boldsymbol u\cdot J +n u_z I/2)/\sqrt n\). This scalar shift preserves the absolute value of the real-rotation signal and \(\|G\|\le2\sqrt n\). On the first \(k+1\) levels each transverse ladder divided by \(\sqrt n\) has norm at most \(\sqrt{k+1}\), and the remaining longitudinal part is proportional to \(N/\sqrt n\). For \(k\le n\), \(k/\sqrt n\le\sqrt{k+1}\). It follows that for every unit vector \(v\) in the first \(h\) levels and every positive \(j\), \[
+ \|G^jv\|\le D^j(h+j)^{j/2}
+\] with an absolute \(D\). Each factor increases the largest supported level by at most one. The same bound works after reaching the top row by truncating \(k\) there. Consequently the entire function \(F(z)=\operatorname{Tr}(Y e^{izG})\) satisfies \(\sup_{|z|\le T}|F(z)|\le D_T\exp(D_T\sqrt h)\) for any fixed \(T\). Split its power series at \(j=h\). Below the split use the exponential series with \(\sqrt{2h}\) and above it sum \((DT\sqrt{2j})^j/j!\), which is summable independently of \(h\).
+
+Choose \(0<a<R\) so small that \(2 e a\sqrt n/(2t+1)<1/2\) eventually. There is a constant \(D_{C,R}\) for which \[
+              \sup_{|r|\le a}|F(r)|
+                    \ge \exp[-D_{C,R}(\sqrt h+\log n)].
+\tag{6.1}
+\] For completeness, any degree-\(m\) polynomial has supremum on \([-R,R]\) bounded by \(K^m\) times its supremum on \([-a,a]\), for a fixed \(K>1\). This follows by Lagrange interpolation at \(m+1\) equally spaced nodes and \(m!\ge(m/e)^m\). Use the Taylor polynomial at zero and the Cauchy estimate on a fixed circle \(T>4K(R+1)\). The remainder on both intervals is bounded by \(2D_T e^{D_T\sqrt h}(R/T)^{m+1}\). After multiplying by \(K^m\), this is smaller than \(n^{-B}/4\) for \(m=\lceil D'(\sqrt h+\log n)\rceil\) with sufficiently large fixed \(D'\). Applying the polynomial bound to the witness above gives (6.1).
+
+For the actual encoding supported in these levels, the Taylor polynomial for \(e^{irG}\) through degree \(2t\) is a physical tensor operator of maximum spin rank \(2t\). For real \(|r|\le a\) its operator norm is at most two and its distance from the rotation in operator norm is at most \((2a\sqrt n)^{2t+1}/(2t+1)!\le\exp(-b_C\sqrt n)\). This uses the integral remainder along the real axis and unitarity. If \(\epsilon\) is the Hilbert--Schmidt residual of the logical Pauli operators through rank \(2t\), this proves \[
+ \sup_{|r|\le a}|F(r)|\le 2\sqrt{n+1}\,\epsilon
+                                  +2\exp(-b_C\sqrt n)
+ \le D_C n^{5/8}\sqrt{\delta}+2\exp(-b_C\sqrt n).
+\] The last inequality is the physical coherent-noise converse at \(2t=O_C(\sqrt n)\). Compare with (6.1). Choosing \(\eta_C\) small enough absorbs the Taylor tail whenever \(h\le\eta_C n\). For \((\log n)^2\ll h\), all polynomial factors are absorbed in the constant times \(\sqrt h\) in the exponent. This proves \(\delta\ge\exp[-K_C\sqrt h]\). The argument also gives an excitation-tail tradeoff for an unrestricted frame \(V\). If the operator norm outside the first \(h\) levels is \(e_h\le1/2\), truncate and polar-normalize it to get a frame \(W\) within \(2e_h\). Unitarity on the real line then adds at most \(8e_h\) to the last upper bound when the small rotation is tested on \(V\).
+
+\subsection{Tails of individual exact logical states}\label{tails-of-individual-exact-logical-states}
+
+The previous bound on the largest logical tail also yields a necessary tail on \textbf{every individual} exact logical state, on \textbf{every axis}. For any fixed \(n/t^2\to C\in(0,\infty)\) there are \(b_C,k_C,\eta_C>0\) such that for all large \(n\), every exact encoding and every normalized logical word \(\psi\) satisfy \[
+      \Pr_\psi(N\ge h)\ \ge\ b_C\exp(-k_C\sqrt h),
+                       \qquad 2\le h\le\eta_C n .
+\] This assertion also applies at coefficients where existence of exact codes is a separate open problem.
+
+First, in each axis the maximum logical tail probability beyond \(H\) is at least \(b\exp(-K\sqrt H)\) for every \(2\le H\le\eta n\). For \(H\le b'\sqrt n\) this follows from the earlier finite-oscillator comparison, even down to fixed \(H\). For larger \(H\) projection, (6.1) and the unitary comparison above give the bound, since \(\log n\) is absorbed in \(\sqrt H\), and \(\eta\) can be decreased to absorb the Taylor remainder. Squaring the outside frame norm only changes the constants.
+
+To transfer this fact between logical words use a bounded polynomial in the number of excitations. For \(0\le x\le n\) set \(\cos\theta=1-2x/n\) with \(0\le\theta\le\pi\), and for integers \(l\ge16\) put \[
+ q_l(x)=1-\left(\frac{\sin(l\theta/2)}{l\sin(\theta/2)}\right)^2 .
+\] Use its limit at \(x=0\). The squared modulus of the mean of \(1,e^{i\theta},\ldots,e^{i(l-1)\theta}\) lies in \([0,1]\). The cosine expansion gives \[
+ q_l(x)=\frac2{l^2}\sum_{j=1}^{l-1}(l-j)(1-\cos j\theta),\qquad
+ \frac1{2048}\min(1,l^2x/n)\le q_l(x)\le 5\min(1,l^2x/n).
+\] In particular it is a polynomial of degree at most \(l-1\) in \(x\). For the upper bound use \(1-\cos(j\theta)\le(j\theta)^2/2\) and \(\theta\le\pi\sqrt{x/n}\). If \(l^2 x/n\ge2\) the defining expression gives \(q_l\ge1/2\). Otherwise \(\theta\le\pi\sqrt2/l\). Keep only the integers \(l/8\le j\le l/4\) in the nonnegative sum. There are at least \(l/16\), each satisfies \(l-j\ge3l/4\) and \(1-\cos(j\theta)\ge2j^2\theta^2/\pi^2\ge8j^2x/(\pi^2 n)\). These estimates imply the displayed lower constant.
+
+Choose the fixed integer \(B=2^{18}\). Apply the maximum-tail bound at \(H=Bh\) for \(h\le\eta n/B\), and write the resulting lower bound as \(m_h=b\exp(-K\sqrt{Bh})\), decreasing \(b\) to at most one. Set \[
+ r=\left\lceil\frac{\log(2/m_h)}{\log(32/5)}\right\rceil,\qquad
+ l=\lfloor\alpha\sqrt{n/h}\rfloor .
+\] Thus \(r\le D\sqrt h\) with \(D\) independent of the small parameter \(\alpha\). Choose a fixed \(\alpha>0\) with \(B\alpha^2\le1\) and \(D\alpha\sqrt n\le2t\) for all large \(n\). Reduce \(\eta_C\) if necessary so that \(l\ge16\) and \(l\ge\alpha\sqrt{n/h}/2\) throughout the claimed range. The preceding inequalities imply \(q_l(x)\le U=5\alpha^2\) for \(x\le h\), and \(q_l(x)\ge L=32\alpha^2\) for \(x\ge Bh\). Their ratio \(L/U=32/5\) survives arbitrarily small \(\alpha\). This allows \(r(l-1)\le2t\) while keeping \(U^r\le m_h L^r/2\).
+
+Exact error correction makes the expectation of \(q_l(N)^r\) identical in all logical words, since it is a polynomial of degree at most \(2t\) in a sum of single-site number operators. In a word attaining the maximum tail beyond \(Bh\) its expectation is at least \(m_h L^r\). In any word \(\psi\) it is at most \(U^r+\Pr_\psi(N\ge h)\), because \(0\le q_l\le1\). Subtraction gives \(\Pr_\psi(N\ge h)\ge m_h L^r/2\ge b_C\exp(-k_C\sqrt h)\) as claimed.
+
+\subsection{Attaining the order}\label{attaining-the-order}
+
+Choose the exponentially accurate finite-spin construction with expansion order \(m=\lfloor a_0\sqrt h\rfloor\), smoothing order \(J=4m+10\) and a sufficiently small fixed \(a_0\). Before truncation to \(h\) levels its angular residual is at most a fixed polynomial in \(n\) times \((K m^2/n)^m\), by the same resolvent expansion. The additional discarded tail is bounded in norm by \(h^{-m}\|N^m f_J\|\), at most a polynomial factor times \((K m^2/h)^m\). Since \(h\le n\), both powers are at most \(\exp(-c_C\sqrt h)\). Normalization and the common-recovery bound cost at most polynomial factors in \(n\) and an absolute change in the exponent. The hypothesis \(\sqrt h\gg\log n\) absorbs these losses. This proves the matching upper bound on \(\delta_{\rm opt}\). The earlier polar-cap lower bound reached \(h\le b\sqrt n\) using an oscillator comparison. The direct finite-spin observation here covers the entire mesoscopic interval.
+
+\section{Discussion}\label{discussion}
+
+The endpoint remains open. In particular, exponential accuracy is not an exact zero of the finite physical equations.

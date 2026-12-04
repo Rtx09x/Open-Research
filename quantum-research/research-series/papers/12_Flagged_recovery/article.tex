@@ -1,0 +1,58 @@
+\section{Introduction}\label{introduction}
+
+When the target channel includes an erasure flag, excessive acceptance is no better than excessive rejection. The receiver must balance the mass it returns against the probability of a wrong logical correction. Stabilizer syndromes \cite{gott} are orthogonal, so this decision can be made sector by sector. We derive its optimum for a fixed sender, then estimate when a random sender cannot meet a specified target.
+
+\section{A flagged channel as the recovery target}\label{a-flagged-channel-as-the-recovery-target}
+
+Let \(T\subset\mathbb F_2^{2m}\) be an isotropic stabilizer subspace of dimension \(m-2\). Encode onto its entire four-dimensional sector. On each transmitted qubit the noise is \(\mathcal D_p(\rho)=(1-p)\rho+(p/3)(X\rho X+Y\rho Y+Z\rho Z)\). The receiver can return a four-dimensional output or an orthogonal erasure flag. The target transmits with probability \(b\) and otherwise erases. We use normalized Choi half-trace distance \(\epsilon_\Phi=\frac12\|J(\mathcal R\mathcal N)-J(\mathcal E)\|_1\), not diamond distance.
+
+\section{The exact optimal selector}\label{the-exact-optimal-selector}
+
+Index each physical error coset modulo \(T\) by a syndrome \(s\) and one of 16 logical Paulis \(\ell\). Let \(P_{s\ell}\) be its probability, \(p_s=\sum_\ell P_{s\ell}\) and \(M_s=\max_\ell P_{s\ell}\). Define
+
+\[ C_b=\max\left\{\sum_s M_s u_s:0\le u_s\le1,\quad\sum_s p_su_s=b\right\}.\]
+
+\textbf{Theorem 1.} The infimum of the normalized Choi half-distance over all trace-preserving receivers equals \(b-C_b\). It is attained by ordering the syndromes by decreasing reliability \(M_s/p_s\) and splitting a boundary syndrome when necessary.
+
+\textbf{Proof.} Orthogonal syndrome sectors can be read without disturbing the output. In sector \(s\), let \(R_s\) be the successful trace-nonincreasing component of a decoder and \(u_s=\operatorname{Tr}R_s(I/4)\). Every logical Bell input has the same receiver marginal, hence the same success probability. The 16 nonnegative post-recovery overlaps with the target Bell vector sum to \(u_s\), since the input Bell projectors resolve the identity. Thus target mass \(t\le\sum_sM_su_s\) and success mass \(a=\sum_sp_su_s\). Measuring target success, wrong success and flag gives probabilities \((t,a-t,1-a)\) instead of \((b,0,1-b)\). If \(a\le b\), increasing acceptance to mass \(b\) shows \(t\le C_b\). If \(a\ge b\), trimming to \(b\) loses at most \(a-b\) target mass, hence \(t\le C_b+a-b\). In both cases the resulting total variation is at least \(b-C_b\). Conversely the most probable Pauli correction in each accepted sector gives a successful Bell-diagonal block of target mass \(C_b\) and a flag block identical to the target. The bound is attained. Transferring accepted mass from lower to higher reliability cannot reduce \(C_b\), proving the sorting rule. \(\square\)
+
+\section{The obstruction from uniform quotient statistics}\label{the-obstruction-from-uniform-quotient-statistics}
+
+Let \(\Delta_T\) be total variation distance of the quotient distribution from uniform on \(2^{m+2}\) labels. At \(b=1/2\), test the function \(u_s1_{\ell=\ell_s}\), with \(\ell_s\) the most probable logical correction. Its uniform expectation is one sixteenth of the uniform syndrome expectation of \(u_s\), which differs from \(1/2\) by at most \(\Delta_T\). Hence \(C_{1/2}\le1/32+(17/16)\Delta_T\) and \(\epsilon_\Phi\ge[15/32-(17/16)\Delta_T]_+\). A highly nonuniform stabilizer quotient is not ruled out.
+
+For uniformly random isotropic \(T\) the collision probability of distinct errors is \((2^{m-2}-1)/(2^{2m}-1)\le2^{-m-2}\) by symplectic transitivity. Discard the probability mass \(b_0\) on weights below \(t\), and let \(v\) be the sum of squared probabilities of retained strings. Expansion of the quotient collision sum and Cauchy--Schwarz on bins give \(\mathbb E\Delta_T\le b_0+\sqrt{2^{m+2}v}/2\). At total Pauli probability \(p=41/200\), \(m=8192\) and \(t=1553\), \(b_0\) is the binomial lower tail and
+
+\[v=\sum_{w=t}^m\binom mw3^w(159/200)^{2(m-w)}(41/600)^{2w}.\]
+
+Isolating the square root and cross-multiplying integer powers gives \(\mathbb E\Delta_T<1/4000\). No normal approximation is involved.
+
+\section{A finite calibration and the restricted shield consequence}\label{a-finite-calibration-and-the-restricted-shield-consequence}
+
+For the four-qubit sector stabilized by \(XXXX,ZZZZ\), put \(a=159/200\), \(b'=41/600\) and \(\eta=109/150\). The trivial syndrome has mass \((1+3\eta^4)/4\) and maximum coset mass \(a^4+3b'^4\). Each other syndrome has mass \((1-\eta^4)/4\) and maximum \(a^3b'+ab'^3+2b'^4\). Accepting the trivial syndrome first gives the exact half-distance \(7165372619/77357250000\). The supplement enumerates all 256 strings as a normalization control.
+
+For a prescribed activation purification with Schmidt probabilities \((3/8,1/8,1/8,3/8)\) and noise on an additional system \(A\), denote the corresponding half-distance by \(\epsilon_\Psi\). Removing the Schmidt filter costs a trace-norm factor at most two; inverting the noise costs at most \((2-\eta)/\eta\) by expressing the inverse as identity minus a replacement map, divided by \(\eta\). Therefore \(\epsilon_\Phi\le(382/109)\epsilon_\Psi\). Requiring \(\epsilon_\Psi\le1/20000\) forces \(\Delta_T\ge1021493/2316250\). Markov's inequality gives probability below \(9265/16343888\) that a random sector admits any receiver meeting this target. This is not a capacity bound for arbitrary stabilizer choices, let alone nonstabilizer encoders.
+
+\section{Arbitrary logical dimension and quotient concentration}
+The selector proof does not depend on the logical sector containing exactly two qubits. If a full stabilizer sector encodes $k$ qubits, put $d=2^k$ and $L=d^2$. The normalized Bell vectors $|\Phi_\ell\rangle=(I\otimes P_\ell)|\Phi_d\rangle$ form a complete orthonormal basis. For a successful trace-nonincreasing decoder $R_s$, their target overlaps satisfy
+\[
+ \sum_\ell\langle\Phi_d|(\mathrm{id}\otimes R_s)(|\Phi_\ell\rangle\langle\Phi_\ell|)|\Phi_d\rangle
+ =\langle\Phi_d|I\otimes R_s(I)|\Phi_d\rangle=u_s.
+\]
+All overlaps are nonnegative. This proves the reliability bound for an arbitrary receiver, not merely for a Pauli decoder. With $C_b$ defined exactly as before, the optimum is $b-C_b$ for every $b\in[0,1]$. The flag block of the attaining Pauli receiver is the maximally mixed reference state times $1-b$, so equality in the classical three-outcome bound is equality of the full Choi norm.
+
+The quotient has $H=2^{m+k}$ bins and $L$ possible logical labels in each syndrome. For $\Delta$ the total variation from uniform, the acceptance function $u_s$ and the target-mass function $u_s1_{\ell=\ell_s}$ both take values in $[0,1]$. Their expectations under the true and uniform distributions differ by at most $\Delta$. The target-mass function has uniform expectation exactly $1/L$ times the uniform acceptance. Consequently
+\[
+ \epsilon_\Phi\ge\left[b(1-1/L)-(1+1/L)\Delta\right]_+.
+\]
+For a uniformly random isotropic stabilizer of dimension $m-k$, two distinct Pauli labels collide modulo $T$ precisely when their nonzero difference belongs to $T$. Transitivity of the symplectic group makes its probability $(2^{m-k}-1)/(2^{2m}-1)\le1/H$. Retain a nonnegative subdistribution $q$ of mass $1-b_0$; write $v=\sum_xq(x)^2$ and $q_T$ for its quotient. Expanding the collision sum gives
+\begin{align*}
+ \mathbb E\sum_yq_T(y)^2&\le v+((1-b_0)^2-v)/H,\\
+ \mathbb E\sum_y(q_T(y)-(1-b_0)/H)^2&\le v.
+\end{align*}
+The expectation of the $\ell_1$ deviation is at most $\sqrt{Hv}$ by Cauchy--Schwarz and concavity of the square root. Adding back the discarded mass costs at most $b_0$ in total variation, hence $\mathbb E\Delta\le b_0+\sqrt{Hv}/2$. For independent depolarizing noise, retaining weights at least $t$ gives the binomial mass and squared mass used in the finite example. In particular no independence between quotient bins is assumed.
+
+Finally, suppose a task enforces $\epsilon_\Phi\le e$ where $e<b(1-1/L)$. It requires $\Delta\ge (b(1-1/L)-e)/(1+1/L)$. Markov's inequality then bounds the proportion of random sectors that can achieve the target, even with optimal tailored receivers. This argument is an obstruction to typicality of this encoder ensemble; it cannot eliminate the small fraction of atypical stabilizers, or general nonstabilizer senders.
+
+\section{Discussion}\label{discussion}
+
+The optimization is over all receivers of one fixed full stabilizer sector. It is not an upper bound on unrestricted quantum capacity.

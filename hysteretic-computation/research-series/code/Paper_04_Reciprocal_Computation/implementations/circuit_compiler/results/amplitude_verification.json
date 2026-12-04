@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "states": 4,
+      "commands": 2,
+      "span": "1",
+      "cap": "11/10",
+      "max_peak": "27189244338751/27020374153501",
+      "verification": {
+        "pulses": 8,
+        "events": 448,
+        "minimum_gap": "1/54040748307002",
+        "max_occupancy": 33,
+        "switches": 49
+      }
+    },
+    {
+      "states": 4,
+      "commands": 2,
+      "span": "1",
+      "cap": "1000001/1000000",
+      "max_peak": "2000001/2000000",
+      "verification": {
+        "pulses": 8,
+        "events": 448,
+        "minimum_gap": "1/675480741000000000",
+        "max_occupancy": 33,
+        "switches": 49
+      }
+    },
+    {
+      "states": 16,
+      "commands": 2,
+      "span": "1",
+      "cap": "11/10",
+      "max_peak": "45764711785893/45574822374643",
+      "verification": {
+        "pulses": 32,
+        "events": 3072,
+        "minimum_gap": "1/638047513245002",
+        "max_occupancy": 57,
+        "switches": 89
+      }
+    },
+    {
+      "states": 16,
+      "commands": 2,
+      "span": "1",
+      "cap": "1000001/1000000",
+      "max_peak": "2000001/2000000",
+      "verification": {
+        "pulses": 32,
+        "events": 3072,
+        "minimum_gap": "1/5316903515000000000",
+        "max_occupancy": 57,
+        "switches": 89
+      }
+    },
+    {
+      "states": 3,
+      "commands": 3,
+      "span": "1",
+      "cap": "11/10",
+      "max_peak": "33507597545626/33230685941251",
+      "verification": {
+        "pulses": 9,
+        "events": 738,
+        "minimum_gap": "1/66461371882502",
+        "max_occupancy": 47,
+        "switches": 75
+      }
+    },
+    {
+      "states": 3,
+      "commands": 3,
+      "span": "1",
+      "cap": "1000001/1000000",
+      "max_peak": "2000001/2000000",
+      "verification": {
+        "pulses": 9,
+        "events": 738,
+        "minimum_gap": "1/1107646417500000000",
+        "max_occupancy": 47,
+        "switches": 75
+      }
+    }
+  ],
+  "qualification": "Freely placed peaks in the window, not an arbitrary prescribed list of peaks."
+}

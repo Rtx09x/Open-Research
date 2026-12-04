@@ -1,0 +1,27 @@
+# Proof index
+
+Programming Hysteretic Matter with Scalar Waveforms: Realizability and Resource Frontiers
+
+1. [Exact switch minimum for ordered command tables](proofs/01_exact_switch_minimum_for_ordered_command_tables.md)
+2. [Pairwise synthesis and exact finite feasibility](proofs/02_pairwise_synthesis_and_exact_finite_feasibility.md)
+3. [Finite resource frontiers for ordered pulses](proofs/03_finite_resource_frontiers_for_ordered_pulses.md)
+4. [Independent switches under positive pulses](proofs/04_independent_switches_under_positive_pulses.md)
+5. [Scalar-waveform realizability and the prefix quotient](proofs/05_scalar_waveform_realizability_and_the_prefix_quotient.md)
+6. [A strict pairwise compiler at prescribed reversal levels](proofs/06_a_strict_pairwise_compiler_at_prescribed_reversal_levels.md)
+7. [Finite resource frontiers at prescribed waveforms](proofs/07_finite_resource_frontiers_at_prescribed_waveforms.md)
+8. [Amplitude-dependent resource regions](proofs/08_amplitude_dependent_resource_regions.md)
+9. [An exact amplitude-sensitive example](proofs/09_an_exact_amplitude_sensitive_example.md)
+10. [Independent waveform response profiles](proofs/10_independent_waveform_response_profiles.md)
+11. [An exact state-separating pair cover](proofs/11_an_exact_state_separating_pair_cover.md)
+12. [Independent clamp maps and reciprocal restrictions](proofs/12_independent_clamp_maps_and_reciprocal_restrictions.md)
+13. [Common-device synthesis for uncertain waveform levels](proofs/13_common_device_synthesis_for_uncertain_waveform_levels.md)
+14. [Exact level representations and decision boundaries](proofs/14_exact_level_representations_and_decision_boundaries.md)
+15. [Quantized command amplitudes](proofs/15_quantized_command_amplitudes.md)
+16. [Slew-limited computation and joint resource decisions](proofs/16_slew_limited_computation_and_joint_resource_decisions.md)
+17. [Precision--time tradeoffs](proofs/17_precision_time_tradeoffs.md)
+18. [Dyadic timing: exact finite formulas](proofs/18_dyadic_timing_exact_finite_formulas.md)
+19. [A simultaneous resource optimum for counter and reset](proofs/19_a_simultaneous_resource_optimum_for_counter_and_reset.md)
+20. [Encoding-free waveform bounds](proofs/20_encoding_free_waveform_bounds.md)
+21. [Exact waveform feasibility and reconstruction](proofs/21_exact_waveform_feasibility_and_reconstruction.md)
+22. [Certified design brackets](proofs/22_certified_design_brackets.md)
+23. [Finite synthesis with deterministic reversing avalanches](proofs/23_finite_synthesis_with_deterministic_reversing_avalanches.md)

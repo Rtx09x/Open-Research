@@ -1,0 +1,164 @@
+\section{Introduction}\label{introduction}
+
+For seven physical qubits Rains supplies a rank-24 code of distance two and an upper bound of 26 \cite{rains,rational}. Excluding a rank-25 subspace would rule out rank 26 as well; showing that one rank-24 construction cannot be enlarged is not enough. We separate restrictions on the candidate itself from restrictions on a particular way of extending it. Single-site erasure does not require uniform local eigenvalues.
+
+\section{Erasure support without local purity}\label{erasure-support-without-local-purity}
+
+Write \(V=|0\rangle V_0+|1\rangle V_1\) across a chosen physical site. One-site matrix units are detected precisely when \(V_a^*V_b=\lambda_{ab}I_K\). In a basis diagonalizing the local marginal with eigenvalues \(p_a\), the nonzero \(V_a/\sqrt{p_a}\) are isometries with orthogonal images. Thus each nonzero \(p_a\) occurs with multiplicity \(K\) in the reduced code projector. Multiplication of that operator by two gives a projector only for two equally weighted ranges, not for every distance-two code.
+
+\textbf{Theorem.} A distance-two code on \(n\ge3\) qubits with a nonzero infinitesimal stabilizer in \(SU(2)^n\) has dimension
+
+\[K\le\max\{2^{n-3},\lfloor\tfrac12\binom n{\lfloor n/2\rfloor}\rfloor\}.\]
+
+\textbf{Proof.} Rotate independent axes to write a generator \(H=\sum a_i Z_i\), \(a_i\ge0\). Invariance and scalar compression force the code into one eigenspace. A pure marginal can be discarded, giving the first bound by Singleton on the remaining sites. Otherwise erasing a site leaves two orthogonal rank-\(K\) conditional ranges. If its coefficient vanishes, both ranges are in one eigenspace on \(n-1\) qubits, of dimension at most \(2^{n-2}\) by pairing product strings at any nonzero coefficient site. If all coefficients are positive, adjoin the corresponding bit to the two conditional ranges. This gives \(2K\) independent vectors in the original eigenspace. Equal-energy subset labels form an antichain for strictly positive weights; counting maximal chains bounds it by the central binomial coefficient. At \(n=7\) the bound is 17, so a code of dimension at least 18 has a finite local stabilizer. \(\square\)
+
+For clarity about the role of nonuniform marginals, the real symmetrized covariance of the 21 single-site Paulis is \(C_{ij}=\operatorname{Tr}(P\{E_i,E_j\})/(2K)-\lambda_i\lambda_j\). Write \(C=I+A-\lambda\lambda^T\). Every two-site expectation appears twice in \(A\), while same-site off-diagonal entries vanish. Hence \(\|C-I\|\le\sqrt{2a_2}+a_1\) in the enumerator normalization below. The slack identity implies \(16a_2\le5c-24-(24-c)a_1\) for \(c=128/K\). At ranks 25 and 26 the function \(x+\sqrt{(5c-24-(24-c)x)/8}\) decreases on the feasible interval: it has negative derivative at zero and is concave. Consequently the covariance norm deviation is at most \(1/\sqrt5\) at rank 25 and \(1/\sqrt{13}\) at rank 26. No purity hypothesis was used.
+
+\section{Restrictions from one-site compression}\label{restrictions-from-one-site-compression}
+
+\subsection{Exact exclusions within specific classes}\label{exact-exclusions-within-specific-classes}
+
+\textbf{Four one-dimensional sectors on any physical pair force \(K\le24\).} Suppose \(P\) commutes with a nondegenerate Hermitian observable on some physical pair, whose normalized eigenvectors are \(b_1,\ldots,b_4\). Then \(P=\sum_\ell |b_\ell\rangle\langle b_\ell|\otimes P_\ell\) with each \(P_\ell\) a projector on the other five qubits. Compressing any of the remaining fifteen single-site Paulis within the \(\ell\)-block gives \(P_\ell\sigma_iP_\ell=\lambda_{i,\sigma}P_\ell\). Each nonzero \(P_\ell\) is a five-qubit distance-two code and has rank at most six by Rains's Theorem 2. The sum of ranks is at most 24. This includes the Bell-diagonal ansatz and, in local Pauli bases, commuting with both \(X_iX_j\) and \(Z_iZ_j\). Rains's Bell extension attains 24 within this class.
+
+\textbf{A fixed eigenvalue of any nontrivial product Pauli forces \(K\le22\).} The statement includes arbitrary independent single-qubit rotations of the Pauli axes. If the support is proper, pick a physical qubit \(i\) outside it. Its reduced state \(\rho_i\) is constant on the code. If \(\rho_i\) has rank two, erasing this qubit gives a reduced operator \(\operatorname{Tr}_iP\) of rank \(2K\) within the 32-dimensional eigenspace of the product Pauli on the remaining six qubits. The rank follows by decomposing the encoding isometry into two maps whose ranges are orthogonal and whose squared singular values are the two eigenvalues of \(\rho_i\). Thus \(K\le16\). If \(\rho_i\) has rank one, discarding a fixed pure qubit leaves a six-qubit distance-two code, which also has \(K\le16\). Indeed, take two distinct sites \(A,B\) and the other four \(D\) in the reduced six-qubit code, maximally entangle the logical code with a reference \(R\), and use correctability of each erasure. It gives \(S(R)+S(A)=S(BD)\le S(B)+S(D)\) and \(S(R)+S(B)\le S(A)+S(D)\). Adding bounds \(\log_2K\le S(D)\le4\).
+
+For full support, rotate axes and choose their signs so that the prescribed eigenspace is even parity for \(Z^{\otimes7}\). For each \(s\in\{\pm1\}^7\) of even parity, \(H_s=\sum_i s_iZ_i\) has eigenvalues \(7,3,-1,-5\) on that sector with multiplicities \(1,21,35,7\). The code compresses \(H_s\) to \(\sum_i s_i\lambda_{i,Z}\). The average of this scalar over even \(s\) is zero, so some \(s\) has a nonnegative scalar. A subspace with nonnegative quadratic form for that \(H_s\) has dimension at most 22 by its inertia. This excludes a fixed Pauli eigenvalue. A projector commuting with just one Pauli can occupy both sectors, and the fixed-eigenvalue argument does not cover that case.
+
+\textbf{Every rank-24 code in either the pair-diagonal or codeword-stabilized class is inclusion-maximal among arbitrary distance-two codes.} In addition, any rank-25 or rank-26 code projector \(P\) obeys \(\|(I-P)P_0\|_{\rm op}\ge1/\sqrt5\) for every pair-diagonal rank-24 projector \(P_0\), and \(\|(I-P)P_0\|_{\rm op}\ge1/\sqrt{21}\) for every rank-24 codeword-stabilized \(P_0\) in any local basis.
+
+For the pair-diagonal claim, each five-qubit block has rank six. With the enumerator normalizations below, the five-qubit Pauli conjugation coefficient at weight \(w\) is \(15-4w\), so the same slack calculation gives \(3C-16=(16-C)a_1+8(a_2+a_3)+2s\) for \(C=32/6=16/3\). Thus \(a_1=a_2=a_3=s=0\). If \(R\) is this rank-six projector, its Pauli expansion has only weights 0, 4 and 5. Its spin flip \(\widetilde R\) changes the sign of the weight-five part, and \(\operatorname{Tr}(R\widetilde R)=0\). The weight-zero part is \((3/16)I\). Applying the conjugation coefficients at weights 0, 4 and 5 gives
+
+\[
+\sum_{\operatorname{wt}(E)=1} ERE=3I-3R+2\widetilde R\succeq3(I-R).
+\]
+
+The sum is over all 15 single-site Paulis on that block. Applying this inequality in all four blocks gives \(\sum_{E\in\mathcal E} EP_0E\succeq3(I-P_0)\) on seven qubits, using the 15 single-site Paulis away from the physical pair.
+
+For the codeword-stabilized claim, use the standard graph-state basis. Each single-site Pauli permutes basis labels by a fixed binary shift and multiplies each basis vector by a phase. A zero shift would make that Pauli diagonal. Its scalar compression on a coordinate code would then give a fixed product-Pauli eigenvalue, already excluded at rank 24. Consequently all 21 shifts are nonzero. The 24 labels form an independent set for these shifts. Every outside label is a neighbor of a selected label, since otherwise adjoining that basis vector would give a rank-25 codeword-stabilized code against the published exhaustive bound. Thus \(\sum_{E\in\mathcal E} EP_0E\) is diagonal with entries zero on the selected basis vectors and at least one on the others. The inequality \(\sum_{E\in\mathcal E} EP_0E\succeq I-P_0\) survives any local basis change by using the rotated single-site Pauli error set.
+
+In either case, take a unit vector \(u\in\operatorname{im}P\cap(\operatorname{im}P_0)^\perp\), which exists when \(\operatorname{rank}P>24\). From \(PEP=\lambda_EP\) we get \(P_0Eu=P_0(I-P)Eu\), with norm at most \(\|(I-P)P_0\|_{\rm op}\) since \(E\) is unitary. Sum the squared norms and apply the respective spectral lower bound, three over 15 errors or one over 21 errors. In particular a rank-25 or rank-26 code cannot be obtained by adjoining vectors to any rank-24 code in either class.
+
+\subsection{General rank-25 and rank-26 restrictions}\label{general-rank-25-and-rank-26-restrictions}
+
+Put \(C=128/K\), let \(\Theta=(iY)^{\otimes7}\mathcal K\) with \(\mathcal K\) complex conjugation, and write \(\widetilde P=\Theta P\Theta^{-1}\). In the standard Hermitian Pauli basis define
+
+\[
+a_j=K^{-2}\sum_{\mathrm{wt}(E)=j}|\operatorname{Tr}(PE)|^2,
+\qquad
+b_j=K^{-1}\sum_{\mathrm{wt}(E)=j}\operatorname{Tr}(PEPE).
+\]
+
+For \(\mathcal K^{(n)}_j(w)=[z^j](1+3z)^{n-w}(1-z)^w\), Pauli conjugation gives \(b_j=C^{-1}\sum_w\mathcal K^{(7)}_j(w)a_w\). The trace Cauchy--Schwarz inequality for \(PEP\) gives \(b_j\ge a_j\). Positivity of \(\operatorname{Tr}(PE\widetilde P E)\) gives the shadow inequalities \(\sum_w(-1)^w\mathcal K^{(7)}_j(w)a_w\ge0\). In particular
+
+\[
+s=\sum_j(-1)^ja_j=\frac{128}{K^2}\operatorname{Tr}(P\widetilde P)\ge0.
+\]
+
+Projector idempotence gives \(a_0=1\) and \(\sum_j a_j=C\). The distance-two condition gives \(b_1=a_1\), with \(a_1=\sum_i\|\lambda_i\|_2^2\) the sum of the seven squared local Bloch lengths. Substitute \(\mathcal K_1^{(7)}(j)=21-4j\) to obtain the Rains slack identity
+
+\[
+5C-24=(24-C)a_1+16(a_2+a_3)+8(a_4+a_5)+2s.
+\]
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(K\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\sum_i\|\lambda_i\|_2^2\) at most
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\operatorname{Tr}(P\widetilde P)\) at most
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(\dim(\operatorname{im}P\cap\operatorname{im}\widetilde P)\) at most
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+25 & \(5/59\) & \(125/32\) & 2 \\
+26 & \(1/31\) & \(13/8\) & 0 \\
+\end{longtable}
+
+The intersection is \(\Theta\)-invariant and has even complex dimension since \(\Theta^2=-I\). Its dimension is bounded by the trace overlap. This proves the intersection claim without assuming purity. An invariant code \(P=\widetilde P\) of any rank also has \(K\le16\). Only even \(a_j\) survive, and \(b_1=0\) gives \(21+13a_2+5a_4=3a_6\), so \(C\ge8\).
+
+\subsection{Pure rank 26 forces seven nearly spin-flip-invariant erasure complements}\label{pure-rank-26-forces-seven-nearly-spin-flip-invariant-erasure-complements}
+
+Here pure means \(a_1=0\), or equivalently \(\rho_i=I/2\) at every site. After erasing site \(i\), \(\Pi_i=2\operatorname{Tr}_iP\) is a rank-\(2K\) projector by the two orthogonal isometries of the single-site Schmidt decomposition. Its complement \(Q_i=I-\Pi_i\) has rank \(d=64-2K\). For nonidentity \(E\) on the remaining six sites, \(\operatorname{Tr}(Q_iE)=-2\operatorname{Tr}(P(I_i\otimes E))\). Thus, if \(a_w^{(i)}\) denotes the normalized enumerator of \(Q_i\), then
+
+\[
+\sum_i a_w^{(i)}=\frac{4K^2(7-w)}{d^2}a_w\qquad(1\le w\le6).
+\]
+
+Write \(\widetilde Q_i\) for the six-qubit spin flip of \(Q_i\). Let
+
+\[
+F=\sum_i\sum_{\mathrm{wt}(E)=1}\operatorname{Tr}(Q_i E Q_i E),\qquad
+G=\sum_i\sum_{\mathrm{wt}(E)=1}\operatorname{Tr}(Q_i E\widetilde Q_i E),
+\]
+
+where each inner sum is over the surviving six sites. Every term is nonnegative. For example, \(\operatorname{Tr}(Q_i E Q_i E)=\|Q_i E Q_i\|_{\mathrm{HS}}^2\). The six-qubit transform at weight 1 has coefficients \(18-4w\). This gives
+
+\[
+F=\frac{126d^2}{64}+\frac{K^2}{16}(50a_2+24a_3+6a_4-4a_5-6a_6),
+\]
+
+and \(G\) is the same form with signs reversed on the odd weights. Substituting \(a_6=(C+s)/2-1-a_2-a_4\) and the slack identity gives at \(K=26\)
+
+\[
+\begin{aligned}
+F&=4-\frac{169}{4}(32a_3+16a_4+32a_5+10s),\\
+G&=4-\frac{169}{4}(80a_3+16a_4+24a_5+10s).
+\end{aligned}
+\]
+
+Consequences of these exact relations include
+
+\begin{itemize}
+\tightlist
+\item
+  Total ordinary single-site defect and total spin-flipped single-site defect each are at most four. Some rank-12 complement has ordinary defect at most \(4/7\).
+\item
+  \(6/169\le a_2\le1/26\). To see the lower bound, subtract \(16a_2\) from the slack identity and use that each coefficient in the penalty for \(F\) is at least twice the corresponding coefficient of \(16(1/26-a_2)\). It follows that \(0\le F\le 4-1352(1/26-a_2)\).
+\item
+  \(\sum_i(12-\operatorname{Tr}(Q_i\widetilde Q_i))\le4/7\). The left side is \(169(2a_3+a_5)\) by the odd-weight Pauli expansion. Adding the inequalities \(F,G\ge0\) gives \(169(112a_3+56a_5)\le32\), which proves the bound. Equivalently the sum of squared Hilbert--Schmidt distances to spin-flipped projectors is at most \(8/7\).
+\end{itemize}
+
+Each surviving pair trace \(T_{ij}=\operatorname{Tr}_{ij}P\) lies between \(0\) and \(I\) on five qubits and has eigenvalue 1 with multiplicity at least eight. Indeed \(R_{ij}=\operatorname{Tr}_jQ_i=2(I-T_{ij})\) has rank at most 24. The contribution of this pair to the ordinary defect in direction \(i\) then \(j\) is \(f_{ij}=2\operatorname{Tr}(R_{ij}^2)-12\) by Pauli conjugation on qubit \(j\). Since \(R_{ij}=R_{ji}\), the sum of \(f_{ij}\) over unordered pairs is \(F/2\le2\). If one pair has \(\operatorname{rank}R_{ij}\le23\), its contribution is at least \(288/23-12=12/23\), by Cauchy--Schwarz on its nonnegative eigenvalues of sum 12. So at most three of the 21 pairs have rank below 24, and at least 18 have eigenvalue 1 of multiplicity exactly eight. If \(F=0\), every \(T_{ij}\) has spectrum \(1\) with multiplicity eight and \(3/4\) with multiplicity 24.
+
+\subsection{Exact limit of the averaged relaxation}\label{exact-limit-of-the-averaged-relaxation}
+
+The seven-qubit scalar constraints alone admit the pure rank-26 vector \((1,0,0,1/26,0,0,19/13,63/26)\). Its proposed erasure complement has \(F=-48\), so the complement inequalities cut out a genuine part of that scalar region. The vector
+
+\[
+ (1,0,1/26,0,0,0,37/26,32/13)
+\]
+
+satisfies the seven-qubit scalar constraints and all averaged six-qubit \(b_j\ge a_j\) and shadow constraints on both the erasure support of rank 52 and its complement of rank 12. It gives \(F=G=4\). The vector
+
+\[
+ (1,0,6/169,0,1/169,0,240/169,32/13)
+\]
+
+also satisfies those tests and attains the lower endpoint of \(a_2\), with \(F=G=0\). A third vector in the calculation attains \(4/7\) in the aggregate spin-flip defect. These are rational points of the relaxation. Existence of a projector coupling the seven erasure complements remains the missing condition. Pure rank 26, impure rank 26, and rank 25 are open on this evidence.
+
+At \(F=0\), each \(4T_{ij}-3I\) is a rank-eight projector on five qubits. This follows from the displayed spectrum of \(T_{ij}\). Its averaged enumerator is \(a_0'=1\) and
+
+\[
+a_w'=169\frac{\binom{7-w}{2}}{21}a_w\qquad (1\le w\le5).
+\]
+
+The two \(F=G=0\) witnesses pass the ordinary and shadow tests on these averaged rank-eight double-erasure projectors as well. At the operator level \(F=G=0\) also makes \(\operatorname{im}Q_i+\operatorname{im}\widetilde Q_i\) a pure six-qubit distance-two code for each \(i\). Each weight-one Pauli has zero bilinear compression between every pair of summands. The Singleton bound on this sum gives intersection dimension at least eight.
+
+For the pure branch, these projector constraints have an exact converse. If \(P\) is a rank-\(K\) projector and each \(2\operatorname{Tr}_iP\) is a projector, that partial projector has rank \(2K\) by its trace. If \(V_0,V_1\) are the two maps of an encoding isometry \(V\) split according to the basis of site \(i\), the matrix \([V_0,V_1]\) has \(2K\) singular values all equal to \(1/\sqrt{2}\). Therefore \(V_a^\dagger V_b=\frac12\delta_{ab}I\), exactly the pure erasure condition. Equivalently, one can start from seven rank-12 projectors \(Q_i\) with compatible shared reductions \(\operatorname{Tr}_jQ_i=\operatorname{Tr}_iQ_j\). The conditions \(2\operatorname{Tr}_iP=I-Q_i\) then determine a consistent Pauli expansion in weights 0--6. To see this, choose any omitted site to determine the coefficient of a string supported on at most six sites. Agreement when two sites are omitted follows from the shared reduction. The remaining completion variables are the \(3^7\) real weight-seven Pauli coefficients. The requirement \(P^2=P\) is an additional joint condition on those variables and on the seven \(Q_i\).
+
+\section{Conditioning of the real covariance}\label{conditioning-of-the-real-covariance}
+
+For the 21 single-site physical Pauli operators define \(C_{ij}=\operatorname{Tr}(P\{E_i,E_j\})/(2K)-\lambda_i\lambda_j\). Write \(C=I+A-\lambda\lambda^T\). Each two-site Pauli mean occurs twice in \(A\) and the same-site off-diagonal anticommutators vanish. Hence \(\|C-I\|\le\sqrt{2a_2}+a_1\). With \(c=128/K\), the enumerator slack gives \(16a_2\le5c-24-(24-c)a_1\). At either open rank \(x+\sqrt{(5c-24-(24-c)x)/8}\) is decreasing on its feasible domain, by concavity and its derivative at zero. Consequently the real symmetric covariance deviates from the identity in operator norm by at most \(1/\sqrt5\) at rank 25 and \(1/\sqrt{13}\) at rank 26. This is a restriction on potentially impure codes and does not by itself exclude either rank.
+
+\section{Discussion}\label{discussion}
+
+The pure-branch scalar constraints leave a joint projector compatibility problem. Neither rank 25 nor rank 26 has been excluded unconditionally.

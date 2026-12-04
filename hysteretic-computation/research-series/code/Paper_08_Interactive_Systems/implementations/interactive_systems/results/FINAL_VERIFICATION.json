@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "research_date": "2026-12-04",
+  "python_version": "3.13.5",
+  "suites": [
+    "ports",
+    "programmable",
+    "network",
+    "streaming",
+    "readout",
+    "budget",
+    "compact",
+    "example"
+  ],
+  "elementary_or_local_pulses": 1100,
+  "individual_switch_events": 664544,
+  "count_scope": "Final complete run only; network pulses count local executions, including concurrent ones. Auxiliary vertex, cross-engine and negative-control replays are excluded from these aggregates.",
+  "per_suite": {
+    "ports": {
+      "physical_pulses": 508,
+      "physical_events": 42992
+    },
+    "programmable": {
+      "physical_pulses": 282,
+      "physical_events": 504092,
+      "logical_symbol_checks": 720
+    },
+    "network": {
+      "physical_local_pulses": 64,
+      "physical_events": 2528
+    },
+    "streaming": {
+      "physical_pulses": 130,
+      "physical_events": 24292,
+      "logical_exhaustive_checks": 4160
+    },
+    "readout": {
+      "physical_pulses": 48,
+      "physical_events": 2832
+    },
+    "budget": {},
+    "compact": {
+      "physical_pulses": 36,
+      "physical_events": 84448,
+      "logical_symbol_checks": 640
+    },
+    "example": {
+      "physical_pulses": 32,
+      "physical_events": 3360
+    }
+  },
+  "independent_simultaneous_event_groups": 592,
+  "artifact_scope": "Model-based construction, proofs and exact simulation; no fabrication or empirical speed/power result."
+}

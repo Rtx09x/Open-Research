@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "physical_pulses": 48,
+  "physical_events": 2832,
+  "readout_events": 48,
+  "certificate": {
+    "core_switches": 51,
+    "readout_switches": 2,
+    "total_switches": 53,
+    "new_reciprocal_edges": 4,
+    "coupling": "1/15840000",
+    "output_span": "1/15840000",
+    "nominal_core_guard_lower_bound": "1/990000",
+    "allowable_output_threshold_load_strictly_less_than": "1/63360000",
+    "scope": "Held binary inputs; heterogeneous-span zero-drive output bank; output settling allowed."
+  },
+  "unbuffered_zero_to_zero_has_false_high": true,
+  "buffered_zero_to_zero_history": [
+    0
+  ],
+  "scope": "Smaller-span readout latches and zero local drive are an explicit model extension."
+}

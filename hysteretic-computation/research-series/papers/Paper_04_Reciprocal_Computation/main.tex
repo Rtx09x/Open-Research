@@ -1,0 +1,273 @@
+\documentclass[11pt]{article}
+\usepackage{publication_style}
+\hypersetup{pdftitle={Universal Reciprocal Hysteretic Computation},pdfauthor={Rudra Tiwari}}
+\begin{document}
+\scientifictitle{Universal Reciprocal Hysteretic Computation}
+\begin{abstract}
+Mutual interactions complicate the design of physical computation because every control action produces a return influence on its source. We construct strict scalar-pulse realizations of arbitrary finite-state machines using pairwise symmetric hysteretic interactions and a common switching span. For one repeated pulse of height $H$, every unary map is realizable when $H>\Delta$, whereas $H\le\Delta$ permits exactly maps whose trajectories settle at fixed points. A three-addition, three-deletion allowance is universally sufficient and sharp in the symmetric per-leg sense. For $m$ states and $q$ commands, an explicit reciprocal construction uses $mq+3m+2q+2$ switches with freely designed heights and complete helper reset. We then give compact table realizations and a linear-overhead compiler from feedforward threshold circuits. The converse simulation maps a rational hysteretic device to a threshold circuit with polynomial overhead. All constructions preserve one canonical state encoding across command sequences. The results establish general realizability under reciprocity without asserting sparse wiring, arbitrary prescribed multi-command heights, or optimal hardware for each individual task.
+\end{abstract}
+\noindent\textbf{Keywords:} reciprocal interactions; hysteresis; finite-state computation; threshold circuits; physical synthesis.
+
+\section{Introduction}
+An interaction that helps one component control another can also disturb the controlling component. This return influence is unavoidable in a reciprocal model and is especially important when the control mechanism must reset after each operation. Designing a successful forward transition is therefore not enough: the device must erase temporary information without erasing the answer or changing its interpretation before the next command arrives.
+
+Mechanical hysterons with designed couplings, transition-graph synthesis, and multiperiodic behavior provide established settings for these questions \citep{liu2024,teunisse2025,shohat2025,paulsen2026}. Existing demonstrations of cycles or logic do not by themselves supply a parameterized construction for every finite transition table under a common scalar drive. Conversely, abstract circuit universality does not guarantee reciprocal physical operation or complete cleanup.
+
+This paper resolves that constructive problem in a precise threshold model. The central device principle is to represent a logical value by a pair of physical switches and couple a control element to the pair with opposite signs. When the pair is complete, its net influence on the control element cancels. During a controlled intermediate stage, the same edges can still protect or release the desired data. The construction uses reciprocity rather than replacing it by an ideal one-way coupling.
+
+We begin with an energy-like obstruction and a complete unary classification. We then treat multiple commands, compact table encodings, and circuit compilation. The final reverse translation clarifies the relationship between logical and physical complexity without identifying their exact minima. Resource-capacity and optimization consequences are developed in the companion papers \citep{paper5,paper6}.
+
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.94\linewidth}{!}{\input{figures/mechanism.tex}}
+\caption{A completed data pair cancels its contribution to a connected control switch. The interactions remain mutual. Cancellation is used at designated stages of the construction; it does not imply that arbitrary partial-pair states exert zero back-influence.}
+\label{fig:mechanism}
+\end{figure}
+
+\section{Model and canonical operation}
+There are $N$ binary switches $x_i\in\bits$, with lower and upper thresholds
+\begin{equation}
+ \ell_i(x)=a_i+\sum_{j\ne i}W_{ij}x_j,\qquad
+ u_i(x)=\ell_i(x)+\Delta,
+ \label{eq:model}
+\end{equation}
+where $W=W^\mathsf T$, $W_{ii}=0$, and $\Delta>0$ is common. Both interaction signs are permitted. A configuration is stable at field $h$ when occupied switches satisfy $\ell_i<h$ and empty switches satisfy $h<u_i$.
+
+Command $s$ is one quasistatic excursion $0\to H_s\to0$. Events have unique winners and occur strictly inside their legs. Only additions occur on the rise and only deletions on the fall; every landing and endpoint is stable. An encoding $e:X\to\bits^N$ is injective. Correct implementation means that a full command maps $e(x)$ to exactly $e(f_s(x))$, including every helper coordinate. The same encoding applies to all commands and all future sequences.
+
+We count all installed switches. External pulse generation is a boundary input, not an external next-state computer. Connections may be dense, and coefficients may require fine rational precision. These permissions are part of the theorem, not manufacturing guarantees.
+
+\section{A potential obstruction and the amplitude boundary}
+\label{sec:potential}
+For a drive confined to an interval of width $R$ centered at $h_c$, define
+\begin{equation}
+ V(x)=\sum_i(a_i+\Delta/2-h_c)x_i+
+       \sum_{i<j}W_{ij}x_ix_j.
+\end{equation}
+At an upward event, $h=\ell_i+\Delta$ and
+\begin{equation}
+ V(x+e_i)-V(x)=h-h_c-\Delta/2.
+\end{equation}
+At a downward event, $h=\ell_i$ and
+\begin{equation}
+ V(x-e_i)-V(x)=h_c-h-\Delta/2.
+\end{equation}
+Both changes are negative when $R\le\Delta$ and events are strictly interior. Therefore no nonempty closed switching trajectory exists in that drive interval. The argument applies to a whole repeated word of commands, not just one pulse.
+
+\begin{theorem}[Unary classification]
+\label{thm:unary}
+For any prescribed $H,\Delta>0$:
+\begin{enumerate}
+\item If $H>\Delta$, every finite unary map on $m$ states has a reciprocal realization using $3m$ switches, at most three additions and three deletions per pulse, and at most five occupied switches at any time.
+\item If $H\le\Delta$, a unary map is realizable if and only if every logical cycle is a fixed point. A map with $r$ fixed points has a realization using $2m-r$ switches, at most two additions and two deletions, and occupancy at most three.
+\end{enumerate}
+\end{theorem}
+The potential proves necessity in the second case. We describe the recurrent construction explicitly; Supplement Unit~1 also gives the settling-only construction and all inequalities.
+
+\subsection{A three-switch-per-state construction}
+Set
+\begin{equation}
+ d=\min\{\Delta/2,(H-\Delta)/8\},\quad P=H+20d,\quad K=9H+128d.
+\end{equation}
+For logical state $i$, introduce data switches $A_i,B_i$ and a tag $E_i$. Its code occupies only $A_i,B_i$. Data biases equal $d$, the within-pair edge has weight $-10d$, all cross-pair data edges have weight $P$, and distinct tags interact with weight $K$.
+
+For a nonfixed transition $i\to j$, assign tag bias $4H+61d$ and edges
+\begin{equation}
+\begin{array}{c|rrrr}
+ &A_i&B_i&A_j&B_j\\\hline
+W(E_i,\cdot)&-2H-23d&-2H-37d&-2H-35d&-2H-24d.
+\end{array}
+\end{equation}
+For a fixed point, the tag bias is $10H+139d$ and both source edges equal $-5H-69d$. All edges are symmetric.
+
+At code $i$, its tag has lower threshold $d$, an incoming tag has lower threshold $2d$, and all other competing thresholds are larger. The source tag therefore activates first. For a nonfixed transition the complete event schedule is
+\begin{equation}
+ E_i\uparrow@\Delta+d,\quad A_j\uparrow@\Delta+6d,\quad
+ B_j\uparrow@\Delta+7d,
+\end{equation}
+followed by
+\begin{equation}
+ A_i\downarrow@8d,\quad B_i\downarrow@4d,\quad E_i\downarrow@2d.
+\end{equation}
+Direct substitution into \eqref{eq:model} verifies the six events. Unused data pairs are suppressed by the positive cross-pair edges. Unselected tags are suppressed by $K$, even when their source and target data pairs are both occupied. Every winner, landing, and endpoint comparison has slack at least $d$. The final configuration is exactly the code of $j$.
+
+For a fixed point, its tag makes the harmless excursion $\Delta+d$ upward and $d$ downward, leaving the data pair unchanged. Thus the construction works for every functional graph and every subsequent repetition. It uses a fixed finite menu of parameter formulas; at $\Delta=8,H=16$, all coefficients are signed ten-bit integers independent of $m$. The number of edges grows quadratically, so constant switching work is not constant wiring cost.
+
+For $H\le\Delta$, the settling-only construction assigns a depth-dependent bias to each state and a tag to every nonfixed state. Along each logical edge the bias decreases by a fixed amount. The four intended events occur at $H/4,3H/4,H/2,H/8$, with the first two on ascent and last two on descent. The decreasing logical depth makes the reciprocal inequalities consistent. A nontrivial cycle would require an impossible net bias decrease, agreeing with the potential obstruction.
+
+\subsection{Sharpness of the universal activity allowance}
+\begin{theorem}[Sharp symmetric per-leg budget]
+The smallest symmetric activity allowance sufficient for every finite unary machine in this reciprocal strict model is three additions and three deletions per pulse, provided $H>\Delta$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:unary} gives sufficiency. Suppose a toggle were implemented with at most two additions and two deletions in each pulse. Its closed two-pulse physical cycle would have at most eight flips. Every changing bit must flip at least twice to return to its original value, so at most four bits are active. Frozen bits can be deleted and their constant influences absorbed into the biases, preserving symmetry and all operating inequalities.
+
+It therefore suffices to exclude four-bit realizations. Enumerating all distinct codes and allowed rise/fall traces gives 227 symmetry-reduced cases, covering 3,280 raw cases. Each case has a strict integer system $A\theta>0$ in the biases, six symmetric edges, span, and pulse height. The companion supplies a nonzero nonnegative integer vector $y$ with $y^\mathsf TA=0$ for every case. This contradicts $y^\mathsf TA\theta>0$. Two independently organized exact checkers reconstruct the systems and verify coverage and the integer identities. The all-size reduction and certificates complete the lower bound.
+\end{proof}
+This is a universal per-leg limit, not a claim that every task requires six flips or that every toggle needs twelve flips over two pulses. A reciprocal toggle can have eight flips over a closed two-pulse cycle while one leg still contains three events.
+
+The finer toggle frontier is: no implementation at $H\le\Delta$; no implementation at reciprocal degree at most one; minimum five switches and ten closed-cycle flips at degree two; and minimum four switches and eight closed-cycle flips at degree at least three. Supplement Unit~3 contains the exact finite exclusions and witnesses. The basic four-switch multiperiodic phenomenon has predecessors in interacting-hysteron research \citep{keim2021}; the stated span, degree, and activity conditions define the precise resource comparison.
+
+\section{Restricted reciprocity and weighted potentials}
+Disconnected reciprocal pairs have a stronger limitation than general reciprocal networks. Under the common-span positive-pulse contract, a sequence of commands has the same action as its strongest command. The maps obey
+\begin{equation}
+ f_s\circ f_t=f_t\circ f_s=f_{\max(s,t)}.
+\end{equation}
+This is an all-size restriction because degree-one reciprocal networks are disjoint unions of isolated switches and pairs. The exact two-bit exclusions and a constructive converse are supplied in the architectural companion \citep{paper3}. Coupling can nevertheless save hardware inside that class: one four-state example needs three independent switches but only two coupled switches. Computational expressiveness and efficiency are different properties.
+
+Apparent asymmetry does not always remove the potential obstruction. Suppose $d_i>0$ and $d_iW_{ij}=d_jW_{ji}$. Then
+\begin{equation}
+ V_d(x)=\sum_i d_i(a_i+\Delta/2-h_c)x_i+
+             \sum_{i<j}d_iW_{ij}x_ix_j
+\end{equation}
+has flip increment $d_i\xi(\ell_i+\Delta/2-h_c)$, where $\xi=1$ for an addition and $-1$ for a deletion. The same drive-width bound applies. Positive diagonal symmetrization is decided exactly by paired support, equal edge signs, and unit products of the ratios $W_{ij}/W_{ji}$ around every support cycle.
+
+More generally, put $DW=S+A$ with $S$ symmetric and $A$ antisymmetric. A centered potential gives
+\begin{equation}
+ \Delta V_d\le\frac{d_i(R-\Delta)+\sum_j|A_{ij}|}{2}.
+\end{equation}
+Thus $R+\max_i\sum_j|A_{ij}|/d_i<\Delta$ excludes closed enabled trajectories. This is a sufficient certificate, not a complete characterization when it fails. Supplement Unit~4 gives the exact identity and linear feasibility formulation.
+
+\section{Arbitrary multiple-command tables}
+\label{sec:multiple}
+The main extension beyond unary computation is that all commands must share one state code and one physical parameter set. A separate machine for each command would not solve this problem.
+
+\begin{theorem}[Reciprocal finite-table compiler]
+\label{thm:table}
+For every $m,q\ge1$ and maps $f_1,\ldots,f_q:[m]\to[m]$, there is an explicit rational reciprocal common-span realization with
+\begin{equation}
+ N=mq+3m+2q+2
+\end{equation}
+and freely designed distinct positive heights. Every command ends in the canonical code of its prescribed successor, with every helper off. The constructor runs in polynomial time in the explicit table size.
+\end{theorem}
+The device has $2m$ paired data switches, $m$ source switches, $mq$ destination candidates, two controllers, and $q$ marker pairs. Source capture occurs before data are filled. A candidate for $(i,r)$ knows the source $i$ and protects the pair representing $f_r(i)$. Its couplings to the two members of that destination pair have equal magnitude and opposite signs. A completed pair therefore produces zero net return influence on the candidate.
+
+The height markers select which command's candidates survive descent. Their coefficients are based on a step matrix $w_{r,k}$ satisfying
+\begin{equation}
+ -5+\rho_r+\sum_{k=1}^{s}w_{r,k}=
+ \begin{cases}1+\rho_r,&r=s,\\50+\rho_r,&r\ne s,\end{cases}
+ \qquad 0<\rho_r<\tfrac14.
+\label{eq:selector}
+\end{equation}
+Consequently, wrong-command candidates leave at high descending fields, while the selected candidate remains until after the destination has been written. Controllers then release the surviving candidate and markers without disturbing the data. The complete coefficient table and every event inequality appear in Supplement Unit~5.
+
+A useful proof organization is to track four invariants. First, only the intended source representation is captured. Second, all destination selection is completed before any source information is erased. Third, candidate protection distinguishes exactly the desired data pair. Fourth, removing the helpers leaves that pair stable at zero. Equation~\eqref{eq:selector}, pair cancellation, and separated clock windows establish these invariants in sequence. Since the endpoint is the same canonical form as the input, induction proves arbitrary finite command words, not just isolated table entries.
+
+\begin{corollary}[Universal amplitude cap]
+For a prescribed common span $\delta>0$, universality over finite command tables under a positive amplitude cap $A$ holds exactly when $A>\delta$, provided command heights can be chosen within the cap.
+\end{corollary}
+\begin{proof}
+If $A\le\delta$, the potential excludes a toggle, so universality fails. For sufficiency, start from a compiled device with span $\Delta$ and heights $H_s=\Delta+t_s$. Increase the span to $\Delta'$ and each height by the same difference; all rising offsets and descending thresholds are unchanged. Then multiply every parameter by $\delta/\Delta'$. Taking $\Delta'$ sufficiently large places every final height in $(\delta,A)$ while preserving all strict trajectories. The numerical margin shrinks with the available window.
+\end{proof}
+This does not realize an independently prescribed list of peaks. Choosing the locations of commands inside a window and matching arbitrary supplied locations are different requirements.
+
+\section{Compact table realizations}
+Dedicated physical labels for every logical state are unnecessary. Let $k=\ceil{\log_2m}$ and choose $a=2^u\le m$, $b=\ceil{m/a}$. Split each source index into a low address modulo $a$ and a high address. Store the logical bits in paired rails and capture one address from each bank.
+
+A candidate can then be selected by a rectangle of low/high addresses and protect a chosen destination bit. For each low address, command, output bit, and value, place one candidate whose high-address set contains precisely the rows requiring that value. This gives
+\begin{equation}
+ N\le4k+a+b+2aqk+2q+2.
+\label{eq:compact}
+\end{equation}
+At a valid source, exactly $qk$ candidates activate and exactly $k$ survive the selected command. This balanced count is essential to the shared clock cancellation; an arbitrary rectangle cover cannot be substituted without checking it.
+
+Two alternative libraries give $4k+a+b+mq+2q+2$ and $4k+a+b+2mk+2q+2$. Choosing the best library and bank width yields $O_q(\sqrt{m\log m})$ for fixed $q$. Supplement Unit~7 supplies the coefficient assignments, including a locking strength that grows with the number of memory bits.
+
+\begin{table}[ht]
+\centering
+\caption{Explicit sufficient switch counts for arbitrary two-command tables. Neither column is an exact instance minimum.}
+\begin{tabular}{rrr}\toprule
+States & Direct table construction & Compact construction\\\midrule
+64&326&112\\256&1,286&232\\1,024&5,126&466\\4,096&20,486&958\\\bottomrule
+\end{tabular}
+\end{table}
+For 1,024 states, the corresponding maximum switching work drops from 4,110 to 96 individual flips per command. These are event counts, not measured speed or energy ratios.
+
+\section{A linear-overhead logical-circuit compiler}
+\label{sec:bridge}
+Compact rules can be much smaller than their truth tables. We therefore compile the rule itself rather than requiring the full table as a physical lookup.
+
+A feedforward integer threshold circuit has $k$ input bits and $G$ gates. Gate $g$ computes
+\begin{equation}
+ z_g=\mathbf1\!\left\{\sum_{u<g}w_{gu}z_u\ge t_g\right\}.
+\end{equation}
+Each of $q$ commands selects $k$ input or gate nodes as its output. Gates can be shared across commands. Every finite real-weight threshold classification admits a rational strict separator and hence an integer representation, so this convention does not exclude finite threshold functions.
+
+\begin{theorem}[Threshold-circuit bridge]
+\label{thm:bridge}
+A supplied circuit has a strict reciprocal realization with
+\begin{equation}
+ N=8k+4G+2qk+2q+5.
+\label{eq:bridge}
+\end{equation}
+Its canonical code has $2k$ occupied data switches and no occupied physical helpers. Command $h\in\{1,\ldots,q\}$ changes exactly
+\begin{equation}
+ A_h=4k+2G+qk+5+2h
+\end{equation}
+switches on each half-pulse. The constructor is polynomial in the circuit description and does not enumerate its $2^k$ inputs.
+\end{theorem}
+
+\subsection{Physical representation of a logical gate}
+Use a pair for each possible value of each logical node. Only one value-pair is occupied. A weak scale $\varepsilon>0$ makes the gate's first upper-threshold offsets
+\begin{equation}
+ c_g+\varepsilon(t_g-\tfrac12-u),\qquad
+ c_g-\varepsilon(t_g-\tfrac12-u),
+ \quad u=\sum_vw_{gv}z_v.
+\label{eq:gate}
+\end{equation}
+Because $u,t_g$ are integers, the correct value wins by a nonzero gap of at least $\varepsilon$. The winning first member inhibits the opposite value-pair with a strong positive coupling; its partner follows at a fixed slightly higher field. Increasing centers $c_g$ impose the feedforward evaluation order. Before gate $g$ evaluates, every later gate is still off, so its return influences cannot alter the decision.
+
+After later gates activate, their combined perturbation is bounded by choosing
+\begin{equation}
+ \varepsilon=\frac{1}{1000(k+1)S},\qquad
+ S=k+1+\sum_g\left(|t_g-\tfrac12|+\sum_u|w_{gu}|\right).
+\end{equation}
+The total weak influence is less than $1/100$, below the pair-completion and cleanup spacings. Large locks preserve the already chosen Boolean values. This separates logical discrimination from global control.
+
+\subsection{One complete pulse}
+The device consists of $4k$ data switches, $4(k+G)$ logical-helper switches, $2qk$ output candidates, two source timers, two data controllers, one cleanup clock, and $2q$ markers. The following stages constitute the proof of Theorem~\ref{thm:bridge}.
+
+\paragraph{Capture.} Input-copy helpers evaluate before any absent data rail is filled. Each copy pair records the bit that was present at the canonical baseline. Its opposite value is locked out.
+
+\paragraph{Evaluate.} Both data rails are filled, while the captured copies retain the original input. Gate pairs then evaluate in topological order by \eqref{eq:gate}. A controller may interleave only in a field interval separated from all Boolean decisions and connected solely to already occupied data switches.
+
+\paragraph{Retain the candidates.} For each command and output bit, precisely one candidate is unlocked. It is inhibited by the \emph{opposite}, inactive logical value, not by the occupied value that will later be erased. Its equal-and-opposite destination edges cancel while both destination switches are occupied.
+
+\paragraph{Select the command.} Marker pairs activate in a fixed order. The chosen peak stops after the desired marker pair. The step identity \eqref{eq:selector} assigns descending threshold near one to selected candidates and near fifty to all others.
+
+\paragraph{Clear evaluated logic.} On descent, timers release the control system. Input-copy helpers clear first, followed by gates in reverse center order. Their pairwise cleanup edges temporarily stabilize the cleanup clock, preventing it from departing early. Active candidates survive because their inhibitory neighbors are the opposite, unoccupied logical values.
+
+\paragraph{Write and restore.} Wrong-command candidates depart. The selected candidates protect exactly the destination data rails; the unprotected rails clear. The cleanup clock and controllers depart, followed by selected candidates and then the marker pairs. The protected data remain stable after their candidates leave. The endpoint is exactly the canonical destination code.
+
+Every stage is enforced by explicit affine thresholds. Supplement Unit~8 supplies all constants and coefficients, the uniform bounds for unlisted competitors, and the post-event checks. In particular, choosing $L=\max_i(|a_i|+\sum_j|W_{ij}|)$ and $\Delta=4L+4$ separates every upper event from all lower thresholds, guaranteeing opposite-direction stability. The proof does not use simultaneous switching or an external helper reset.
+
+The count in \eqref{eq:bridge} follows from the component list. Counting the activated helpers, candidates, timers, controllers, and markers gives $A_h$; canonical occupancy is unchanged, so deletions total the same number. If logical coefficients use at most $b$ bits, the physical rational parameters use $O(b+\log(k+G+q))$ bits. This does not imply fixed numerical precision for every optimal threshold circuit.
+
+\section{Reverse simulation and composition}
+A rational strict device also admits a finite circuit description of its behavior. At each possible event, threshold gates compare the current event candidates, select the unique eligible winner, update the configuration, and retain a validity bit for all required inequalities. Unrolling at most $N$ additions and $N$ deletions gives the return configuration and validity status.
+
+\begin{theorem}[Reverse compiler]
+A rational $N$-switch device with $q$ specified pulses can be translated to a feedforward threshold circuit with at most
+\begin{equation}
+ q(7N^3+8N^2+22N+4)
+\end{equation}
+gates, computing the endpoint and strict validity of each pulse. Coefficient bit complexity is polynomial in the physical description length.
+\end{theorem}
+The comparator and state-update construction is given in Supplement Unit~9. Its purpose is not to identify circuit size with physical switch count. The cubic overhead and the freedom to encode logical states remain relevant when importing circuit lower bounds.
+
+The forward compiler also gives precise sharing rules. Removing $h$ duplicated logical gates saves $4h$ switches in this construction. Two synchronized computations can share the control machinery; their state counts multiply while their memory-bit and circuit costs add. Sequentially composing two logical maps and compiling the combined circuit can execute the composite in one external pulse. These are compiler-level cost identities, not formulas for globally optimal hardware. Directly wiring two already fabricated devices together is a different interface problem \citep{paper8}.
+
+\section{Verification and physical interpretation}
+The companion contains the unary, direct-table, compact-table, and circuit constructors, together with exact rational event simulators, finite exclusions, and reverse-circuit comparisons. The tests cover complete small transition-table families, varied pulse-to-span ratios, noncommuting command sequences, and continuous operation without external resetting. Feasibility certificates verify the exact inequalities; finite simulations alone are not the basis for all-size conclusions.
+
+Reciprocity in a switching-coordinate model is not automatically identical to reciprocity in a particular experimental displacement or force coordinate. A physical implementation must establish the mapping from its material parameters to \eqref{eq:model}. Likewise, the span-normalization argument trades amplitude range against precision; it does not eliminate fabrication tolerances or energy expenditure.
+
+\section{Conclusion}
+Pairwise mutual interactions do not prevent arbitrary finite-state computation under strict scalar-pulse driving. They impose a sharp low-amplitude recurrence obstruction, but above that boundary explicit devices realize every unary and multiple-command table. Paired state representations and controlled cancellation provide a reusable way to manage return influences and complete cleanup.
+
+The resulting circuit bridge connects compact logical descriptions to compact reciprocal implementations without replacing the physical dynamics by a directed external processor. The remaining limitations are specific: unrestricted prescribed multi-command heights, sparse reciprocal universality, exact individual hardware minima, and material performance are not settled by these constructions. The theorem is one of realizability with explicit resources and operating contracts, not unrestricted technological superiority.
+
+\declarations
+\bibliographystyle{unsrtnat}\bibliography{references}
+\end{document}

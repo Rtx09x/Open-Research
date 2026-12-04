@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the relevant manuscript and result from the eight-paper collection."
+title: "Mathematical Foundations of Hysteretic Computation: Research Companion"
+type: software
+authors:
+  - family-names: "Tiwari"
+    given-names: "Rudra"
+    affiliation: "University of Delhi, New Delhi, India"
+    orcid: "https://orcid.org/0009-0004-8521-7627"
+repository-code: "https://github.com/Rtx09x/Open-Research"

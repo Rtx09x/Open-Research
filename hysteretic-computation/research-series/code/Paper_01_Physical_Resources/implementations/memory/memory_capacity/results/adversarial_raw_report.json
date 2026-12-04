@@ -1,0 +1,16 @@
+[
+  {
+    "n": 3,
+    "random_models": 1000,
+    "nonempty_closed_budgeted_sets": 676,
+    "code_states_checked": 1291,
+    "nonself_symbol_transitions": 709
+  },
+  {
+    "n": 4,
+    "random_models": 1000,
+    "nonempty_closed_budgeted_sets": 538,
+    "code_states_checked": 939,
+    "nonself_symbol_transitions": 465
+  }
+]

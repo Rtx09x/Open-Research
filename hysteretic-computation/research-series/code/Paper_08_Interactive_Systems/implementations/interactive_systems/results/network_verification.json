@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "physical_local_pulses": 64,
+  "physical_events": 2528,
+  "independent_simultaneous_event_groups": 592,
+  "fanout_network": {
+    "switches": 93,
+    "modules": 3,
+    "local_clock_zones": 3,
+    "all_internal_and_cross_couplings_reciprocal": true,
+    "common_span": "1416943865751/1750",
+    "links": 2,
+    "cross_edges": 8,
+    "greedy_schedule": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "load_certificates": [
+      {
+        "source": 0,
+        "bit": 0,
+        "baseline_margin": "1997/20",
+        "absolute_link_load": "2/2625",
+        "bound": "1997/80"
+      }
+    ],
+    "scope": "Independent linked modules may overlap; connected active modules are not certified."
+  },
+  "feedback_network": {
+    "switches": 74,
+    "modules": 2,
+    "local_clock_zones": 2,
+    "all_internal_and_cross_couplings_reciprocal": true,
+    "common_span": "7377881157001/9000",
+    "links": 2,
+    "cross_edges": 8,
+    "greedy_schedule": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "load_certificates": [
+      {
+        "source": 0,
+        "bit": 0,
+        "baseline_margin": "1997/20",
+        "absolute_link_load": "1/2625",
+        "bound": "1997/80"
+      },
+      {
+        "source": 1,
+        "bit": 0,
+        "baseline_margin": "1997/20",
+        "absolute_link_load": "1/4500",
+        "bound": "1997/80"
+      }
+    ],
+    "scope": "Independent linked modules may overlap; connected active modules are not certified."
+  },
+  "feedback_trace": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "unsupported_adjacent_overlap_rejected": true
+}

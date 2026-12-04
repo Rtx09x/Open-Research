@@ -1,0 +1,135 @@
+{
+  "name": "five_hysteron_pairwise_period_9",
+  "n": 5,
+  "degree": 1,
+  "low": "0",
+  "high": "16",
+  "a": [
+    "901/100",
+    "551/50",
+    "1203/100",
+    "301/25",
+    "281/20"
+  ],
+  "b": [
+    "-699/100",
+    "-249/50",
+    "-397/100",
+    "-74/25",
+    "-79/20"
+  ],
+  "terms": [
+    [
+      {
+        "mask": 2,
+        "coefficient": "0"
+      },
+      {
+        "mask": 4,
+        "coefficient": "6"
+      },
+      {
+        "mask": 8,
+        "coefficient": "2"
+      },
+      {
+        "mask": 16,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "3"
+      },
+      {
+        "mask": 4,
+        "coefficient": "3"
+      },
+      {
+        "mask": 8,
+        "coefficient": "0"
+      },
+      {
+        "mask": 16,
+        "coefficient": "3"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "0"
+      },
+      {
+        "mask": 2,
+        "coefficient": "3"
+      },
+      {
+        "mask": 8,
+        "coefficient": "3"
+      },
+      {
+        "mask": 16,
+        "coefficient": "3"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "2"
+      },
+      {
+        "mask": 2,
+        "coefficient": "5"
+      },
+      {
+        "mask": 4,
+        "coefficient": "1"
+      },
+      {
+        "mask": 16,
+        "coefficient": "2"
+      }
+    ],
+    [
+      {
+        "mask": 1,
+        "coefficient": "3"
+      },
+      {
+        "mask": 2,
+        "coefficient": "0"
+      },
+      {
+        "mask": 4,
+        "coefficient": "0"
+      },
+      {
+        "mask": 8,
+        "coefficient": "3"
+      }
+    ]
+  ],
+  "path": [
+    3,
+    7,
+    5,
+    13,
+    12,
+    14,
+    6,
+    22,
+    18,
+    19,
+    17,
+    21,
+    20,
+    28,
+    24,
+    25,
+    9,
+    11
+  ],
+  "convention": "plus-sign shifts; positive coefficients are inhibitory",
+  "initialization": "Prepare path[0] at low; reset is not part of the target FSM."
+}

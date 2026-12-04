@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "packing_families": [
+    {
+      "H": "1",
+      "epsilon": "1/3",
+      "exact_maximum": 1,
+      "achieved_events": 1,
+      "bias_radius": "1/2"
+    },
+    {
+      "H": "1",
+      "epsilon": "1/5",
+      "exact_maximum": 2,
+      "achieved_events": 2,
+      "bias_radius": "7/30"
+    },
+    {
+      "H": "1",
+      "epsilon": "1/7",
+      "exact_maximum": 3,
+      "achieved_events": 3,
+      "bias_radius": "9/56"
+    },
+    {
+      "H": "1",
+      "epsilon": "1/10",
+      "exact_maximum": 4,
+      "achieved_events": 4,
+      "bias_radius": "3/25"
+    },
+    {
+      "H": "1",
+      "epsilon": "1/11",
+      "exact_maximum": 5,
+      "achieved_events": 5,
+      "bias_radius": "13/132"
+    },
+    {
+      "H": "1",
+      "epsilon": "1/15",
+      "exact_maximum": 7,
+      "achieved_events": 7,
+      "bias_radius": "17/240"
+    },
+    {
+      "H": "3/2",
+      "epsilon": "1/8",
+      "exact_maximum": 5,
+      "achieved_events": 5,
+      "bias_radius": "7/48"
+    }
+  ],
+  "all_corner_replays": 222,
+  "input_spacing_controls": [
+    {
+      "upper_height": "11/10",
+      "epsilon": "1/10",
+      "status": "unsat",
+      "independent_bias_radius": null
+    },
+    {
+      "upper_height": "6/5",
+      "epsilon": "1/10",
+      "status": "unsat",
+      "independent_bias_radius": null
+    },
+    {
+      "upper_height": "121/100",
+      "epsilon": "1/10",
+      "status": "sat",
+      "independent_bias_radius": "41/400"
+    }
+  ]
+}

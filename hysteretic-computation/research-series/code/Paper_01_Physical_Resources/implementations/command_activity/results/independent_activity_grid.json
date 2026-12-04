@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "separately_scheduled_tables": 1049,
+  "unperturbed_transitions": 5782,
+  "perturbed_concatenated_commands": 1750,
+  "damaged_device_rejected": true,
+  "perturbation": "fixed other-bit offsets -1/8,0,1/8; common span unchanged",
+  "seconds": 2.289175510406494
+}

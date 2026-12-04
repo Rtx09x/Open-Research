@@ -1,0 +1,22 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.02in,top=.92in,bottom=.9in,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,mathtools,unicode-math,booktabs,longtable,array,calc,graphicx,microtype,xcolor,fancyhdr,enumitem,xurl,adjustbox,tikz}
+\setmainfont{FreeSerif}\setmathfont{latinmodern-math.otf}\setmonofont[Scale=.82]{DejaVu Sans Mono}
+\usepackage{hyperref}\hypersetup{pdfauthor={Rudra Tiwari},pdfcreator={LaTeX},colorlinks=true,linkcolor=black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\providecommand{\Tr}{\operatorname{Tr}}\providecommand{\Sym}{\operatorname{Sym}}\providecommand{\id}{\mathrm{id}}\providecommand{\C}{\mathbb C}\providecommand{\R}{\mathbb R}\providecommand{\Z}{\mathbb Z}\providecommand{\ket}[1]{|#1\rangle}\providecommand{\bra}[1]{\langle#1|}\providecommand{\rank}{\operatorname{rank}}\providecommand{\diag}{\operatorname{diag}}\setlength{\emergencystretch}{3em}\allowdisplaybreaks\raggedbottom\setcounter{secnumdepth}{2}
+\pagestyle{fancy}\fancyhf{}\fancyhead[R]{\small R. Tiwari}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{.25pt}
+\fancyhead[L]{\small\itshape Exact constructions}
+\hypersetup{pdftitle={Weighted Phase Interpolation for Short Permutation-Invariant Quantum Codes}}
+\begin{document}\thispagestyle{plain}
+\begin{center}{\LARGE\bfseries Weighted Phase Interpolation for Short Permutation-Invariant Quantum Codes\par}\vspace{1em}
+{\large Rudra Tiwari}\par University of Delhi, New Delhi, India\par\vspace{.35em}
+{\small\href{https://orcid.org/0009-0004-8521-7627}{ORCID: 0009-0004-8521-7627}\quad$\cdot$\quad\href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}}\par\vspace{.4em}{\small 5 December 2026}\end{center}
+\begin{abstract}Alternating Dicke populations reduce the diagonal detection equations to finite differences. For closely spaced rows, exact correction also requires cancellation of weighted complex edge moments. An explicit weighted phase construction gives length $(2t+1)(2t-\lfloor t/18\rfloor)$ at large radius and at the finite radii satisfying the supplied phase certificates. Polynomial population shaping reduces the target coefficient to $3.64684$, with an explicit finite-onset criterion at $t\ge70{,}000{,}000$.\end{abstract}
+\input{article}
+\section*{Declarations}
+\noindent\textbf{Funding.} This research received no external funding.\par
+\noindent\textbf{Competing interests.} The author declares no competing interests.\par
+\noindent\textbf{Data and code availability.} Supporting mathematical proofs, computational certificates, data and source code accompany this manuscript in the research compendium. Repository: \href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}.\par
+\medskip\noindent\textbf{Declaration of AI-Assisted Research.} Artificial intelligence tools, including OpenAI's ChatGPT and Codex, were used to assist with the research presented in this work. Their use included literature discovery, exploration and development of mathematical proofs, computational analysis, software implementation, manuscript preparation, and proofreading. The author directed the research and assumes full responsibility for the scientific content and conclusions presented in this work.
+\input{bibliography}
+\end{document}

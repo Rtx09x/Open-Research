@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "main": {
+    "devices": 1221,
+    "pulses": 12149,
+    "events": 1143630
+  },
+  "composition": {
+    "devices": 3,
+    "pulses": 88,
+    "events": 9344
+  },
+  "amplitude": {
+    "devices": 6,
+    "pulses": 98,
+    "events": 8516
+  },
+  "exact_atlas": {
+    "tree_nodes": 59,
+    "cells": 10,
+    "hyperplanes": 10,
+    "all_certificates_exact": true
+  },
+  "fresh_atlas_regeneration_check": {
+    "tree_nodes": 27,
+    "cells": 6,
+    "hyperplanes": 6,
+    "all_certificates_exact": true
+  },
+  "qualification": "All-size claims are established in the accompanying proofs. The classical optimal truth-table front end is not implemented."
+}

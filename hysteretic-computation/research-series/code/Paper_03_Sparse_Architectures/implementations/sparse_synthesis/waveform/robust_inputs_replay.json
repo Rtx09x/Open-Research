@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "one_switch_reset": {
+    "margin": "1/2",
+    "replays": 6
+  },
+  "precision_gap": {
+    "pointwise_samples": [
+      {
+        "amplitude": "1",
+        "switches": 2,
+        "span": "3"
+      },
+      {
+        "amplitude": "3",
+        "switches": 2,
+        "span": "5"
+      },
+      {
+        "amplitude": "5",
+        "switches": 2,
+        "span": "7"
+      }
+    ],
+    "two_switch_common_device": {
+      "quotient_vertices": 40,
+      "dimension_ceiling": 2,
+      "ceiling_sources": {
+        "pareto": 48063,
+        "requested_switches": 2,
+        "pairwise_compiler": 90
+      },
+      "candidate_supports": 1,
+      "exact_eliminations": 1,
+      "status": "infeasible within requested caps",
+      "searched_through": 2
+    },
+    "three_switch_uniform_replays": 6,
+    "uniform_witness": {
+      "n": 3,
+      "encoding": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "span": "7",
+      "biases": [
+        "-35/4",
+        "-5/2",
+        "-3/2"
+      ],
+      "terms": [
+        [
+          0,
+          2,
+          "181/20"
+        ],
+        [
+          1,
+          1,
+          "-39/10"
+        ]
+      ],
+      "resources": [
+        3,
+        2,
+        1,
+        2
+      ]
+    },
+    "symmetric_radius_supremum_for_two_switches": "1"
+  },
+  "signed_guarded_pairwise": {
+    "resources": [
+      94,
+      88,
+      1,
+      962
+    ],
+    "margin": "1/151250000000",
+    "replays": 6
+  }
+}

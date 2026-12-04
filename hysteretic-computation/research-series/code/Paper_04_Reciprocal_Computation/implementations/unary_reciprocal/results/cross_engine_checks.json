@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "independent_examples": {
+    "reciprocal_unary_example.json": {
+      "pulses": 7,
+      "flips": 38
+    },
+    "reciprocal_acyclic_example.json": {
+      "pulses": 6,
+      "flips": 20
+    }
+  },
+  "certificate": {
+    "orbit_cases": 227,
+    "raw_ordered_encoding_trace_cases": 3280,
+    "all_raw_cases_covered": true,
+    "independent_row_expansion": true
+  },
+  "perturbation_tests": {
+    "cases": 60,
+    "pulses": 372,
+    "flips": 1948,
+    "error_magnitude": "1/256",
+    "errors": "bias, common span, and ALL possible symmetric edges including absent ones",
+    "caveat": "finite static stress tests; the bounded time-varying guarantee is an analytic theorem, not inferred from sampling"
+  },
+  "seconds": 1.112525280999762
+}

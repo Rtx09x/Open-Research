@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "atlas": [
+    {
+      "tree_nodes": 9,
+      "cells": 3,
+      "hyperplanes": 3,
+      "all_certificates_exact": true,
+      "switches": 1,
+      "distinct_response_catalogues": 3,
+      "height_intervals_checked": 6,
+      "valid_pulses": 8,
+      "switch_events": 3,
+      "tampered_certificate_rejected": true,
+      "full_table_counts": [
+        {
+          "states": 2,
+          "commands": 2,
+          "total_tables": 16,
+          "realizable_tables": 7,
+          "logical_map_libraries": 2
+        }
+      ]
+    },
+    {
+      "tree_nodes": 4531,
+      "cells": 432,
+      "hyperplanes": 21,
+      "all_certificates_exact": true,
+      "switches": 2,
+      "distinct_response_catalogues": 28,
+      "height_intervals_checked": 2160,
+      "valid_pulses": 3464,
+      "switch_events": 1992,
+      "tampered_certificate_rejected": true,
+      "full_table_counts": [
+        {
+          "states": 2,
+          "commands": 2,
+          "total_tables": 16,
+          "realizable_tables": 7,
+          "logical_map_libraries": 3
+        },
+        {
+          "states": 3,
+          "commands": 2,
+          "total_tables": 729,
+          "realizable_tables": 52,
+          "logical_map_libraries": 22
+        },
+        {
+          "states": 4,
+          "commands": 2,
+          "total_tables": 65536,
+          "realizable_tables": 337,
+          "logical_map_libraries": 72
+        }
+      ]
+    }
+  ],
+  "embedding": {
+    "root_propagation_vs_exhaustive": 350,
+    "distinct_height_replays": 246
+  },
+  "compiler": {
+    "devices": 775,
+    "all_two_state_two_command_tables": 16,
+    "all_three_state_two_command_tables": 729,
+    "toy_cycle_function_circuits": 30,
+    "pulses": 5182,
+    "switch_events": 421256,
+    "cross_engine_pulses": 154,
+    "max_nonzero_strength_values": 24,
+    "max_switches": 193,
+    "non_unit_weight_scope_violation_rejected": true,
+    "qualification": "Toy Boolean circuits are not claimed to be secure PRFs."
+  },
+  "counting": {
+    "integer_count_bounds_checked": 15,
+    "exact_exponent_checks": 16,
+    "exponent_examples": [
+      {
+        "beta": "2",
+        "c": "1",
+        "epsilon": "1/12",
+        "a": 97,
+        "structured_exponent": "2/97",
+        "approximation_exponent": "5/12",
+        "threshold_exponent": "11/24",
+        "counting_exponent": "11/12"
+      },
+      {
+        "beta": "2",
+        "c": "1",
+        "epsilon": "1/24",
+        "a": 193,
+        "structured_exponent": "2/193",
+        "approximation_exponent": "11/24",
+        "threshold_exponent": "23/48",
+        "counting_exponent": "23/24"
+      },
+      {
+        "beta": "3",
+        "c": "10",
+        "epsilon": "1/12",
+        "a": 529,
+        "structured_exponent": "11/529",
+        "approximation_exponent": "1/4",
+        "threshold_exponent": "7/24",
+        "counting_exponent": "7/8"
+      },
+      {
+        "beta": "3",
+        "c": "10",
+        "epsilon": "1/24",
+        "a": 1057,
+        "structured_exponent": "11/1057",
+        "approximation_exponent": "7/24",
+        "threshold_exponent": "5/16",
+        "counting_exponent": "15/16"
+      }
+    ],
+    "tail_bound_examples": [
+      {
+        "state_bits": 16,
+        "budget": 8,
+        "log2_tail_bound": -1032192
+      },
+      {
+        "state_bits": 24,
+        "budget": 16,
+        "log2_tail_bound": -402522112
+      },
+      {
+        "state_bits": 32,
+        "budget": 32,
+        "log2_tail_bound": -137437904896
+      }
+    ],
+    "small_exact_tail_numerator_bits": 32,
+    "small_exact_tail_denominator_bits": 384,
+    "qualification": "These arithmetic checks do not establish the PRF assumption."
+  },
+  "seconds": 27.109,
+  "qualification": "Finite exact checks; cryptographic hardness is a written conditional theorem, not empirically verified security."
+}

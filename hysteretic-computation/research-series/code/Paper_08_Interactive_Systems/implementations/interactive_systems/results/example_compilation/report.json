@@ -1,0 +1,48 @@
+{
+  "status": "FEASIBLE_CONSTRUCTION",
+  "budget": {
+    "switches": 250,
+    "edges": null,
+    "degree": null
+  },
+  "selected": {
+    "name": "shared_and_pruned",
+    "switches": 99,
+    "internal_edges_including_readout": 396,
+    "max_internal_degree": 62,
+    "violated_limits": []
+  },
+  "candidates": [
+    {
+      "name": "direct",
+      "switches": 111,
+      "internal_edges_including_readout": 438,
+      "max_internal_degree": 74,
+      "violated_limits": []
+    },
+    {
+      "name": "shared_and_pruned",
+      "switches": 99,
+      "internal_edges_including_readout": 396,
+      "max_internal_degree": 62,
+      "violated_limits": []
+    }
+  ],
+  "output_latch_extension_required": true,
+  "not_claimed": "Global optimality, manufacturing feasibility, wall-clock speed or energy advantage.",
+  "output_register_bits": [
+    1,
+    2
+  ],
+  "held_output_bank": {
+    "core_switches": 97,
+    "readout_switches": 2,
+    "total_switches": 99,
+    "new_reciprocal_edges": 4,
+    "coupling": "1/97152000",
+    "output_span": "1/97152000",
+    "nominal_core_guard_lower_bound": "1/6072000",
+    "allowable_output_threshold_load_strictly_less_than": "1/388608000",
+    "scope": "Held binary inputs; heterogeneous-span zero-drive output bank; output settling allowed."
+  }
+}

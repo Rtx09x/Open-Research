@@ -1,0 +1,14 @@
+{
+  "exact_linear_controls": 192,
+  "full_table_equivalence_controls": 80,
+  "swap_frontier_through_three": [
+    [
+      3,
+      2,
+      1,
+      3
+    ]
+  ],
+  "bounded_input_tests": 5,
+  "passed": true
+}

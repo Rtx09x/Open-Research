@@ -2,7 +2,7 @@
 
 Fundamental and theoretical physics, quantum information and related physical phenomena.
 
-No research projects have been added yet.
+See the [Quantum Research](../quantum-research/) collection for the expanded research series.
 
 Propose new research through the [contribution guidelines](../CONTRIBUTING.md). Cross-disciplinary projects may be linked here while retaining one primary home.
 

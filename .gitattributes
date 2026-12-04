@@ -1,3 +1,9 @@
 # Frozen research artifacts are hash-bound and must survive checkout unchanged.
 research-checkpoints/2026-10-26/** -text
 computer-science/sequential-calibration/code/calibration-adaptive-weight-v3-review/** -text
+
+# Preserve the supplied package manifests across checkout.
+hysteretic-computation/research-series/papers/** -text
+hysteretic-computation/research-series/code/** -text
+quantum-research/research-series/papers/** -text
+quantum-research/research-series/code/** -text

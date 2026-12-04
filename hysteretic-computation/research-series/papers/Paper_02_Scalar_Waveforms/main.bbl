@@ -1,0 +1,64 @@
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Liu et~al.(2024{\natexlab{a}})Liu, Teunisse, Korovin, Vermaire, Jin,
+  Bense, and van Hecke]{liu2024}
+Jingran Liu, Margot Teunisse, George Korovin, Ivo~R. Vermaire, Lishuai Jin,
+  Hadrien Bense, and Martin van Hecke.
+\newblock Controlled pathways and sequential information processing in serially
+  coupled mechanical hysterons.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 121\penalty0
+  (22):\penalty0 e2308414121, 2024{\natexlab{a}}.
+\newblock \doi{10.1073/pnas.2308414121}.
+
+\bibitem[Liu et~al.(2024{\natexlab{b}})Liu, Teunisse, Korovin, Vermaire, Jin,
+  Bense, and {van Hecke}]{liu2024correction}
+Jingran Liu, Margot Teunisse, George Korovin, Ivo~R. Vermaire, Lishuai Jin,
+  Hadrien Bense, and Martin {van Hecke}.
+\newblock Correction to supporting information for {Liu et al.}, {Controlled}
+  pathways and sequential information processing in serially coupled mechanical
+  hysterons.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 121\penalty0
+  (33):\penalty0 e2414515121, 2024{\natexlab{b}}.
+\newblock \doi{10.1073/pnas.2414515121}.
+
+\bibitem[Teunisse and van Hecke(2025)]{teunisse2025}
+Margot~H. Teunisse and Martin van Hecke.
+\newblock Transition graphs of interacting hysterons: structure, design,
+  organization and statistics.
+\newblock \emph{Royal Society Open Science}, 12\penalty0 (9):\penalty0 250753,
+  2025.
+\newblock \doi{10.1098/rsos.250753}.
+
+\bibitem[Tiwari(2026{\natexlab{a}})]{paper1}
+Rudra Tiwari.
+\newblock Physical resource complexity of hysteretic state machines.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{a}}.
+
+\bibitem[Tiwari(2026{\natexlab{b}})]{paper3}
+Rudra Tiwari.
+\newblock Sparse hysteretic computation: Universality, feedback and
+  architectural resource laws.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{b}}.
+
+\bibitem[Tiwari(2026{\natexlab{c}})]{paper4}
+Rudra Tiwari.
+\newblock Universal reciprocal hysteretic computation.
+\newblock Companion manuscript, supplied with the Hysteretic Computation
+  collection, 2026{\natexlab{c}}.
+
+\bibitem[Muhaxheri et~al.(2025)Muhaxheri, Antonetti, and
+  Santangelo]{muhaxheri2025}
+Gentian Muhaxheri, Victoria Antonetti, and Christian~D. Santangelo.
+\newblock A catastrophic approach to designing interacting hysterons.
+\newblock \emph{New Journal of Physics}, 27\penalty0 (12):\penalty0 125004,
+  2025.
+\newblock \doi{10.1088/1367-2630/ae26c1}.
+
+\end{thebibliography}

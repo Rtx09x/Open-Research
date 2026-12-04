@@ -1,0 +1,198 @@
+[
+  {
+    "switch": "F0",
+    "direction": 1,
+    "field": "3977727/8",
+    "pre_mask": 3,
+    "post_mask": 67
+  },
+  {
+    "switch": "D1.0",
+    "direction": 1,
+    "field": "7955633/16",
+    "pre_mask": 67,
+    "post_mask": 71
+  },
+  {
+    "switch": "D1.1",
+    "direction": 1,
+    "field": "3977817/8",
+    "pre_mask": 71,
+    "post_mask": 79
+  },
+  {
+    "switch": "D2.0",
+    "direction": 1,
+    "field": "7955635/16",
+    "pre_mask": 79,
+    "post_mask": 95
+  },
+  {
+    "switch": "D2.1",
+    "direction": 1,
+    "field": "1988909/4",
+    "pre_mask": 95,
+    "post_mask": 127
+  },
+  {
+    "switch": "G0.0",
+    "direction": 1,
+    "field": "7955711/16",
+    "pre_mask": 127,
+    "post_mask": 639
+  },
+  {
+    "switch": "G0.1",
+    "direction": 1,
+    "field": "497232",
+    "pre_mask": 639,
+    "post_mask": 1663
+  },
+  {
+    "switch": "G0.2",
+    "direction": 1,
+    "field": "7955713/16",
+    "pre_mask": 1663,
+    "post_mask": 3711
+  },
+  {
+    "switch": "C0",
+    "direction": 1,
+    "field": "3978551/8",
+    "pre_mask": 3711,
+    "post_mask": 265855
+  },
+  {
+    "switch": "C1",
+    "direction": 1,
+    "field": "3978959/8",
+    "pre_mask": 265855,
+    "post_mask": 790143
+  },
+  {
+    "switch": "M0.0",
+    "direction": 1,
+    "field": "4033927/8",
+    "pre_mask": 790143,
+    "post_mask": 1838719
+  },
+  {
+    "switch": "M0.1",
+    "direction": 1,
+    "field": "4033935/8",
+    "pre_mask": 1838719,
+    "post_mask": 3935871
+  },
+  {
+    "switch": "M1.0",
+    "direction": 1,
+    "field": "4033959/8",
+    "pre_mask": 3935871,
+    "post_mask": 8130175
+  },
+  {
+    "switch": "M1.1",
+    "direction": 1,
+    "field": "4033967/8",
+    "pre_mask": 8130175,
+    "post_mask": 16518783
+  },
+  {
+    "switch": "F0",
+    "direction": -1,
+    "field": "224147/8",
+    "pre_mask": 16518783,
+    "post_mask": 16518719
+  },
+  {
+    "switch": "G0.2",
+    "direction": -1,
+    "field": "803/16",
+    "pre_mask": 16518719,
+    "post_mask": 16516671
+  },
+  {
+    "switch": "G0.0",
+    "direction": -1,
+    "field": "801/16",
+    "pre_mask": 16516671,
+    "post_mask": 16516159
+  },
+  {
+    "switch": "D2.1",
+    "direction": -1,
+    "field": "83/8",
+    "pre_mask": 16516159,
+    "post_mask": 16516127
+  },
+  {
+    "switch": "D2.0",
+    "direction": -1,
+    "field": "165/16",
+    "pre_mask": 16516127,
+    "post_mask": 16516111
+  },
+  {
+    "switch": "D0.1",
+    "direction": -1,
+    "field": "81/8",
+    "pre_mask": 16516111,
+    "post_mask": 16516109
+  },
+  {
+    "switch": "D0.0",
+    "direction": -1,
+    "field": "161/16",
+    "pre_mask": 16516109,
+    "post_mask": 16516108
+  },
+  {
+    "switch": "C1",
+    "direction": -1,
+    "field": "3",
+    "pre_mask": 16516108,
+    "post_mask": 15991820
+  },
+  {
+    "switch": "C0",
+    "direction": -1,
+    "field": "2",
+    "pre_mask": 15991820,
+    "post_mask": 15729676
+  },
+  {
+    "switch": "G0.1",
+    "direction": -1,
+    "field": "9/8",
+    "pre_mask": 15729676,
+    "post_mask": 15728652
+  },
+  {
+    "switch": "M1.1",
+    "direction": -1,
+    "field": "1/4",
+    "pre_mask": 15728652,
+    "post_mask": 7340044
+  },
+  {
+    "switch": "M1.0",
+    "direction": -1,
+    "field": "3/16",
+    "pre_mask": 7340044,
+    "post_mask": 3145740
+  },
+  {
+    "switch": "M0.1",
+    "direction": -1,
+    "field": "1/8",
+    "pre_mask": 3145740,
+    "post_mask": 1048588
+  },
+  {
+    "switch": "M0.0",
+    "direction": -1,
+    "field": "1/16",
+    "pre_mask": 1048588,
+    "post_mask": 12
+  }
+]

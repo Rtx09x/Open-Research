@@ -1,0 +1,59 @@
+{
+  "problem": {
+    "table": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "waveforms": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        "121/100",
+        0
+      ]
+    ]
+  },
+  "settings": {
+    "bias_error": "1/10"
+  },
+  "result": {
+    "status": "sat",
+    "model": "l_0_1_0_1_0 -> a0\non_1_0_0_0 -> false\non_0_1_0_0 -> true\non_0_0_0_0 -> false\nz_1_1_0_0_0 -> (ite on_1_1_0_0 (ite pick_1_1_0_0_0 1 0) 0)\npick_0_1_0_0_0 -> true\nl_0_1_1_1_0 -> a0\nh_0_0_1_1 -> 1.0\npick_0_0_0_0_0 -> false\npick_0_0_1_0_0 -> false\nh_0_0_0_1 -> 0.0\npick_1_0_0_0_0 -> false\nh_1_0_1_1 -> 1.0\nz_0_1_0_0_0 -> (ite on_0_1_0_0 (ite pick_0_1_0_0_0 1 0) 0)\nl_0_1_0_0_0 -> a0\nl_1_1_0_1_0 -> a0\nl_0_0_1_0_0 -> a0\nh_0_1_0_1 -> (/ 441.0 400.0)\nh_1_1_1_1 -> (/ 121.0 100.0)\non_1_0_1_0 -> false\nl_1_1_1_0_0 -> a0\nz_0_0_1_0_0 -> (ite on_0_0_1_0 (ite pick_0_0_1_0_0 1 0) 0)\nl_1_0_0_0_0 -> a0\npick_0_1_1_0_0 -> false\nl_1_1_0_0_0 -> a0\nh_1_1_0_1 -> 0.0\nz_1_1_1_0_0 -> (ite on_1_1_1_0 (ite pick_1_1_1_0_0 1 0) 0)\nz_1_0_0_0_0 -> (ite on_1_0_0_0 (ite pick_1_0_0_0_0 1 0) 0)\nl_enc1_0 -> a0\non_0_1_1_0 -> false\npick_1_1_1_0_0 -> false\nz_0_1_1_0_0 -> (ite on_0_1_1_0 (ite pick_0_1_1_0_0 1 0) 0)\nl_0_1_1_0_0 -> a0\na0 -> (- (/ 41.0 400.0))\nl_1_0_1_1_0 -> a0\nl_enc0_0 -> a0\nh_0_1_1_1 -> (/ 121.0 100.0)\nl_0_0_0_0_0 -> a0\ncol0 -> (+ (ite e0_0 2 0) (ite e1_0 1 0))\nD -> (/ 241.0 200.0)\nz_0_0_0_0_0 -> (ite on_0_0_0_0 (ite pick_0_0_0_0_0 1 0) 0)\nl_1_0_0_1_0 -> a0\npick_1_0_1_0_0 -> false\nh_1_0_0_1 -> 0.0\nx_0_0_1_1_0 -> false\npick_1_1_0_0_0 -> false\non_1_1_1_0 -> false\nl_1_1_1_1_0 -> a0\nz_1_0_1_0_0 -> (ite on_1_0_1_0 (ite pick_1_0_1_0_0 1 0) 0)\nl_0_0_1_1_0 -> a0\non_0_0_1_0 -> false\nl_1_0_1_0_0 -> a0\non_1_1_0_0 -> false\nl_0_0_0_1_0 -> a0\nx_1_1_0_1_0 -> true\nx_1_0_0_1_0 -> true\nx_0_0_0_1_0 -> false\nx_1_0_1_1_0 -> true\nx_1_1_1_1_0 -> true\nx_0_1_1_1_0 -> true\ne0_0 -> false\nx_0_1_0_1_0 -> true\ne1_0 -> true",
+    "reason": null,
+    "n": 1,
+    "build_seconds": 0.0005670929999723739,
+    "total_seconds": 0.011960168999848975,
+    "formula_bytes": 12530,
+    "witness": {
+      "n": 1,
+      "span": "241/200",
+      "biases": [
+        "-41/400"
+      ],
+      "encoding": [
+        0,
+        1
+      ],
+      "terms": []
+    },
+    "independent_replay": {
+      "status": "PASS",
+      "states": 2,
+      "commands": 2,
+      "pulses_replayed": 4,
+      "events_replayed": 1,
+      "minimum_strict_margin": "41/400"
+    },
+    "independent_bias_radius": "41/400"
+  }
+}

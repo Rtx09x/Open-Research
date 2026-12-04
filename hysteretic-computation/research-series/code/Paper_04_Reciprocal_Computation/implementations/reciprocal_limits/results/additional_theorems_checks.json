@@ -1,0 +1,246 @@
+{
+  "status": "PASS",
+  "potential": {
+    "enabled_flip_checks": 1732,
+    "nonincrease_checks_inside_bound": 84,
+    "closed_cycle_identities": [
+      {
+        "switches": 4,
+        "events_per_closed_cycle": 10,
+        "field_work": "5",
+        "Delta": "1"
+      },
+      {
+        "switches": 5,
+        "events_per_closed_cycle": 10,
+        "field_work": "5",
+        "Delta": "1"
+      }
+    ]
+  },
+  "reciprocal_frozen": {
+    "old_n": 10,
+    "new_n": 5,
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "old_bias_radius": "1/36",
+    "new_bias_radius": "1/36",
+    "original_witness": {
+      "n": 10,
+      "span": "1",
+      "biases": [
+        "41/900",
+        "41/900",
+        "-1/100",
+        "79/225",
+        "791/900",
+        "-20",
+        "-20",
+        "-20",
+        "-20",
+        "-20"
+      ],
+      "terms": [
+        [
+          0,
+          2,
+          "-1/9"
+        ],
+        [
+          0,
+          8,
+          "19/18"
+        ],
+        [
+          1,
+          1,
+          "-1/9"
+        ],
+        [
+          1,
+          4,
+          "17/18"
+        ],
+        [
+          2,
+          2,
+          "17/18"
+        ],
+        [
+          2,
+          16,
+          "1/6"
+        ],
+        [
+          3,
+          1,
+          "19/18"
+        ],
+        [
+          3,
+          16,
+          "-17/36"
+        ],
+        [
+          4,
+          4,
+          "1/6"
+        ],
+        [
+          4,
+          8,
+          "-17/36"
+        ],
+        [
+          0,
+          32,
+          "1/100"
+        ],
+        [
+          5,
+          1,
+          "1/100"
+        ],
+        [
+          1,
+          64,
+          "1/100"
+        ],
+        [
+          6,
+          2,
+          "1/100"
+        ],
+        [
+          2,
+          128,
+          "1/100"
+        ],
+        [
+          7,
+          4,
+          "1/100"
+        ],
+        [
+          3,
+          256,
+          "1/100"
+        ],
+        [
+          8,
+          8,
+          "1/100"
+        ],
+        [
+          4,
+          512,
+          "1/100"
+        ],
+        [
+          9,
+          16,
+          "1/100"
+        ]
+      ],
+      "encoding": [
+        995,
+        992
+      ]
+    },
+    "compressed_witness": {
+      "n": 5,
+      "span": "1",
+      "biases": [
+        "1/18",
+        "1/18",
+        "0",
+        "13/36",
+        "8/9"
+      ],
+      "encoding": [
+        3,
+        0
+      ],
+      "terms": [
+        [
+          0,
+          2,
+          "-1/9"
+        ],
+        [
+          0,
+          8,
+          "19/18"
+        ],
+        [
+          1,
+          1,
+          "-1/9"
+        ],
+        [
+          1,
+          4,
+          "17/18"
+        ],
+        [
+          2,
+          2,
+          "17/18"
+        ],
+        [
+          2,
+          16,
+          "1/6"
+        ],
+        [
+          3,
+          1,
+          "19/18"
+        ],
+        [
+          3,
+          16,
+          "-17/36"
+        ],
+        [
+          4,
+          4,
+          "1/6"
+        ],
+        [
+          4,
+          8,
+          "-17/36"
+        ]
+      ]
+    },
+    "problem": {
+      "table": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "waveforms": [
+        [
+          0,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "fixed_feature_wiring": {
+    "set_cover_instances": 60,
+    "subsets_checked": 1604,
+    "exact_physical_cover_designs": 722,
+    "scope": "fixed feature encoding and feature-to-output wiring; not free-encoding minimum switch hardness"
+  }
+}

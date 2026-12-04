@@ -1,0 +1,17 @@
+{
+  "autonomous": {
+    "sampled_devices": 245,
+    "closed_SCCs": 245,
+    "nontrivial_closed_SCCs": 245,
+    "checked_clamp_relations": 4986,
+    "independent_witness_pulses": 40,
+    "status": "PASS"
+  },
+  "reciprocal": {
+    "exact_energy_difference_checks": 19260,
+    "enabled_flip_checks": 23457,
+    "outside_regime_control": "PASS: positive reference-energy increment exists when range > span",
+    "status": "PASS"
+  },
+  "seconds": 1.5702878150000288
+}

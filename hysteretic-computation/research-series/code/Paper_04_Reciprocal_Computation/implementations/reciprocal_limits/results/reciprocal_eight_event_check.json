@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "independent_comparison_rows": 62,
+  "family_replays": 15,
+  "events_per_closed_cycle": 8,
+  "corrupted_parameters_rejected": true,
+  "exact_bias_radius": "min(Delta,H-Delta)/14"
+}

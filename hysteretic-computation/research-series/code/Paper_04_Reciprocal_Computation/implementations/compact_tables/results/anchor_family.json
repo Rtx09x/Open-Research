@@ -1,0 +1,59 @@
+{
+  "anchor_family": [
+    {
+      "m": 16,
+      "q": 5,
+      "full_table": {
+        "pulses": 80,
+        "events": 6080,
+        "minimum_gap": "1/164",
+        "max_occupancy": 50,
+        "switches": 85
+      },
+      "continuous_pulses": 116,
+      "continuous_events": 8648
+    },
+    {
+      "m": 32,
+      "q": 2,
+      "full_table": {
+        "pulses": 64,
+        "events": 3456,
+        "minimum_gap": "1/84",
+        "max_occupancy": 38,
+        "switches": 79
+      },
+      "continuous_pulses": 132,
+      "continuous_events": 7040
+    },
+    {
+      "m": 128,
+      "q": 2,
+      "full_table": {
+        "pulses": 256,
+        "events": 17920,
+        "minimum_gap": "1/220",
+        "max_occupancy": 50,
+        "switches": 154
+      },
+      "continuous_pulses": 228,
+      "continuous_events": 15716
+    }
+  ],
+  "legacy_fallback": {
+    "pulses": 2,
+    "events": 32,
+    "minimum_gap": "1/12",
+    "max_occupancy": 10,
+    "switches": 12
+  },
+  "one_state_case": {
+    "pulses": 3,
+    "events": 0,
+    "minimum_gap": "None",
+    "max_occupancy": 0,
+    "switches": 0
+  },
+  "status": "passed",
+  "note": "Additional tests, not included in verification.json totals."
+}

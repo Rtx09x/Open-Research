@@ -1,0 +1,271 @@
+{
+  "machine": "arm64",
+  "system": "Darwin",
+  "python": "3.13.18",
+  "repetitions": 5,
+  "benchmarks": [
+    {
+      "case": "three-switch swap, two terms (infeasible)",
+      "cap": {
+        "switches": 3,
+        "degree": 1,
+        "terms": 2
+      },
+      "baseline": {
+        "linear_systems": 6356,
+        "exact_eliminations": 6356,
+        "trace_order_pruned": 0,
+        "support_order_pruned": 0,
+        "winner_conflicts": 423,
+        "symmetry_pruned": 0,
+        "matched_leg_contexts": 0,
+        "status": "infeasible within requested caps",
+        "median_seconds": 0.28300225001294166,
+        "measured_seconds": [
+          0.28227783399051987,
+          0.2851152499788441,
+          0.29025062499567866,
+          0.28274312501889654,
+          0.28300225001294166
+        ]
+      },
+      "optimized": {
+        "linear_systems": 240,
+        "exact_eliminations": 0,
+        "trace_order_pruned": 88,
+        "support_order_pruned": 240,
+        "winner_conflicts": 0,
+        "symmetry_pruned": 46,
+        "matched_leg_contexts": 72,
+        "lower_bounds": {
+          "minimum_switches": 3,
+          "minimum_flips": 1,
+          "minimum_terms": 2,
+          "impossible_under_flip_cap": false,
+          "relaxation": "exact Boolean cover",
+          "forced_distinctions": 6,
+          "span_envelope_intervals": 1,
+          "admissible_columns": 7,
+          "coverage_signatures": 5,
+          "cover_subproblems": 8
+        },
+        "status": "infeasible within requested caps",
+        "median_seconds": 0.015637667005648836,
+        "measured_seconds": [
+          0.016363666014513,
+          0.01563999999780208,
+          0.015637667005648836,
+          0.015427292004460469,
+          0.015636708005331457
+        ]
+      },
+      "elapsed_ratio": 18.09747259042618
+    },
+    {
+      "case": "three-term interacting swap (exact minimum)",
+      "cap": {
+        "switches": 3,
+        "degree": 1,
+        "terms": 3
+      },
+      "baseline": {
+        "linear_systems": 559,
+        "exact_eliminations": 559,
+        "trace_order_pruned": 0,
+        "support_order_pruned": 0,
+        "winner_conflicts": 16,
+        "symmetry_pruned": 0,
+        "matched_leg_contexts": 0,
+        "status": "feasible",
+        "minimum_switches": 3,
+        "witness_resources": [
+          3,
+          2,
+          1,
+          3
+        ],
+        "median_seconds": 0.02352291700663045,
+        "measured_seconds": [
+          0.02352291700663045,
+          0.023725249979179353,
+          0.023784459015587345,
+          0.023371667019091547,
+          0.023405374988215044
+        ]
+      },
+      "optimized": {
+        "linear_systems": 13,
+        "exact_eliminations": 1,
+        "trace_order_pruned": 25,
+        "support_order_pruned": 12,
+        "winner_conflicts": 0,
+        "symmetry_pruned": 11,
+        "matched_leg_contexts": 5,
+        "lower_bounds": {
+          "minimum_switches": 3,
+          "minimum_flips": 1,
+          "minimum_terms": 2,
+          "impossible_under_flip_cap": false,
+          "relaxation": "exact Boolean cover",
+          "forced_distinctions": 6,
+          "span_envelope_intervals": 1,
+          "admissible_columns": 7,
+          "coverage_signatures": 5,
+          "cover_subproblems": 8
+        },
+        "status": "feasible",
+        "minimum_switches": 3,
+        "witness_resources": [
+          3,
+          2,
+          1,
+          3
+        ],
+        "median_seconds": 0.001944791991263628,
+        "measured_seconds": [
+          0.002015417005168274,
+          0.0019222090195398778,
+          0.001944791991263628,
+          0.0019018330203834921,
+          0.002675875002751127
+        ]
+      },
+      "elapsed_ratio": 12.095338273861588
+    },
+    {
+      "case": "shared-prefix identity/reset (exact minimum)",
+      "cap": {
+        "switches": 3,
+        "degree": 1,
+        "terms": 4,
+        "flips": 3,
+        "max_systems": 12000
+      },
+      "baseline": {
+        "linear_systems": 12000,
+        "exact_eliminations": 12000,
+        "trace_order_pruned": 0,
+        "support_order_pruned": 0,
+        "winner_conflicts": 18653,
+        "symmetry_pruned": 0,
+        "matched_leg_contexts": 0,
+        "status": "inconclusive",
+        "reason": "linear system limit reached",
+        "median_seconds": 0.7568554170138668,
+        "measured_seconds": [
+          0.7568554170138668,
+          0.7491017079737503,
+          0.7517120830016211,
+          0.7583119169867132,
+          0.7588379170047119
+        ]
+      },
+      "optimized": {
+        "linear_systems": 12,
+        "exact_eliminations": 3,
+        "trace_order_pruned": 38,
+        "support_order_pruned": 9,
+        "winner_conflicts": 0,
+        "symmetry_pruned": 12,
+        "matched_leg_contexts": 111,
+        "lower_bounds": {
+          "minimum_switches": 2,
+          "minimum_flips": 2,
+          "minimum_terms": 1,
+          "impossible_under_flip_cap": false,
+          "relaxation": "inclusion ranks",
+          "forced_distinctions": 20,
+          "span_envelope_intervals": 2
+        },
+        "status": "feasible",
+        "minimum_switches": 3,
+        "witness_resources": [
+          3,
+          3,
+          1,
+          4
+        ],
+        "median_seconds": 0.007053624984109774,
+        "measured_seconds": [
+          0.007060875010211021,
+          0.007053624984109774,
+          0.006982791004702449,
+          0.006834375002654269,
+          0.0073379999957978725
+        ]
+      },
+      "elapsed_ratio": 107.30020644971789
+    },
+    {
+      "case": "three-state counter/reset on two heights (exact minimum)",
+      "cap": {
+        "switches": 3,
+        "degree": 1,
+        "terms": 6,
+        "flips": 2,
+        "max_systems": 4000
+      },
+      "baseline": {
+        "linear_systems": 2049,
+        "exact_eliminations": 2049,
+        "trace_order_pruned": 0,
+        "support_order_pruned": 0,
+        "winner_conflicts": 4500,
+        "symmetry_pruned": 0,
+        "matched_leg_contexts": 0,
+        "status": "feasible",
+        "minimum_switches": 3,
+        "witness_resources": [
+          3,
+          2,
+          1,
+          3
+        ],
+        "median_seconds": 0.24658908302080818,
+        "measured_seconds": [
+          0.25764450000133365,
+          0.24881683400599286,
+          0.24658908302080818,
+          0.2457781670091208,
+          0.24604454200016335
+        ]
+      },
+      "optimized": {
+        "linear_systems": 2,
+        "exact_eliminations": 2,
+        "trace_order_pruned": 87,
+        "support_order_pruned": 0,
+        "winner_conflicts": 0,
+        "symmetry_pruned": 14,
+        "matched_leg_contexts": 75,
+        "lower_bounds": {
+          "minimum_switches": 2,
+          "minimum_flips": 2,
+          "minimum_terms": 2,
+          "impossible_under_flip_cap": false,
+          "relaxation": "inclusion ranks",
+          "forced_distinctions": 45,
+          "span_envelope_intervals": 3
+        },
+        "status": "feasible",
+        "minimum_switches": 3,
+        "witness_resources": [
+          3,
+          2,
+          1,
+          3
+        ],
+        "median_seconds": 0.026382707990705967,
+        "measured_seconds": [
+          0.026671333995182067,
+          0.026215791003778577,
+          0.026145290990825742,
+          0.026716749998740852,
+          0.026382707990705967
+        ]
+      },
+      "elapsed_ratio": 9.346617606792902
+    }
+  ],
+  "parity_controls": 60
+}

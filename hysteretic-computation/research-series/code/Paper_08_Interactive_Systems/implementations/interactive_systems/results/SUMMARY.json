@@ -1,0 +1,633 @@
+{
+  "ports": {
+    "status": "PASS",
+    "physical_devices": 29,
+    "physical_pulses": 508,
+    "physical_events": 42992,
+    "cross_engine_pulses": 4,
+    "minimum_sampled_gap": "1/360500",
+    "input_box_certificates": [
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 0,
+        "lo": [
+          "0"
+        ],
+        "hi": [
+          "1/4"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 1,
+        "lo": [
+          "5/12"
+        ],
+        "hi": [
+          "7/12"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 3,
+        "lo": [
+          "3/4"
+        ],
+        "hi": [
+          "1"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 0,
+        "lo": [
+          "0"
+        ],
+        "hi": [
+          "1/4"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 1,
+        "lo": [
+          "5/12"
+        ],
+        "hi": [
+          "7/12"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 3,
+        "lo": [
+          "3/4"
+        ],
+        "hi": [
+          "1"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 0,
+        "lo": [
+          "0"
+        ],
+        "hi": [
+          "1/4"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 1,
+        "lo": [
+          "5/12"
+        ],
+        "hi": [
+          "7/12"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 3,
+        "lo": [
+          "3/4"
+        ],
+        "hi": [
+          "1"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 0,
+        "lo": [
+          "0"
+        ],
+        "hi": [
+          "1/4"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 1,
+        "lo": [
+          "5/12"
+        ],
+        "hi": [
+          "7/12"
+        ],
+        "events": 58
+      },
+      {
+        "status": "CERTIFIED_FIXED_TRACE_BOX",
+        "vertices": 2,
+        "minimum_guard": "1/165000",
+        "destination": 3,
+        "lo": [
+          "3/4"
+        ],
+        "hi": [
+          "1"
+        ],
+        "events": 58
+      }
+    ],
+    "negative_controls": {
+      "decision_threshold_rejected": 2,
+      "disabled_sampler_detected": true
+    },
+    "seconds": 1.461
+  },
+  "programmable": {
+    "status": "PASS",
+    "logical_symbol_checks": 720,
+    "same_physical_device_programs": 2,
+    "physical_switches": 1781,
+    "external_data_channels": 2,
+    "output_bits": 2,
+    "program_bits": 24,
+    "same_control_pulse_heights": [
+      "529188910076741063/11273625",
+      "529188910121835563/11273625"
+    ],
+    "physical_pulses": 282,
+    "physical_events": 504092,
+    "demo": [
+      {
+        "program": "latched_either_sensor",
+        "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+        "queries": [
+          {
+            "old_state": 0,
+            "input_word": 0,
+            "new_state": 0,
+            "output_word": 0
+          },
+          {
+            "old_state": 0,
+            "input_word": 1,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 0,
+            "input_word": 2,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 0,
+            "input_word": 3,
+            "new_state": 1,
+            "output_word": 3
+          },
+          {
+            "old_state": 1,
+            "input_word": 0,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 1,
+            "input_word": 1,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 1,
+            "input_word": 2,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 1,
+            "input_word": 3,
+            "new_state": 1,
+            "output_word": 3
+          }
+        ],
+        "continuous_trace": [
+          {
+            "input_word": 0,
+            "state": 0,
+            "outputs": 0
+          },
+          {
+            "input_word": 1,
+            "state": 1,
+            "outputs": 1
+          },
+          {
+            "input_word": 0,
+            "state": 1,
+            "outputs": 1
+          },
+          {
+            "input_word": 2,
+            "state": 1,
+            "outputs": 1
+          },
+          {
+            "input_word": 3,
+            "state": 1,
+            "outputs": 3
+          },
+          {
+            "input_word": 0,
+            "state": 1,
+            "outputs": 1
+          }
+        ]
+      },
+      {
+        "program": "coincidence_and_disagreement",
+        "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+        "queries": [
+          {
+            "old_state": 0,
+            "input_word": 0,
+            "new_state": 0,
+            "output_word": 0
+          },
+          {
+            "old_state": 0,
+            "input_word": 1,
+            "new_state": 0,
+            "output_word": 2
+          },
+          {
+            "old_state": 0,
+            "input_word": 2,
+            "new_state": 0,
+            "output_word": 2
+          },
+          {
+            "old_state": 0,
+            "input_word": 3,
+            "new_state": 1,
+            "output_word": 1
+          },
+          {
+            "old_state": 1,
+            "input_word": 0,
+            "new_state": 0,
+            "output_word": 0
+          },
+          {
+            "old_state": 1,
+            "input_word": 1,
+            "new_state": 0,
+            "output_word": 2
+          },
+          {
+            "old_state": 1,
+            "input_word": 2,
+            "new_state": 0,
+            "output_word": 2
+          },
+          {
+            "old_state": 1,
+            "input_word": 3,
+            "new_state": 1,
+            "output_word": 1
+          }
+        ],
+        "continuous_trace": [
+          {
+            "input_word": 0,
+            "state": 0,
+            "outputs": 0
+          },
+          {
+            "input_word": 1,
+            "state": 0,
+            "outputs": 2
+          },
+          {
+            "input_word": 0,
+            "state": 0,
+            "outputs": 0
+          },
+          {
+            "input_word": 2,
+            "state": 0,
+            "outputs": 2
+          },
+          {
+            "input_word": 3,
+            "state": 1,
+            "outputs": 1
+          },
+          {
+            "input_word": 0,
+            "state": 0,
+            "outputs": 0
+          }
+        ]
+      }
+    ],
+    "resource_report": {
+      "switches": 1781,
+      "internal_edges": 8683,
+      "port_edges": 8,
+      "max_internal_degree": 1520,
+      "input_channels": 2,
+      "features": 2,
+      "persistent_logical_bits": 30,
+      "input_shadow_bits_counted": 2,
+      "gates_including_zero": 347,
+      "pulse_heights": 2,
+      "max_flips_per_pulse": 1790,
+      "common_denominator": "50415651000",
+      "parameter_sha256": "e4a77abece2ed96427e02a00119f416aa87317065cb4001214484fdcd703bd5b",
+      "output_contract": "Read at pulse boundaries; transient rails are NOT glitch-free output pins."
+    },
+    "seconds": 135.213
+  },
+  "network": {
+    "status": "PASS",
+    "physical_local_pulses": 64,
+    "physical_events": 2528,
+    "independent_simultaneous_event_groups": 592,
+    "fanout_network": {
+      "switches": 93,
+      "modules": 3,
+      "local_clock_zones": 3,
+      "all_internal_and_cross_couplings_reciprocal": true,
+      "common_span": "1416943865751/1750",
+      "links": 2,
+      "cross_edges": 8,
+      "greedy_schedule": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "load_certificates": [
+        {
+          "source": 0,
+          "bit": 0,
+          "baseline_margin": "1997/20",
+          "absolute_link_load": "2/2625",
+          "bound": "1997/80"
+        }
+      ],
+      "scope": "Independent linked modules may overlap; connected active modules are not certified."
+    },
+    "feedback_network": {
+      "switches": 74,
+      "modules": 2,
+      "local_clock_zones": 2,
+      "all_internal_and_cross_couplings_reciprocal": true,
+      "common_span": "7377881157001/9000",
+      "links": 2,
+      "cross_edges": 8,
+      "greedy_schedule": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "load_certificates": [
+        {
+          "source": 0,
+          "bit": 0,
+          "baseline_margin": "1997/20",
+          "absolute_link_load": "1/2625",
+          "bound": "1997/80"
+        },
+        {
+          "source": 1,
+          "bit": 0,
+          "baseline_margin": "1997/20",
+          "absolute_link_load": "1/4500",
+          "bound": "1997/80"
+        }
+      ],
+      "scope": "Independent linked modules may overlap; connected active modules are not certified."
+    },
+    "feedback_trace": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "unsupported_adjacent_overlap_rejected": true,
+    "seconds": 0.597
+  },
+  "streaming": {
+    "status": "PASS",
+    "logical_exhaustive_checks": 4160,
+    "physical_pulses": 130,
+    "physical_events": 24292,
+    "delivered_per_source": [
+      35,
+      35
+    ],
+    "simultaneous_acceptances": 20,
+    "service_steps": 66,
+    "single_slot_switches": 123,
+    "two_lane_switches": 235,
+    "acknowledgements_are_counted_persistent_physical_outputs": true,
+    "scope": "Sampled ready/valid protocol; input hold assumed; no arbitrary-time metastability theorem.",
+    "seconds": 0.813
+  },
+  "readout": {
+    "status": "PASS",
+    "physical_pulses": 48,
+    "physical_events": 2832,
+    "readout_events": 48,
+    "certificate": {
+      "core_switches": 51,
+      "readout_switches": 2,
+      "total_switches": 53,
+      "new_reciprocal_edges": 4,
+      "coupling": "1/15840000",
+      "output_span": "1/15840000",
+      "nominal_core_guard_lower_bound": "1/990000",
+      "allowable_output_threshold_load_strictly_less_than": "1/63360000",
+      "scope": "Held binary inputs; heterogeneous-span zero-drive output bank; output settling allowed."
+    },
+    "unbuffered_zero_to_zero_has_false_high": true,
+    "buffered_zero_to_zero_history": [
+      0
+    ],
+    "scope": "Smaller-span readout latches and zero local drive are an explicit model extension.",
+    "seconds": 0.066
+  },
+  "budget": {
+    "status": "PASS",
+    "cases": 3,
+    "seconds": 0.005
+  },
+  "compact": {
+    "status": "PASS",
+    "logical_symbol_checks": 640,
+    "physical_pulses": 36,
+    "physical_events": 84448,
+    "switches": 2337,
+    "demonstration": [
+      {
+        "captured_input": 0,
+        "input_during_later_ticks": 1,
+        "computed_output": 1
+      },
+      {
+        "captured_input": 1,
+        "input_during_later_ticks": 0,
+        "computed_output": 0
+      }
+    ],
+    "scope": "Physical test starts with a preloaded canonical program; table-interpreter tests separately exercise pulse uploads.",
+    "seconds": 29.572
+  },
+  "example": {
+    "status": "PASS",
+    "physical_pulses": 32,
+    "physical_events": 3360,
+    "switches": 99,
+    "budget_report": {
+      "status": "FEASIBLE_CONSTRUCTION",
+      "budget": {
+        "switches": 250,
+        "edges": null,
+        "degree": null
+      },
+      "selected": {
+        "name": "shared_and_pruned",
+        "switches": 99,
+        "internal_edges_including_readout": 396,
+        "max_internal_degree": 62,
+        "violated_limits": []
+      },
+      "candidates": [
+        {
+          "name": "direct",
+          "switches": 111,
+          "internal_edges_including_readout": 438,
+          "max_internal_degree": 74,
+          "violated_limits": []
+        },
+        {
+          "name": "shared_and_pruned",
+          "switches": 99,
+          "internal_edges_including_readout": 396,
+          "max_internal_degree": 62,
+          "violated_limits": []
+        }
+      ],
+      "output_latch_extension_required": true,
+      "not_claimed": "Global optimality, manufacturing feasibility, wall-clock speed or energy advantage."
+    },
+    "example_nonatomic_word_history": [
+      3,
+      1,
+      0
+    ],
+    "scope": "Bitwise held outputs; whole output word is valid after pulse completion.",
+    "seconds": 0.132
+  },
+  "status": "PASS",
+  "seconds": 167.859
+}

@@ -1,0 +1,746 @@
+{
+  "status": "PASS",
+  "encoding": [
+    0,
+    3
+  ],
+  "paths": [
+    [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    [
+      [
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ]
+  ],
+  "P": [
+    "5/7",
+    "5/7",
+    "0",
+    "1/7",
+    "-6/7",
+    "0",
+    "8/7",
+    "1",
+    "-3/7",
+    "5/7",
+    "1",
+    "2"
+  ],
+  "B": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "1"
+  ],
+  "C": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "1"
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "slacks": [
+    [
+      "15/7",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "2/7",
+      "0",
+      "1"
+    ],
+    [
+      "6/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "1"
+    ],
+    [
+      "9/7",
+      "0",
+      "1"
+    ],
+    [
+      "12/7",
+      "1",
+      "1"
+    ],
+    [
+      "8/7",
+      "0",
+      "0"
+    ],
+    [
+      "8/7",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "1"
+    ],
+    [
+      "8/7",
+      "1",
+      "1"
+    ],
+    [
+      "18/7",
+      "1",
+      "1"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "8/7",
+      "0",
+      "1"
+    ],
+    [
+      "5/7",
+      "0",
+      "1"
+    ],
+    [
+      "17/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "8/7",
+      "0",
+      "0"
+    ],
+    [
+      "10/7",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "6/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "6/7",
+      "0",
+      "1"
+    ],
+    [
+      "1/7",
+      "0",
+      "1"
+    ],
+    [
+      "8/7",
+      "1",
+      "1"
+    ],
+    [
+      "2",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "8/7",
+      "1",
+      "0"
+    ],
+    [
+      "13/7",
+      "1",
+      "0"
+    ],
+    [
+      "4/7",
+      "0",
+      "0"
+    ],
+    [
+      "6/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "6/7",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "2",
+      "1",
+      "0"
+    ],
+    [
+      "5/7",
+      "0",
+      "0"
+    ],
+    [
+      "5/7",
+      "0",
+      "0"
+    ],
+    [
+      "12/7",
+      "0",
+      "0"
+    ],
+    [
+      "6/7",
+      "1",
+      "0"
+    ],
+    [
+      "4/7",
+      "0",
+      "0"
+    ],
+    [
+      "11/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "12/7",
+      "1",
+      "0"
+    ],
+    [
+      "2/7",
+      "0",
+      "0"
+    ],
+    [
+      "11/7",
+      "0",
+      "0"
+    ],
+    [
+      "18/7",
+      "1",
+      "0"
+    ],
+    [
+      "5/7",
+      "0",
+      "0"
+    ],
+    [
+      "5/7",
+      "0",
+      "0"
+    ],
+    [
+      "12/7",
+      "1",
+      "0"
+    ],
+    [
+      "5/7",
+      "0",
+      "0"
+    ],
+    [
+      "11/7",
+      "1",
+      "0"
+    ],
+    [
+      "1/7",
+      "0",
+      "0"
+    ],
+    [
+      "9/7",
+      "0",
+      "0"
+    ],
+    [
+      "12/7",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0"
+    ]
+  ],
+  "minimum_reference_slack": "1/7",
+  "exact_replays": [
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/70",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/700",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7000",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/70000",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/700000",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7000000",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/70000000",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "1/7",
+      "recorded_traces_checked": false
+    },
+    {
+      "status": "verified witness",
+      "resources": {
+        "switches": 4,
+        "flips": 3,
+        "degree": 1,
+        "terms": 10
+      },
+      "caps": {},
+      "logical_states": 2,
+      "commands": 1,
+      "pulses_replayed": 2,
+      "measured_legs_replayed": 4,
+      "events_replayed": 8,
+      "minimum_strict_margin": "5/133",
+      "recorded_traces_checked": false
+    }
+  ],
+  "bias_radii": [
+    {
+      "H": "11/10",
+      "Delta": "1",
+      "bias_radius_supremum": "1/140"
+    },
+    {
+      "H": "101/100",
+      "Delta": "1",
+      "bias_radius_supremum": "1/1400"
+    },
+    {
+      "H": "1001/1000",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14000"
+    },
+    {
+      "H": "10001/10000",
+      "Delta": "1",
+      "bias_radius_supremum": "1/140000"
+    },
+    {
+      "H": "100001/100000",
+      "Delta": "1",
+      "bias_radius_supremum": "1/1400000"
+    },
+    {
+      "H": "1000001/1000000",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14000000"
+    },
+    {
+      "H": "10000001/10000000",
+      "Delta": "1",
+      "bias_radius_supremum": "1/140000000"
+    },
+    {
+      "H": "2",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "11",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "101",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "1001",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "10001",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "100001",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "1000001",
+      "Delta": "1",
+      "bias_radius_supremum": "1/14"
+    },
+    {
+      "H": "332/323",
+      "Delta": "13/17",
+      "bias_radius_supremum": "5/266"
+    }
+  ],
+  "flip_count": 8,
+  "formula": "lambda=min(Delta,H-Delta); theta=lambda*P+(Delta-lambda)*B+(H-Delta-lambda)*C"
+}

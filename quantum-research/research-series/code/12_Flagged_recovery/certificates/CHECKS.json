@@ -1,0 +1,9 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python shield.py",
+      "result": "passed"
+    }
+  ]
+}

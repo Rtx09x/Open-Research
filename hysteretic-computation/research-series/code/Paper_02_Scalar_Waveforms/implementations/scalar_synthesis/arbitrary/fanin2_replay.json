@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "exhaustive_direct": {
+    "tables": 842,
+    "pulses": 4915,
+    "true_or_controls": 6624,
+    "maximum_switches": 29
+  },
+  "random_direct": {
+    "tables": 12,
+    "pulses": 314,
+    "true_or_controls": 835,
+    "maximum_switches": 112
+  },
+  "random_shannon_lupanov": {
+    "tables": 12,
+    "pulses": 314,
+    "true_or_controls": 6569,
+    "maximum_switches": 312
+  },
+  "empty_and_unary_or_with_root_output": {
+    "pulses": 3,
+    "true_or_controls": 6
+  }
+}

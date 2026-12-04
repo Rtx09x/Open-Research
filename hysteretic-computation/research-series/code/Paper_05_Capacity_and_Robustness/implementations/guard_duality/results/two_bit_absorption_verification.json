@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "raw_trace_cases": 3120,
+  "distinct_constraint_systems": 1517,
+  "maximum_certificate_support": 3,
+  "arithmetic": "exact integers; verifier needs only standard library",
+  "scope": "all two-bit reciprocal common-span strict aligned positive pulses; all code sets; all free positive peaks/spans"
+}

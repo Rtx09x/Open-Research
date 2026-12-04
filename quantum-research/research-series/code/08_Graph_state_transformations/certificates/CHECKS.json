@@ -1,0 +1,34 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python phase.py",
+      "result": "passed"
+    },
+    {
+      "command": "python cells.py",
+      "result": "passed"
+    },
+    {
+      "command": "python descent.py",
+      "result": "passed"
+    },
+    {
+      "command": "python classify.py",
+      "result": "passed"
+    },
+    {
+      "command": "python lift.py",
+      "result": "passed",
+      "vertices": 293
+    },
+    {
+      "command": "compiled quotients.cpp, codimension 1 and 2",
+      "result": "passed",
+      "kernels": [
+        1023,
+        174251
+      ]
+    }
+  ]
+}

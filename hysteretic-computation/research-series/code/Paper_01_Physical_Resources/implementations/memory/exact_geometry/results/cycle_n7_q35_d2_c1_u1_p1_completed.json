@@ -1,0 +1,1057 @@
+{
+  "kind": "explicit_polynomial",
+  "n": 7,
+  "scale": 640,
+  "low": 0,
+  "highs": [
+    219267
+  ],
+  "codes": [
+    7,
+    21,
+    28,
+    56,
+    112,
+    52,
+    49,
+    41,
+    35,
+    37,
+    97,
+    81,
+    25,
+    11,
+    73,
+    104,
+    100,
+    38,
+    22,
+    70,
+    76,
+    69,
+    84,
+    88,
+    74,
+    42,
+    44,
+    13,
+    14,
+    26,
+    50,
+    19,
+    82,
+    98,
+    67
+  ],
+  "f": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    0
+  ],
+  "up": [
+    [
+      {
+        "mask": 0,
+        "coefficient": 158468
+      },
+      {
+        "mask": 2,
+        "coefficient": 15232
+      },
+      {
+        "mask": 6,
+        "coefficient": 8320
+      },
+      {
+        "mask": 8,
+        "coefficient": 8704
+      },
+      {
+        "mask": 12,
+        "coefficient": 14592
+      },
+      {
+        "mask": 18,
+        "coefficient": 6656
+      },
+      {
+        "mask": 20,
+        "coefficient": 27136
+      },
+      {
+        "mask": 24,
+        "coefficient": 12288
+      },
+      {
+        "mask": 36,
+        "coefficient": 1792
+      },
+      {
+        "mask": 40,
+        "coefficient": 13312
+      },
+      {
+        "mask": 48,
+        "coefficient": 6528
+      },
+      {
+        "mask": 66,
+        "coefficient": 3072
+      },
+      {
+        "mask": 68,
+        "coefficient": 12032
+      },
+      {
+        "mask": 80,
+        "coefficient": 18816
+      },
+      {
+        "mask": 96,
+        "coefficient": 21632
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 155653
+      },
+      {
+        "mask": 1,
+        "coefficient": 8064
+      },
+      {
+        "mask": 4,
+        "coefficient": 20352
+      },
+      {
+        "mask": 5,
+        "coefficient": 1536
+      },
+      {
+        "mask": 9,
+        "coefficient": 2176
+      },
+      {
+        "mask": 12,
+        "coefficient": 7424
+      },
+      {
+        "mask": 17,
+        "coefficient": 21888
+      },
+      {
+        "mask": 20,
+        "coefficient": 9600
+      },
+      {
+        "mask": 24,
+        "coefficient": 10368
+      },
+      {
+        "mask": 32,
+        "coefficient": 5248
+      },
+      {
+        "mask": 33,
+        "coefficient": 8704
+      },
+      {
+        "mask": 36,
+        "coefficient": 128
+      },
+      {
+        "mask": 40,
+        "coefficient": 15744
+      },
+      {
+        "mask": 48,
+        "coefficient": 12160
+      },
+      {
+        "mask": 65,
+        "coefficient": 9472
+      },
+      {
+        "mask": 72,
+        "coefficient": 21120
+      },
+      {
+        "mask": 80,
+        "coefficient": 5888
+      },
+      {
+        "mask": 96,
+        "coefficient": 11392
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 159494
+      },
+      {
+        "mask": 1,
+        "coefficient": 4224
+      },
+      {
+        "mask": 2,
+        "coefficient": 9472
+      },
+      {
+        "mask": 3,
+        "coefficient": 4096
+      },
+      {
+        "mask": 9,
+        "coefficient": 10240
+      },
+      {
+        "mask": 10,
+        "coefficient": 8960
+      },
+      {
+        "mask": 17,
+        "coefficient": 14848
+      },
+      {
+        "mask": 18,
+        "coefficient": 16640
+      },
+      {
+        "mask": 24,
+        "coefficient": 26112
+      },
+      {
+        "mask": 33,
+        "coefficient": 12416
+      },
+      {
+        "mask": 34,
+        "coefficient": 5888
+      },
+      {
+        "mask": 40,
+        "coefficient": 10624
+      },
+      {
+        "mask": 48,
+        "coefficient": 7168
+      },
+      {
+        "mask": 64,
+        "coefficient": 14208
+      },
+      {
+        "mask": 66,
+        "coefficient": 2432
+      },
+      {
+        "mask": 72,
+        "coefficient": 8448
+      },
+      {
+        "mask": 96,
+        "coefficient": 8192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 167175
+      },
+      {
+        "mask": 3,
+        "coefficient": 10112
+      },
+      {
+        "mask": 5,
+        "coefficient": 14464
+      },
+      {
+        "mask": 6,
+        "coefficient": 12416
+      },
+      {
+        "mask": 17,
+        "coefficient": 6784
+      },
+      {
+        "mask": 18,
+        "coefficient": 17536
+      },
+      {
+        "mask": 20,
+        "coefficient": 7296
+      },
+      {
+        "mask": 33,
+        "coefficient": 6144
+      },
+      {
+        "mask": 34,
+        "coefficient": 14464
+      },
+      {
+        "mask": 36,
+        "coefficient": 9216
+      },
+      {
+        "mask": 48,
+        "coefficient": 13952
+      },
+      {
+        "mask": 65,
+        "coefficient": 8960
+      },
+      {
+        "mask": 66,
+        "coefficient": 9088
+      },
+      {
+        "mask": 68,
+        "coefficient": 7296
+      },
+      {
+        "mask": 80,
+        "coefficient": 8576
+      },
+      {
+        "mask": 96,
+        "coefficient": 18560
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 159496
+      },
+      {
+        "mask": 3,
+        "coefficient": 14080
+      },
+      {
+        "mask": 5,
+        "coefficient": 13312
+      },
+      {
+        "mask": 6,
+        "coefficient": 10240
+      },
+      {
+        "mask": 8,
+        "coefficient": 14336
+      },
+      {
+        "mask": 9,
+        "coefficient": 8576
+      },
+      {
+        "mask": 10,
+        "coefficient": 6144
+      },
+      {
+        "mask": 12,
+        "coefficient": 11776
+      },
+      {
+        "mask": 33,
+        "coefficient": 17280
+      },
+      {
+        "mask": 34,
+        "coefficient": 6016
+      },
+      {
+        "mask": 36,
+        "coefficient": 6784
+      },
+      {
+        "mask": 40,
+        "coefficient": 9728
+      },
+      {
+        "mask": 65,
+        "coefficient": 5504
+      },
+      {
+        "mask": 66,
+        "coefficient": 21888
+      },
+      {
+        "mask": 68,
+        "coefficient": 12800
+      },
+      {
+        "mask": 72,
+        "coefficient": 8448
+      },
+      {
+        "mask": 96,
+        "coefficient": 14848
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 164617
+      },
+      {
+        "mask": 2,
+        "coefficient": 5632
+      },
+      {
+        "mask": 3,
+        "coefficient": 10496
+      },
+      {
+        "mask": 5,
+        "coefficient": 5120
+      },
+      {
+        "mask": 6,
+        "coefficient": 12672
+      },
+      {
+        "mask": 9,
+        "coefficient": 11904
+      },
+      {
+        "mask": 10,
+        "coefficient": 3840
+      },
+      {
+        "mask": 12,
+        "coefficient": 16640
+      },
+      {
+        "mask": 16,
+        "coefficient": 4096
+      },
+      {
+        "mask": 17,
+        "coefficient": 16896
+      },
+      {
+        "mask": 18,
+        "coefficient": 11392
+      },
+      {
+        "mask": 20,
+        "coefficient": 6144
+      },
+      {
+        "mask": 24,
+        "coefficient": 10624
+      },
+      {
+        "mask": 65,
+        "coefficient": 13696
+      },
+      {
+        "mask": 66,
+        "coefficient": 5248
+      },
+      {
+        "mask": 68,
+        "coefficient": 8960
+      },
+      {
+        "mask": 72,
+        "coefficient": 4864
+      },
+      {
+        "mask": 80,
+        "coefficient": 10112
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": 171786
+      },
+      {
+        "mask": 3,
+        "coefficient": 4992
+      },
+      {
+        "mask": 5,
+        "coefficient": 11136
+      },
+      {
+        "mask": 6,
+        "coefficient": 10496
+      },
+      {
+        "mask": 9,
+        "coefficient": 5504
+      },
+      {
+        "mask": 10,
+        "coefficient": 12928
+      },
+      {
+        "mask": 12,
+        "coefficient": 8064
+      },
+      {
+        "mask": 17,
+        "coefficient": 12544
+      },
+      {
+        "mask": 18,
+        "coefficient": 7040
+      },
+      {
+        "mask": 20,
+        "coefficient": 13952
+      },
+      {
+        "mask": 24,
+        "coefficient": 9728
+      },
+      {
+        "mask": 33,
+        "coefficient": 7040
+      },
+      {
+        "mask": 34,
+        "coefficient": 13056
+      },
+      {
+        "mask": 36,
+        "coefficient": 5760
+      },
+      {
+        "mask": 40,
+        "coefficient": 12672
+      },
+      {
+        "mask": 48,
+        "coefficient": 3968
+      }
+    ]
+  ],
+  "down": [
+    [
+      {
+        "mask": 0,
+        "coefficient": -28415
+      },
+      {
+        "mask": 2,
+        "coefficient": 15232
+      },
+      {
+        "mask": 6,
+        "coefficient": 8320
+      },
+      {
+        "mask": 8,
+        "coefficient": 8704
+      },
+      {
+        "mask": 12,
+        "coefficient": 14592
+      },
+      {
+        "mask": 18,
+        "coefficient": 6656
+      },
+      {
+        "mask": 20,
+        "coefficient": 27136
+      },
+      {
+        "mask": 24,
+        "coefficient": 12288
+      },
+      {
+        "mask": 36,
+        "coefficient": 1792
+      },
+      {
+        "mask": 40,
+        "coefficient": 13312
+      },
+      {
+        "mask": 48,
+        "coefficient": 6528
+      },
+      {
+        "mask": 66,
+        "coefficient": 3072
+      },
+      {
+        "mask": 68,
+        "coefficient": 12032
+      },
+      {
+        "mask": 80,
+        "coefficient": 18816
+      },
+      {
+        "mask": 96,
+        "coefficient": 21632
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -31230
+      },
+      {
+        "mask": 1,
+        "coefficient": 8064
+      },
+      {
+        "mask": 4,
+        "coefficient": 20352
+      },
+      {
+        "mask": 5,
+        "coefficient": 1536
+      },
+      {
+        "mask": 9,
+        "coefficient": 2176
+      },
+      {
+        "mask": 12,
+        "coefficient": 7424
+      },
+      {
+        "mask": 17,
+        "coefficient": 21888
+      },
+      {
+        "mask": 20,
+        "coefficient": 9600
+      },
+      {
+        "mask": 24,
+        "coefficient": 10368
+      },
+      {
+        "mask": 32,
+        "coefficient": 5248
+      },
+      {
+        "mask": 33,
+        "coefficient": 8704
+      },
+      {
+        "mask": 36,
+        "coefficient": 128
+      },
+      {
+        "mask": 40,
+        "coefficient": 15744
+      },
+      {
+        "mask": 48,
+        "coefficient": 12160
+      },
+      {
+        "mask": 65,
+        "coefficient": 9472
+      },
+      {
+        "mask": 72,
+        "coefficient": 21120
+      },
+      {
+        "mask": 80,
+        "coefficient": 5888
+      },
+      {
+        "mask": 96,
+        "coefficient": 11392
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -27389
+      },
+      {
+        "mask": 1,
+        "coefficient": 4224
+      },
+      {
+        "mask": 2,
+        "coefficient": 9472
+      },
+      {
+        "mask": 3,
+        "coefficient": 4096
+      },
+      {
+        "mask": 9,
+        "coefficient": 10240
+      },
+      {
+        "mask": 10,
+        "coefficient": 8960
+      },
+      {
+        "mask": 17,
+        "coefficient": 14848
+      },
+      {
+        "mask": 18,
+        "coefficient": 16640
+      },
+      {
+        "mask": 24,
+        "coefficient": 26112
+      },
+      {
+        "mask": 33,
+        "coefficient": 12416
+      },
+      {
+        "mask": 34,
+        "coefficient": 5888
+      },
+      {
+        "mask": 40,
+        "coefficient": 10624
+      },
+      {
+        "mask": 48,
+        "coefficient": 7168
+      },
+      {
+        "mask": 64,
+        "coefficient": 14208
+      },
+      {
+        "mask": 66,
+        "coefficient": 2432
+      },
+      {
+        "mask": 72,
+        "coefficient": 8448
+      },
+      {
+        "mask": 96,
+        "coefficient": 8192
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -19708
+      },
+      {
+        "mask": 3,
+        "coefficient": 10112
+      },
+      {
+        "mask": 5,
+        "coefficient": 14464
+      },
+      {
+        "mask": 6,
+        "coefficient": 12416
+      },
+      {
+        "mask": 17,
+        "coefficient": 6784
+      },
+      {
+        "mask": 18,
+        "coefficient": 17536
+      },
+      {
+        "mask": 20,
+        "coefficient": 7296
+      },
+      {
+        "mask": 33,
+        "coefficient": 6144
+      },
+      {
+        "mask": 34,
+        "coefficient": 14464
+      },
+      {
+        "mask": 36,
+        "coefficient": 9216
+      },
+      {
+        "mask": 48,
+        "coefficient": 13952
+      },
+      {
+        "mask": 65,
+        "coefficient": 8960
+      },
+      {
+        "mask": 66,
+        "coefficient": 9088
+      },
+      {
+        "mask": 68,
+        "coefficient": 7296
+      },
+      {
+        "mask": 80,
+        "coefficient": 8576
+      },
+      {
+        "mask": 96,
+        "coefficient": 18560
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -27387
+      },
+      {
+        "mask": 3,
+        "coefficient": 14080
+      },
+      {
+        "mask": 5,
+        "coefficient": 13312
+      },
+      {
+        "mask": 6,
+        "coefficient": 10240
+      },
+      {
+        "mask": 8,
+        "coefficient": 14336
+      },
+      {
+        "mask": 9,
+        "coefficient": 8576
+      },
+      {
+        "mask": 10,
+        "coefficient": 6144
+      },
+      {
+        "mask": 12,
+        "coefficient": 11776
+      },
+      {
+        "mask": 33,
+        "coefficient": 17280
+      },
+      {
+        "mask": 34,
+        "coefficient": 6016
+      },
+      {
+        "mask": 36,
+        "coefficient": 6784
+      },
+      {
+        "mask": 40,
+        "coefficient": 9728
+      },
+      {
+        "mask": 65,
+        "coefficient": 5504
+      },
+      {
+        "mask": 66,
+        "coefficient": 21888
+      },
+      {
+        "mask": 68,
+        "coefficient": 12800
+      },
+      {
+        "mask": 72,
+        "coefficient": 8448
+      },
+      {
+        "mask": 96,
+        "coefficient": 14848
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -22266
+      },
+      {
+        "mask": 2,
+        "coefficient": 5632
+      },
+      {
+        "mask": 3,
+        "coefficient": 10496
+      },
+      {
+        "mask": 5,
+        "coefficient": 5120
+      },
+      {
+        "mask": 6,
+        "coefficient": 12672
+      },
+      {
+        "mask": 9,
+        "coefficient": 11904
+      },
+      {
+        "mask": 10,
+        "coefficient": 3840
+      },
+      {
+        "mask": 12,
+        "coefficient": 16640
+      },
+      {
+        "mask": 16,
+        "coefficient": 4096
+      },
+      {
+        "mask": 17,
+        "coefficient": 16896
+      },
+      {
+        "mask": 18,
+        "coefficient": 11392
+      },
+      {
+        "mask": 20,
+        "coefficient": 6144
+      },
+      {
+        "mask": 24,
+        "coefficient": 10624
+      },
+      {
+        "mask": 65,
+        "coefficient": 13696
+      },
+      {
+        "mask": 66,
+        "coefficient": 5248
+      },
+      {
+        "mask": 68,
+        "coefficient": 8960
+      },
+      {
+        "mask": 72,
+        "coefficient": 4864
+      },
+      {
+        "mask": 80,
+        "coefficient": 10112
+      }
+    ],
+    [
+      {
+        "mask": 0,
+        "coefficient": -15097
+      },
+      {
+        "mask": 3,
+        "coefficient": 4992
+      },
+      {
+        "mask": 5,
+        "coefficient": 11136
+      },
+      {
+        "mask": 6,
+        "coefficient": 10496
+      },
+      {
+        "mask": 9,
+        "coefficient": 5504
+      },
+      {
+        "mask": 10,
+        "coefficient": 12928
+      },
+      {
+        "mask": 12,
+        "coefficient": 8064
+      },
+      {
+        "mask": 17,
+        "coefficient": 12544
+      },
+      {
+        "mask": 18,
+        "coefficient": 7040
+      },
+      {
+        "mask": 20,
+        "coefficient": 13952
+      },
+      {
+        "mask": 24,
+        "coefficient": 9728
+      },
+      {
+        "mask": 33,
+        "coefficient": 7040
+      },
+      {
+        "mask": 34,
+        "coefficient": 13056
+      },
+      {
+        "mask": 36,
+        "coefficient": 5760
+      },
+      {
+        "mask": 40,
+        "coefficient": 12672
+      },
+      {
+        "mask": 48,
+        "coefficient": 3968
+      }
+    ]
+  ],
+  "band_lift_scaled": 159491,
+  "source_fingerprint": "fe99af020c81f67757ab5d44c5af6e32ab916db8e36f48190108e21293adde89",
+  "common_shifts": true,
+  "uniform_span": true,
+  "nonnegative_shifts": true,
+  "directed_monomial_support": 110
+}

@@ -1,0 +1,26 @@
+# Scientific file index
+
+- `PROOF_INDEX.md`
+- `README.md`
+- `implementations/stored_programs/README.md`
+- `implementations/stored_programs/code/nand_processor.py`
+- `implementations/stored_programs/code/run_all.py`
+- `implementations/stored_programs/code/run_tests.py`
+- `implementations/stored_programs/code/stored_program.py`
+- `implementations/stored_programs/code/test_processor.py`
+- `implementations/stored_programs/code/vendor/amplitude_window.py`
+- `implementations/stored_programs/code/vendor/compact_reciprocal.py`
+- `implementations/stored_programs/code/vendor/inherited_core.py`
+- `implementations/stored_programs/code/vendor/threshold_bridge.py`
+- `implementations/stored_programs/code/vendor/verify_exact.py`
+- `implementations/stored_programs/results/SUMMARY.json`
+- `implementations/stored_programs/results/demonstration.json`
+- `implementations/stored_programs/results/one_bit_stored_nand_processor.json`
+- `implementations/stored_programs/results/processor_verification.json`
+- `implementations/stored_programs/results/resource_formula_checks.json`
+- `implementations/stored_programs/results/two_state_two_command_frozen_device.json`
+- `implementations/stored_programs/results/verification.json`
+- `proofs/01_fixed_parameter_pulse_programmability.md`
+- `proofs/02_storage_and_loading_lower_bounds.md`
+- `proofs/03_a_resident_nand_program_interpreter.md`
+- `proofs/04_program_independent_static_error_guarantees.md`

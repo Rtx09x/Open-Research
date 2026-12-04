@@ -1,0 +1,33 @@
+{
+  "scope": "Finite computations on the inputs specified; analytic results also depend on their written hypotheses and proofs.",
+  "checks": [
+    {
+      "command": "python rigidity.py",
+      "result": "passed"
+    },
+    {
+      "command": "python distance37.py",
+      "result": "passed"
+    },
+    {
+      "command": "python shortening.py",
+      "result": "passed"
+    },
+    {
+      "command": "python check_nineteen_moduli.py",
+      "result": "passed"
+    },
+    {
+      "command": "python check_normal_rank.py",
+      "result": "passed"
+    },
+    {
+      "command": "python check_thirty_seven_moduli.py",
+      "result": "passed"
+    },
+    {
+      "command": "python check_normal_37.py",
+      "result": "passed"
+    }
+  ]
+}

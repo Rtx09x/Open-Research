@@ -1,0 +1,139 @@
+{
+  "logical_symbol_checks": 2652,
+  "all_three_state_tables_logical": {
+    "tables": 729,
+    "symbol_checks": 78732
+  },
+  "single_frozen_device_all_two_state_programs": {
+    "pulses": 816,
+    "switching_events": 391648,
+    "programs": 16,
+    "queries": 64,
+    "switches": 473,
+    "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0",
+    "minimum_tested_gap": "1/3375000"
+  },
+  "same_device_demo": [
+    {
+      "name": "toggle_and_reset",
+      "table": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "commands": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "observed_states": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0"
+    },
+    {
+      "name": "identity_and_set",
+      "table": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "commands": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "observed_states": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0"
+    }
+  ],
+  "continuous_total": {
+    "pulses": 1010,
+    "switching_events": 484776,
+    "programs": 16,
+    "queries": 64,
+    "parameter_sha256": "0cf551f8a284b0f46f75a7b7f4d9d51c1ef1dca9a3ecc9b4fe58d724492d23c0"
+  },
+  "additional_capacity_physical_samples": [
+    {
+      "m": 2,
+      "q": 1,
+      "switches": 289,
+      "pulses": 9,
+      "events": 2666
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "switches": 1021,
+      "pulses": 9,
+      "events": 9254
+    }
+  ],
+  "cross_simulator_replays": [
+    {
+      "symbol": 0,
+      "events": 294
+    },
+    {
+      "symbol": 1,
+      "events": 298
+    }
+  ],
+  "bounded_static_noise": {
+    "epsilon": "1/67638480000",
+    "trials": [
+      {
+        "pulses": 3,
+        "events": 886
+      },
+      {
+        "pulses": 3,
+        "events": 886
+      }
+    ],
+    "assumption": "Independent static bounded errors, not incorrect input symbols or stochastic drift."
+  },
+  "negative_controls": [
+    "wrong_program_expectation_rejected",
+    "asymmetric_coupling_rejected",
+    "missing_cleanup_or_wrong_canonical_output_rejected"
+  ],
+  "status": "PASS",
+  "seconds": 104.013,
+  "qualification": "All tests use exact arithmetic. All-size statements follow from the interpreter proofs and the circuit-compiler theorem."
+}

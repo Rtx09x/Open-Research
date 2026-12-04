@@ -1,0 +1,20 @@
+{
+  "fixed2": {
+    "devices": 6,
+    "tested_pointwise_instances": 78,
+    "pulses": 702,
+    "events": 41184,
+    "independent_pointwise_instances": 12,
+    "status": "PASS",
+    "elapsed_seconds": 2.979094291000365
+  },
+  "fixed3": {
+    "devices": 6,
+    "tested_pointwise_instances": 78,
+    "pulses": 702,
+    "events": 41184,
+    "independent_pointwise_instances": 12,
+    "status": "PASS",
+    "elapsed_seconds": 6.496845487000428
+  }
+}
