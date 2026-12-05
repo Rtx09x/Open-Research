@@ -43,6 +43,7 @@ Rudra Tiwari.
 \newblock The computational complexity of hysteretic state-machine synthesis.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{a}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847273}{doi:10.5281/zenodo.24847273}.
 
 \bibitem[Tiwari(2026{\natexlab{b}})]{paper5}
 Rudra Tiwari.
@@ -50,5 +51,6 @@ Rudra Tiwari.
   computing networks.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{b}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847265}{doi:10.5281/zenodo.24847265}.
 
 \end{thebibliography}

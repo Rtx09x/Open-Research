@@ -36,6 +36,7 @@ Rudra Tiwari.
 \newblock Universal reciprocal hysteretic computation.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{a}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847263}{doi:10.5281/zenodo.24847263}.
 
 \bibitem[Tiwari(2026{\natexlab{b}})]{paper5}
 Rudra Tiwari.
@@ -43,11 +44,13 @@ Rudra Tiwari.
   computing networks.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{b}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847265}{doi:10.5281/zenodo.24847265}.
 
 \bibitem[Tiwari(2026{\natexlab{c}})]{paper8}
 Rudra Tiwari.
 \newblock A general compiler for interactive and composable hysteretic systems.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{c}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847281}{doi:10.5281/zenodo.24847281}.
 
 \end{thebibliography}

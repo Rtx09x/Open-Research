@@ -41,12 +41,14 @@ Rudra Tiwari.
   computing networks.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{a}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847265}{doi:10.5281/zenodo.24847265}.
 
 \bibitem[Tiwari(2026{\natexlab{b}})]{paper6}
 Rudra Tiwari.
 \newblock The computational complexity of hysteretic state-machine synthesis.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{b}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847273}{doi:10.5281/zenodo.24847273}.
 
 \bibitem[Keim and Paulsen(2021)]{keim2021}
 Nathan~C. Keim and Joseph~D. Paulsen.
@@ -61,11 +63,13 @@ Rudra Tiwari.
   architectural resource laws.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{c}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847253}{doi:10.5281/zenodo.24847253}.
 
 \bibitem[Tiwari(2026{\natexlab{d}})]{paper8}
 Rudra Tiwari.
 \newblock A general compiler for interactive and composable hysteretic systems.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{d}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847281}{doi:10.5281/zenodo.24847281}.
 
 \end{thebibliography}
