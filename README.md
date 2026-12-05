@@ -24,6 +24,8 @@ Anyone is welcome to contribute, regardless of their academic background or prof
 
 ### Research collections
 
+All 20 preprints are available on Zenodo. The collection indexes link each paper to its DOI.
+
 - [Hysteretic Computation](hysteretic-computation/) · Eight papers, technical supplements, proofs, implementations, and verification data.
 - [Quantum Research](quantum-research/) · Twelve papers and a compendium of proofs, certificates, code, and reproduction instructions.
 

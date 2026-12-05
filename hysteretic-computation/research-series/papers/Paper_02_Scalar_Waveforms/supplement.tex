@@ -36,6 +36,7 @@ Rudra Tiwari\\University of Delhi, New Delhi, India\\[0.3em]
 \small\href{https://orcid.org/0009-0004-8521-7627}{ORCID: 0009-0004-8521-7627}\quad|\quad\href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}
 \end{center}
 This supplement supplies detailed mathematical constructions, proofs, and resource calculations. Units retain their own local equation and proposition labels. Each result is applied only under its stated switching, interaction, and input assumptions. Executable implementations and exact certificates are organized in the accompanying Scientific Companion.
+\par\smallskip\noindent\textbf{Preprint date.} 5 December 2026\quad\textbf{DOI.} \href{https://doi.org/10.5281/zenodo.24847247}{10.5281/zenodo.24847247}\par\smallskip
 \tableofcontents
 \clearpage
 \clearpage
@@ -123,7 +124,7 @@ Any finite table of \(q\) ordered pulse commands on \(m\) logical states can be 
 \subsection{Model}\label{model}
 
 An encoding is an injection \(C\) from logical states into subsets of the \(n\) physical bits. The table entry \(f_s(i)\) is the requested output starting from \(C(i)\) under a pulse from zero to \(H_s\) and back, with \(0<H_1<\cdots<H_q\). The pulse heights are design parameters. For a physical bit \(j\) at configuration \(S\), the falling and rising thresholds are \[
- \ell_j(S)=a_j+\sum_{k\in S\setminus\{j\}}J_{jk},
+ \ell_j(S)=a_j+\sum_{k\in S\smallsetminus\{j\}}J_{jk},
  \qquad u_j(S)=\ell_j(S)+\Delta,\qquad\Delta>0.
 \] The couplings \(J_{jk}\) are directed and may have either sign. Stability at drive \(h\) means \(\ell_j(S)<h\) for every occupied bit and \(h<u_j(S)\) for every unoccupied bit. All baselines and peaks are strictly stable, each event is a unique threshold crossing in the appropriate direction, and the post-event state is strictly stable at that same drive. Rising events only add bits and falling events only delete bits. Concatenated commands follow from the baseline property.
 
@@ -199,7 +200,7 @@ When \(F_i\) and a prefix of \(k\) markers are occupied, the data contributions 
 Once only the target data bit remains, the tag deletes at \(4B\) or \(4B+1\). The active markers' lower thresholds jump to \(2B+k<3B\), and they then delete in decreasing \(k\). After tag deletion the surviving data bit's lower threshold is at most \(-K+q(6B+m+1)=-1\) under any subset of the remaining markers. This prevents a surprise deletion at cleanup. Until the first falling event, the peak's inactive uppers remain above its drive. After that event the drive is below \(7B\). Every inactive upper on the remaining trace is at least \(\Delta-2K-3>7B\): each remaining marker contribution to a data row has absolute value at most \(6B+m+1\), tag lower thresholds are at least \(-K-3\), and marker lower thresholds are positive. Hence there are no rising instabilities during descent. These inequalities show strict stability immediately after every deletion and at the final singleton.
 
 The first \(s\) stages have one tag addition, \(s\) marker additions, and one data addition for each distinct nonsource target through stage \(s\). Since the endpoint and source have equal Hamming weight, both legs have exactly \[
- 1+s+\big|\{f_1(i),\ldots,f_s(i)\}\setminus\{i\}\big|\ \leq\ 2s+1
+ 1+s+\big|\{f_1(i),\ldots,f_s(i)\}\smallsetminus\{i\}\big|\ \leq\ 2s+1
 \] flips. Double every parameter for integral heights and strict integer slack. The all-size proof is supplemented by exact signed-event replay on 1,022 tables. Compiler and replay · Replay result
 
 \subsection{Termination with switch and flip budgets}\label{termination-with-switch-and-flip-budgets}
@@ -1178,7 +1179,7 @@ m_{\max}=1+S_e(n-2).
 
 The value is one for \(n=0,1\). Indeed a nonroot source would require the disjoint square and the separate root baseline, at least five vertices. These cases allow the empty device.
 
-\textbf{Independent lower-bound audit.} For any nonroot baseline \(A\) the preceding square proof gives a disjoint square \(A,P,Q,C\), exactly one short rise, and \(|P\setminus R|\le e\) short deletions. If \(R\ne\varnothing\), both \(P,Q\) strictly contain \(R\). The disjoint edges \(P\to Q\) each use one distinct even-relative-weight vertex at weight \(2,4,\ldots,e\) in the Boolean cube above \(R\). If there is a nonroot source, this cube has positive dimension \(d'=n-|R|\). Pascal's identity gives
+\textbf{Independent lower-bound audit.} For any nonroot baseline \(A\) the preceding square proof gives a disjoint square \(A,P,Q,C\), exactly one short rise, and \(|P\smallsetminus R|\le e\) short deletions. If \(R\ne\varnothing\), both \(P,Q\) strictly contain \(R\). The disjoint edges \(P\to Q\) each use one distinct even-relative-weight vertex at weight \(2,4,\ldots,e\) in the Boolean cube above \(R\). If there is a nonroot source, this cube has positive dimension \(d'=n-|R|\). Pascal's identity gives
 
 \[
 \sum_{j=1}^{e/2}\binom{d'}{2j}=S_e(d'-1)\le S_e(n-2).

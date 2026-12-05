@@ -36,17 +36,20 @@ Rudra Tiwari.
 \newblock Universal reciprocal hysteretic computation.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{a}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847263}{doi:10.5281/zenodo.24847263}.
 
 \bibitem[Tiwari(2026{\natexlab{b}})]{paper7}
 Rudra Tiwari.
 \newblock Stored-program computing with interacting hysterons.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{b}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847275}{doi:10.5281/zenodo.24847275}.
 
 \bibitem[Tiwari(2026{\natexlab{c}})]{paper6}
 Rudra Tiwari.
 \newblock The computational complexity of hysteretic state-machine synthesis.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{c}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847273}{doi:10.5281/zenodo.24847273}.
 
 \end{thebibliography}

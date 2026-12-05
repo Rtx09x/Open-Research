@@ -108,12 +108,14 @@ Rudra Tiwari.
   and resource frontiers.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{a}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847247}{doi:10.5281/zenodo.24847247}.
 
 \bibitem[Tiwari(2026{\natexlab{b}})]{paper6}
 Rudra Tiwari.
 \newblock The computational complexity of hysteretic state-machine synthesis.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{b}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847273}{doi:10.5281/zenodo.24847273}.
 
 \bibitem[Tiwari(2026{\natexlab{c}})]{paper3}
 Rudra Tiwari.
@@ -121,11 +123,13 @@ Rudra Tiwari.
   architectural resource laws.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{c}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847253}{doi:10.5281/zenodo.24847253}.
 
 \bibitem[Tiwari(2026{\natexlab{d}})]{paper4}
 Rudra Tiwari.
 \newblock Universal reciprocal hysteretic computation.
 \newblock Companion manuscript, supplied with the Hysteretic Computation
   collection, 2026{\natexlab{d}}.
+\newblock \href{https://doi.org/10.5281/zenodo.24847263}{doi:10.5281/zenodo.24847263}.
 
 \end{thebibliography}

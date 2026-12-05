@@ -36,6 +36,7 @@ Rudra Tiwari\\University of Delhi, New Delhi, India\\[0.3em]
 \small\href{https://orcid.org/0009-0004-8521-7627}{ORCID: 0009-0004-8521-7627}\quad|\quad\href{https://github.com/Rtx09x/Open-Research}{Code and Proofs}
 \end{center}
 This supplement supplies detailed mathematical constructions, proofs, and resource calculations. Units retain their own local equation and proposition labels. Each result is applied only under its stated switching, interaction, and input assumptions. Executable implementations and exact certificates are organized in the accompanying Scientific Companion.
+\par\smallskip\noindent\textbf{Preprint date.} 5 December 2026\quad\textbf{DOI.} \href{https://doi.org/10.5281/zenodo.24847241}{10.5281/zenodo.24847241}\par\smallskip
 \tableofcontents
 \clearpage
 \clearpage
@@ -377,7 +378,7 @@ Condition 3 means that every kernel state can descend one bit at a time to R whi
 Define its a-step lower shadow by
 
 \[
-\mathcal D_a(K)=\{S:\exists C\in K,\ S\subseteq C,\ |C\setminus S|\leq a\}.
+\mathcal D_a(K)=\{S:\exists C\in K,\ S\subseteq C,\ |C\smallsetminus S|\leq a\}.
 \]
 
 \textbf{Theorem RK1 (exact capacity, every size and every budget).} For nonnegative integers n,a,b,
@@ -429,7 +430,7 @@ No pairwise-linearity, interaction-order, or coefficient-precision assumption is
 Take any admissible K. For S ∈ D\_a(K), define
 
 \[
- \delta(S)=\min_{C\in K,\ C\supseteq S}|C\setminus S|.
+ \delta(S)=\min_{C\in K,\ C\supseteq S}|C\smallsetminus S|.
 \]
 
 For every S outside K in that shadow, choose one missing bit j with δ(S ∪ \{j\}) = δ(S) − 1. Such a bit exists by taking the first step toward a minimizing C. These choices form an upward forest that enters K after exactly δ(S) ≤ a additions.
@@ -457,7 +458,7 @@ These assignments do not conflict. Every chosen upward edge has its lower endpoi
 Encode precisely
 
 \[
- F=(\mathcal D_a(K)\setminus K)\cup\{R\}.
+ F=(\mathcal D_a(K)\smallsetminus K)\cup\{R\}.
 \tag{5}
 \]
 
@@ -733,25 +734,25 @@ Let a deterministic device consist of \(n\) hysterons with strictly ordered thre
 
 \subsection{Exact characterization at a prescribed target}\label{exact-characterization-at-a-prescribed-target}
 
-Identify configurations with their occupied subsets of \([n]\). Call \(\mathcal D\) a family rooted at \(R\) if it contains \(R\), every \(P\) in the family satisfies \(R\subseteq P\) and \(|P\setminus R|\le b\), and every \(P\ne R\) in the family has a one-bit deletion in the family. In the formulas below the family is denoted \(\mathcal D\).
+Identify configurations with their occupied subsets of \([n]\). Call \(\mathcal D\) a family rooted at \(R\) if it contains \(R\), every \(P\) in the family satisfies \(R\subseteq P\) and \(|P\smallsetminus R|\le b\), and every \(P\ne R\) in the family has a one-bit deletion in the family. In the formulas below the family is denoted \(\mathcal D\).
 
 Define
 
 \[
-\mathcal N_a(\mathcal D)=\{S\subseteq[n]:\exists P\in\mathcal D,\ S\subseteq P,\ |P\setminus S|\le a\}.
+\mathcal N_a(\mathcal D)=\{S\subseteq[n]:\exists P\in\mathcal D,\ S\subseteq P,\ |P\smallsetminus S|\le a\}.
 \]
 
 \textbf{Theorem.} The maximum reset code size for a given \(n,a,b,R\) is
 
 \[
-\max_{\mathcal D\text{ rooted at }R}\bigl|\mathcal N_a(\mathcal D)\setminus(\mathcal D\setminus\{R\})\bigr|.
+\max_{\mathcal D\text{ rooted at }R}\bigl|\mathcal N_a(\mathcal D)\smallsetminus(\mathcal D\smallsetminus\{R\})\bigr|.
 \]
 
 Every candidate family in this expression has a realization with a single common span, integer threshold data after scaling, and strict one-bit events. The upper bound also permits same-direction avalanches.
 
 \textbf{Necessity.} Take \(\mathcal D\) to consist of all configurations encountered on the descending legs, including the peak and final target of each pulse. Every falling leg is a deletion path to \(R\) of length at most \(b\), so the family is rooted at \(R\). No configuration on it other than \(R\) can be an encoded state. At a strictly zero-stable state all occupied elements have lower thresholds below zero, so no next deletion is possible at a nonnegative field. Each encoded state \(S\) reaches some peak \(P\in\mathcal D\) by at most \(a\) additions, hence is in \(\mathcal N_a(\mathcal D)\). These facts imply the upper bound.
 
-\textbf{Sufficiency.} Fix a rooted family and encode \(R\) and all states outside it in \(\mathcal N_a(\mathcal D)\). For \(S\) outside the family with finite distance \(d(S)=\min_{P\in\mathcal D:S\subseteq P}|P\setminus S|\le a\), choose one addition edge \(S\to T\) with \(d(T)=d(S)-1\). No addition edge is chosen from a member of the family. Choose one deletion \(P\to Q\) within the family for each \(P\ne R\). The two kinds of selected edges are disjoint, because selected additions start outside the family and selected deletions stay within it.
+\textbf{Sufficiency.} Fix a rooted family and encode \(R\) and all states outside it in \(\mathcal N_a(\mathcal D)\). For \(S\) outside the family with finite distance \(d(S)=\min_{P\in\mathcal D:S\subseteq P}|P\smallsetminus S|\le a\), choose one addition edge \(S\to T\) with \(d(T)=d(S)-1\). No addition edge is chosen from a member of the family. Choose one deletion \(P\to Q\) within the family for each \(P\ne R\). The two kinds of selected edges are disjoint, because selected additions start outside the family and selected deletions stay within it.
 
 For each Boolean cube edge write its endpoints as \(x,y=x\cup\{i\}\). Its two thresholds share the same environment, so one assignment to the edge specifies both values. Use pulse height \(H=9\), span \(20\), and upper threshold
 
@@ -776,7 +777,7 @@ Allow one rising flip and five falling flips. For a nonempty target of weight \(
 1+k\sum_{j=0}^{5}\binom{5-k}{j}=1+k2^{5-k}.
 \]
 
-Indeed, a primary source misses one target bit and has at most five outside bits. A source strictly containing \(R\) requires an auxiliary addition. For each such extra source \(Y\supsetneq R\), pick a fixed \(i\in R\) and charge the excluded primary source \(Y\setminus\{i\}\). If this primary source were encoded, its sole required addition would reach \(Y\) at the peak, contradicting that \(Y\) is a distinct baseline reset source. The charge is injective. Equality follows by encoding \(R\) and all primary sources and using the whole allowed upper subcube as a rooted family. This is the nonempty-target argument specialized to \(a=1\). The best nonempty target permits 17 codes.
+Indeed, a primary source misses one target bit and has at most five outside bits. A source strictly containing \(R\) requires an auxiliary addition. For each such extra source \(Y\supsetneq R\), pick a fixed \(i\in R\) and charge the excluded primary source \(Y\smallsetminus\{i\}\). If this primary source were encoded, its sole required addition would reach \(Y\) at the peak, contradicting that \(Y\) is a distinct baseline reset source. The charge is injective. Equality follows by encoding \(R\) and all primary sources and using the whole allowed upper subcube as a rooted family. This is the nonempty-target argument specialized to \(a=1\). The best nonempty target permits 17 codes.
 
 The empty target permits \textbf{20 codes}, and 20 is the global maximum at \(n=5,(a,b)=(1,5)\). One explicit rooted family, with subsets written as integer bitmasks, is
 
@@ -996,13 +997,13 @@ Include the empty change prefix \(l=0\), whose support is \(\{i\}\). Attach to t
 \item
   All records attached to the same forced support \(S\) agree. Denote their common current target by \(c(S)\).
 \item
-  Let \(\mathcal V\) consist of all nonempty subsets of forced supports, together with every logical singleton. The prescribed colors \(c(S)\) and \(c(\{i\})=i\) extend to a partial coloring of \(\mathcal V\) with the following property. Each colored \(S\) has its color in \(S\). Every colored nonsingleton \(S\) has a one-bit deletion \(S\setminus\{v\}\) of the same color. The partial coloring must color every forced support and every singleton, and may leave other sets uncolored.
+  Let \(\mathcal V\) consist of all nonempty subsets of forced supports, together with every logical singleton. The prescribed colors \(c(S)\) and \(c(\{i\})=i\) extend to a partial coloring of \(\mathcal V\) with the following property. Each colored \(S\) has its color in \(S\). Every colored nonsingleton \(S\) has a one-bit deletion \(S\smallsetminus\{v\}\) of the same color. The partial coloring must color every forced support and every singleton, and may leave other sets uncolored.
 \end{enumerate}
 
 This is a combinatorial decision formula in the transition table. The second test is a finite Boolean constraint problem on the downward closure of at most \(|I|(R+1)\) supports of size at most \(R+1\). For example, use one Boolean variable per pair \((S,u)\) with \(u\in S\), at most one true color per \(S\), forced color variables as unit clauses, and
 
 \[
-(S,u)\ \Longrightarrow\ \bigvee_{v\in S\setminus\{u\}} (S\setminus\{v\},u)
+(S,u)\ \Longrightarrow\ \bigvee_{v\in S\smallsetminus\{u\}} (S\smallsetminus\{v\},u)
 \qquad (|S|>1).
 \]
 
@@ -1111,9 +1112,9 @@ Fix \(E_0\) and write \(E_1=E_0-\{a\}+\{p\}\) and \(E_2=E_0-\{b\}+\{q\}\). The l
 
 \subsubsection{Four states}\label{four-states}
 
-Write the two neighbors of \(E_0\) as \(E_1=E_0-\{a\}+\{p\}\) and \(E_3=E_0-\{b\}+\{q\}\). If \(p=q\), the short peaks incident to \(E_0\) coincide. If \(a=b\), the common core \(C=E_0\setminus\{a\}\) has size \(k-1\). Either \(E_2\) contains the core and all four codes are \(C\) plus one distinct bit, or \(E_2\) misses a core bit and contains both \(p,q\), forcing \(E_1\cup E_2=E_2\cup E_3\). The latter is impossible.
+Write the two neighbors of \(E_0\) as \(E_1=E_0-\{a\}+\{p\}\) and \(E_3=E_0-\{b\}+\{q\}\). If \(p=q\), the short peaks incident to \(E_0\) coincide. If \(a=b\), the common core \(C=E_0\smallsetminus\{a\}\) has size \(k-1\). Either \(E_2\) contains the core and all four codes are \(C\) plus one distinct bit, or \(E_2\) misses a core bit and contains both \(p,q\), forcing \(E_1\cup E_2=E_2\cup E_3\). The latter is impossible.
 
-In the remaining case \(a\ne b,\ p\ne q\), put \(C=E_0\setminus\{a,b\}\). Any common neighbor \(E_2\) of \(E_1=C\cup\{b,p\}\) and \(E_3=C\cup\{a,q\}\) contains \(C\). If it missed a core bit, adjacency would force it to contain all four bits \(a,b,p,q\), exceeding weight \(k\). Hence it chooses one bit from each of the two disjoint pairs. The choices \(\{a,b\}\), \(\{b,q\}\), and \(\{a,p\}\) respectively duplicate \(E_0\) or duplicate one of its incident short peaks. The only valid code is \(E_2=C\cup\{p,q\}\). In this square any three consecutive baselines have the same union of size \(k+2\), forcing equal long peaks.
+In the remaining case \(a\ne b,\ p\ne q\), put \(C=E_0\smallsetminus\{a,b\}\). Any common neighbor \(E_2\) of \(E_1=C\cup\{b,p\}\) and \(E_3=C\cup\{a,q\}\) contains \(C\). If it missed a core bit, adjacency would force it to contain all four bits \(a,b,p,q\), exceeding weight \(k\). Hence it chooses one bit from each of the two disjoint pairs. The choices \(\{a,b\}\), \(\{b,q\}\), and \(\{a,p\}\) respectively duplicate \(E_0\) or duplicate one of its incident short peaks. The only valid code is \(E_2=C\cup\{p,q\}\). In this square any three consecutive baselines have the same union of size \(k+2\), forcing equal long peaks.
 
 It remains to handle the common-core case. Label the four extra bits cyclically as \(0,1,2,3\). Then \(P_i=C\cup\{i,i+1\}\) and \(Q_i=C\cup\{i-1,i,i+1\}\). To end at \(E_{i-1}\) the descent from \(Q_i\) has two potential intermediate configurations. The short peak \(C\cup\{i-1,i\}=P_{i-1}\) leads to \(E_i\), so it cannot serve. A strict descending occurrence of that configuration always has the same subsequent first deletion and continuation. This leaves \(C\cup\{i-1,i+1\}\). The same intermediate is forced on row \(i+2\), which requires a different output. This exhausts the four-state possibilities at budget 2.
 
